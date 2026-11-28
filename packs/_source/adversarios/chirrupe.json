@@ -1,0 +1,82 @@
+{
+ "_id": "hTKUf6CGdiz4a7VI",
+ "name": "Chirrupe",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/chirrupe.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–3 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 40</em></p><p>Esses bichos raposos e feéricos de seis patas prosperam em florestas remotas e pântanos, deleitando-se com travessuras. O chirrido de um chirrupe é considerado um mau agouro por viajantes que de repente se veem perdidos, com o desaparecimento de sua comida e água ou outras reviravoltas infelizes. Goblins e pantaneiros acreditam que chirrupes são demônios da floresta que vivem para corroer o progresso da industrialização e da civilização.</p><p><strong>Nomes: </strong>Lyppa, Tojee, Wakka, Dentuço</p><h3>Habilidades</h3><p><strong class=\"ability\">Chirrido Deslumbrante</strong> Chirrupes fazem um som de chirrido único que compele pessoas a persegui-los. Todos os alvos em Curta, Média, Longa e Remota distância devem fazer um Teste de Brio para resistir a perseguir o chirrupe. Em um 5–, eles sofrem uma Perturbação no Caminho (veja Testes de Viagem no <em>Livro Básico</em>), que leva a um <em>Grupo</em> de chirrupes ou talvez outra criatura que mantenha chirrupes como capangas.</p><p><strong class=\"ability\">Mentalidade de Matilha</strong> Quando chirrupes superam seus oponentes em número, eles rolam Pavor com Vantagem. Além disso, Testes para Fugir de chirrupes sofrem Desvantagem.</p><h3>Vulnerabilidades</h3><p>Viajantes sábios carregam feixes de <strong>TREPADEIRA-ESPINHOSA</strong> para manter chirrupes afastados, pois esses bichos acham o cheiro repugnante.</p><h3>Combate</h3><p>Depois de compelir inimigos a persegui-los, chirrupes atacam, tendo levado suas vítimas a mais chirrupes. Eles circulam sua presa e tentam enfraquecer o inimigo mais forte. Geralmente se contentam em roubar comida e itens <em>Mágicos</em> dos corpos de presas inconscientes, em vez de continuar lutando.</p><h3>Manufatura</h3><p><strong>Pó Deslumbrante </strong>(Alquimia) Componentes: Bigodes de Chirrupe + <strong>BRILHO DE PISCALUME</strong>. Arremesso: Em um Acerto 6+, o Capanga ou Bruto fica <strong>ATOR-DOADO</strong> por 1d4+1 rodadas.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Chirrupe",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/chirrupe.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–3",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 40
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!hTKUf6CGdiz4a7VI"
+}

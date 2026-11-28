@@ -1,0 +1,82 @@
+{
+ "_id": "Axh2QVYNiEUQO9NR",
+ "name": "Serpente Marinha",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/serpente-marinha.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 3,
+  "block": 1,
+  "class": "champion",
+  "courage": {
+   "max": 46,
+   "value": 46
+  },
+  "defense": 2,
+  "description": "<p><strong>Nível</strong> 7–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 166</em></p><p>Na era dos dragões, as serpentes marinhas eram as mestras indiscutíveis do alto-mar. Mas com o passar do tempo, e a mudança do mundo, muitas dessas bestas quase impenetráveis recuaram para o fundo do oceano para se enroscar em torno dos ossos de navios afundados e dormir por anos incontáveis. As poucas que suportaram a lenta passagem dos tempos se adaptaram a esta nova era industrial e se deliciam em caçar navios mercantes. Serpentes marinhas atacam sem aviso, enrolando-se em torno de um navio e apertando-o até estilhaçar. Enquanto os mastros se despedaçam e marinheiros abandonam seus postos, mandíbulas enormes se esticam e engolem todos que tentam nadar para longe.</p><p><strong>Nomes:</strong> Vortagug, Nautiluna, Hydranus, A Vermelha Revolta</p><h3>Habilidades</h3><p><strong class=\"ability\">Enredar Navio</strong> No início de um Conflito, uma serpente marinha começa a se enrolar em torno de um navio alvo. Isso conta como uma Ação a cada rodada e leva 4+1d4 rodadas antes que o navio seja espremido até estilhaçar. A serpente marinha não vai parar e recuar a menos que seja reduzida a 10– de Coragem. Enquanto o navio está enredado, perigos ambientais como colisões e detritos caindo causam 1d6 de <strong>PAVOR CONTÍNUO</strong> a todos a bordo (Teste de Agilidade para resistir).</p><p><strong class=\"ability\">Consumir</strong> Quando um navio é destruído, todos os personagens ainda a bordo devem fazer um Teste de Atletismo para evitar serem engolidos e <strong>ENGOLFADOS</strong>. A serpente marinha então ataca os últimos que caíram ao mar. Num Acerto Crítico, 1d6 alvos em Curta distância são <strong>ENGOLFADOS</strong>.</p><h3>Vulnerabilidades</h3><p>Serpentes marinhas temem cavaleiros genuínos em armaduras brilhantes, o tipo dos livros de histórias. Esses são exatamente o tipo de herói que livrou o mundo dos dragões antigos, fazendo as serpentes marinhas se esconderem no fundo do mar. Se um cavaleiro galante em armadura de placas completa intimidar com sucesso uma serpente marinha, ela foge para salvar a própria vida.</p><h3>Combate</h3><p>Serpentes marinhas são bestas solitárias que odeiam ser importunadas por intrometidos e forasteiros em seu domínio aquático. Geralmente atacam grandes navios e baleias, a menos que estejam com muita fome, caso em que se contentam com embarcações menores. Usam seu comprimento enorme para se enrolar em torno de navios como uma cobra constritora gigante. Enquanto isso, abocanham qualquer um que ouse interferir. Uma serpente marinha não importunará um navio específico novamente se for Derrotada por ele, no entanto, pois isso azeda seu gosto.</p><h3>Manufatura</h3><p><strong>Respiração Marinha </strong>(Alquimia) Componentes: Escamas de Serpente Marinha + <strong>POÇÃO DE RESPIRAÇÃO AQUÁTICA</strong>. Efeito: Concede a habilidade permanente de respirar em águas oceânicas.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Aquático"
+  ],
+  "level": 7,
+  "parley": "1 (D)",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Serpente Marinha",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/serpente-marinha.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "7–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 166
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Axh2QVYNiEUQO9NR"
+}

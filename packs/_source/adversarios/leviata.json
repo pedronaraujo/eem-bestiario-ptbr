@@ -1,0 +1,82 @@
+{
+ "_id": "dhGfhENjHUly1QzY",
+ "name": "Leviatã",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/leviata.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "champion",
+  "courage": {
+   "max": 65,
+   "value": 65
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 113</em></p><p>Uma monstruosidade mítica das profundezas que assombra os espíritos dos marinheiros por gerações. A maioria acredita que existe apenas um leviatã, e que sempre existiu apenas um por toda a eternidade. Níades acreditam que o leviatã é a primeira criatura a habitar os oceanos de Eem, crescendo tanto que nenhum predador pode atacá-lo. Eles vagam pela escuridão da meia-noite no abismo oceânico mais profundo, deslizando por suas profundezas inexploradas, apenas para emergir à superfície de gerações em gerações. Tal evento é um desastre ecológico, e lendas apavorantes contam de frotas de navios, e até cidades inteiras, sendo engolidas. Na verdade, existem até histórias absurdas de leviatãs abrigando cidades prósperas inteiras em seus estômagos.</p><p><strong>Nomes:</strong> O Leviatã, O Engolidor de Mares, O Profundo, Deus das Marés</p><h3>Habilidades</h3><p><strong class=\"ability\">Invulnerabilidade Titânica</strong> Leviatãs não têm Coragem, pois nunca conheceram Pavor. São invulneráveis a danos externos.</p><p><strong class=\"ability\">Ventre da Baleia</strong> Leviatãs podem engolir uma frota de galeões numa só abocanhada, prendendo todos a bordo em seu ventre cavernoso. Sua barriga e intestinos labirínticos são uma <strong>MASMORRA ALEATÓRIA</strong>, mas com doze perigos únicos:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td>Um navio pirata batido e com vazamento ameaça abordar o navio dos PJs.</td></tr><tr><td><strong>2</strong></td><td>Uma quimera do mar sente cheiro de sangue na água e acelera em direção aos PJs.</td></tr><tr><td><strong>3</strong></td><td>Uma serpente marinha se enrola ao redor do navio dos PJs.</td></tr><tr><td><strong>4</strong></td><td>Um clã deslocado de níades do Recife de Sangue ataca, desesperado para escapar.</td></tr><tr><td><strong>5</strong></td><td>Uma frota de gigatinas bloqueia o caminho com seus tentáculos mortais e cintilantes, que balançam nas águas agitadas.</td></tr><tr><td><strong>6</strong></td><td>Um frenesi de tubarões-ligre circula e bate a cabeça contra o navio dos PJs.</td></tr><tr><td><strong>7</strong></td><td>Um navio fantasma cheio de piratas antigos ameaça abalroar o navio dos PJs.</td></tr><tr><td><strong>8</strong></td><td>Um cardume de enguias-relâmpago perturbadas estala com eletricidade.</td></tr><tr><td><strong>9</strong></td><td>Uma família de balenos precisa de ajuda para escapar não apenas do leviatã, mas de um <em>Grupo</em> de níades dos recifes hostis em seu encalço.</td></tr><tr><td><strong>10</strong></td><td>Uma enguidra trava batalha com uma gigatina, causando ondas gástricas fortíssimas.</td></tr><tr><td><strong>11</strong></td><td>Uma cidade perdida de barbatanos reúne seus soldados para atacar o navio dos PJs.</td></tr><tr><td><strong>12</strong></td><td>Um kraken furioso se debate entre os destroços de um naufrágio infeliz.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Leviatãs são invulneráveis a danos externos, mas são suscetíveis a maldições e doenças especialmente potentes pelo lado de dentro. Ainda assim, ganham +3 e Vantagem em qualquer Teste para resistir.</p><h3>Combate</h3><p>Leviatãs não têm estatísticas para Combate, pois isso seria inútil. Nada pode feri-los e eles não atacam no sentido tradicional; em vez disso, simplesmente abrem suas bocas e engolem metros e metros de água do mar junto com tudo o que está nela. A única maneira de evitar um leviatã em mar aberto é superá-lo em velocidade, mas isso é muito mais fácil de falar do que de fazer. Leviatãs são tão grandes que causam maremotos quando vêm à superfície e terremotos quando seu corpo se choca contra montanhas submarinas ou fundações de ilhas.</p><h3>Manufatura</h3><p><strong>Poção de Invulnerabilidade</strong> (Alquimia) Componentes: Craca de Leviatã + <strong>POÇÃO DE BRAVURA</strong>. Efeito: Concede imunidade à próxima ocorrência de Pavor.</p>",
+  "dread": "-",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Aquático"
+  ],
+  "level": 10,
+  "parley": "-",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Leviatã",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/leviata.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 113
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!dhGfhENjHUly1QzY"
+}

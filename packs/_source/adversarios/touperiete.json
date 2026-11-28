@@ -1,0 +1,82 @@
+{
+ "_id": "vX23fgdfsF0Z2ueO",
+ "name": "Touperíete",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/touperiete.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 174</em></p><p>Escavadores atarracados que comem rastejantes na lama para manter seu porte resistente. Touperíetes recebem esse nome por sua face larga, plana e encouraçada, com formato parecido com o de um escudo. Embora touperíetes não sejam particularmente agressivos na natureza, eles defendem ferozmente suas tocas de invasores e até foram criados por outras criaturas, como ettins e trolls, como animais de guarda.</p><p><strong>Nomes: </strong>Broquel, Narigudo, Cabeça-de-martelo, Focinho-escudo</p><h3>Habilidades</h3><p><strong class=\"ability\">Cabeça Defletora</strong> Touperíetes não podem ser Contra-atacados, e Pavor contra eles sofre Desvantagem. Malandros não podem aplicar Punhalada nas Costas neles.</p><p><strong class=\"ability\">Ranzinza Encouraçado</strong> Se o Combate com um touperíete durar mais de 3 rodadas, todos os alvos ficam <strong>CANSADOS</strong>.</p><h3>Vulnerabilidades</h3><p>Se derrubados de costas, ficando <strong>PROSTRADOS</strong> e revelando suas barrigas macias, touperíetes entram em pânico e sofrem o dobro de Pavor nessa posição.</p><h3>Combate</h3><p>Touperíetes se defendem com ferocidade e são guardas extremamente leais, dispostos a morrer por seus mestres. Eles dependem de seus couros resistentes e cabeças com formato de escudo para desgastar seus oponentes em brigas de arregaçar. Raramente são flanqueados ou fogem de uma luta.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Touperíete",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/touperiete.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 174
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!vX23fgdfsF0Z2ueO"
+}

@@ -1,0 +1,81 @@
+{
+ "_id": "F5yIexPaRXmtQwVF",
+ "name": "Gigante",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gigante.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 2,
+  "class": "champion",
+  "courage": {
+   "max": 33,
+   "value": 33
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 86</em></p><p>Diz-se que esses beemotes míticos são descendentes de ogros primordiais. Mas ao contrário de ogros, gigantes são tipicamente indiferentes ao povo menor. Têm vidas solitárias, habitando lugares remotos enquanto realizam trabalhos simples, tarefas e passatempos como qualquer povo faria, mas em escala maior. Como podem viver centenas de anos, seu artesanato é um dos mais refinados em Eem.</p><p><strong>Nomes: </strong>Arga, Zoody, Baltheeg, Pelmo</p><h3>Habilidades</h3><p><strong class=\"ability\">Proporções Gigantescas</strong> Role 2d6 ou escolha duas:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Cabeçorra. </strong>Possui grande inteligência. Testes de Trapaça e Charme contra o gigante sofrem Desvantagem.</td></tr><tr><td><strong>2</strong></td><td><strong>Mãos Enormes. </strong>+1 de Ataque (exceto Pisão)</td></tr><tr><td><strong>3</strong></td><td><strong>Pernas Longas. </strong>Ataques corpo a corpo contra o gigante sofrem Desvantagem.</td></tr><tr><td><strong>4</strong></td><td><strong>Pés de Mamute. </strong>Pisão causa +3 de Pavor.</td></tr><tr><td><strong>5</strong></td><td><strong>Ciclope. </strong>Muito perceptivo e pode ver grandes distâncias. Testes de Furtividade na presença do gigante sofrem Desvantagem.</td></tr><tr><td><strong>6</strong></td><td><strong>Duas Cabeças. </strong>Duas personalidades carismáticas que frequentemente brincam e brigam. Role 4 Passatempos de Gigante em vez dos usuais 2.</td></tr></tbody></table><p><strong class=\"ability\">Passatempos de Gigante</strong> Role 2d12 ou escolha 2 passatempos:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Galeão em uma Garrafa.</strong> Constrói navios à vela perfeitos em tamanho real. O problema é encontrar uma garrafa grande o suficiente.</td></tr><tr><td><strong>2</strong></td><td><strong>Modelismo em Miniatura. </strong>Ferreiro, alfaiate e carpinteiro capaz de construir itens <em>Magníficos</em> do tamanho do “povo pequeno”.</td></tr><tr><td><strong>3</strong></td><td><strong>Chef Gourmet. </strong>Cozinha refeições deliciosas, fartas o suficiente para alimentar uma vila inteira.</td></tr><tr><td><strong>4</strong></td><td><strong>Jardineiro Gargantuesco. </strong>Dedica-se a plantar florestas e campos.</td></tr><tr><td><strong>5</strong></td><td><strong>Skrarudaria. </strong>Caça com uma skraruda como se fosse um falcão.</td></tr><tr><td><strong>6</strong></td><td><strong>Pernilongo. </strong>Adora caminhar e pode viajar 6 Hexágonos por dia.</td></tr><tr><td><strong>7</strong></td><td><strong>Colecionador. </strong>Mantém uma coleção massiva de vários artefatos, itens e estranhezas (Pilha Anciã).</td></tr><tr><td><strong>8</strong></td><td><strong>Escultor de Montanhas. </strong>Esculpe estruturas e estátuas em encostas de montanhas.</td></tr><tr><td><strong>9</strong></td><td><strong>Desviador de Rios.</strong> Redireciona rios para criar novos cursos d'água ou desviar riscos de inundação.</td></tr><tr><td><strong>10</strong></td><td><strong>Travesso. </strong>Gosta de pregar peças nos locais de várias maneiras, para o bem ou para o mal.</td></tr><tr><td><strong>11</strong></td><td><strong>Observador de Bichos. </strong>Gosta de observar e estudar bichos por toda a terra.</td></tr><tr><td><strong>12</strong></td><td><strong>Historiador.</strong> Mantém um registro meticuloso de eventos locais por séculos.</td></tr></tbody></table><p><strong class=\"ability\">Pisão</strong> Uma vez por rodada, pode atacar todos os alvos em Curta e Média distância.</p><h3>Vulnerabilidades</h3><p>Se um gigante erra um alvo duas vezes seguidas, ele fica enfurecido, ganhando +2 de bônus de Pavor, mas também +2 de penalidade à Defesa pelo resto do Combate.</p><h3>Social</h3><p>Apesar de seu poder e força, a maioria dos gigantes é tímida e evita o escrutínio do povo, especialmente grandes multidões, frequentemente atacando violentamente se desafiados ou incomodados por tipos insistentes. Gigantes eremitas são muito comuns, mantendo-se isolados em montanhas remotas, vales e enseadas. Tal isolamento certamente deixa alguns gigantes rabugentos. Dito isso, a maioria gosta de falar com entusiasmo sobre seus passatempos com qualquer um que demonstre interesse genuíno.</p><h3>Combate</h3><p>Gigantes são inimigos incrivelmente fortes e temíveis. Eles pisam em seus inimigos ou os esmagam com as palmas das mãos abertas. Mas também são propensos à frustração, como humanos tentando esmagar uma mosca irritante.</p><h3>Derrota</h3><p>Gigantes provavelmente ficam amuados e se escondem se forem humilhados ou Derrotados. Podem até chegar a um ponto num Conflito em que decidem que lutar não vale mais a pena, então franzem a testa e se afastam zangados.</p><h3>Vitória</h3><p>Gigantes geralmente não são de se gabar, mas são ávidos zombadores. Tratam os ofensores com desgosto, já que eles provavelmente desconsideraram muitos avisos e por isso merecem sofrer as consequências. A decisão de um gigante de recolher espólios depende de seus passatempos, mas só um gigante excepcionalmente cruel devora seus inimigos como nas histórias.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo"
+  ],
+  "level": 5,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Gigante",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gigante.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 86
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!F5yIexPaRXmtQwVF"
+}

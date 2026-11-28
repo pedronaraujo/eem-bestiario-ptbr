@@ -1,0 +1,83 @@
+{
+ "_id": "ciCHJ6CQSOtptfHs",
+ "name": "Bandido",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/bandido.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 23</em></p><p>Correndo soltos pelas Terras Cacas, bandidos tomam estradas e campos, roubando e aterrorizando. Quando não vêm de uma vida dura de crime e violência, são desertores do sistema industrial corporativo, tendo abandonado salários baixos e planos dentários terríveis para pilhar seu sustento de outros. Geralmente armados até os dentes com uma variedade de armas e equipamentos, bandidos são uma força temível. Ainda bem que muitos deles estão presos em rivalidades perpétuas uns com os outros.</p><p><strong>Nomes: </strong>Escória, Pancada, Bombonzin, Carinhoso</p><h3>Habilidades</h3><p><strong class=\"ability\">Emboscada</strong> A primeira fase de um Conflito com bandidos é sempre Combate, seguido de Negociar, Improvisar e Fugir.</p><p><strong class=\"ability\">Arqueiros Escondidos</strong> Um terço de um <em>Grupo</em> ou <em>Horda</em> de bandidos é composto por arqueiros escondidos. É necessário um Teste de Percepção para localizar cada arqueiro; caso contrário, eles não podem ser atacados.</p><p><strong class=\"ability\">Líder Bandido (Cm)</strong> Tem 2 Ações, recebe +2 de Ataque e causa 1d10 de Pavor.</p><h3>Social</h3><p>Bandidos adoram dinheiro, itens ou qualquer coisa de valor. Eles evitam lutar se possível, mas não têm medo de batalhar se estiverem em vantagem numérica ou se sentirem desrespeitados. Bandidos detestam arrogância, desrespeito e exibições ostensivas de inteligência. A menos que sejam suficientemente intimidados, raramente sairão de mãos vazias. Se os bandidos tiverem uma vantagem clara mas forem persuadidos de uma forma ou de outra a recuar, provavelmente seguirão os alvos em segredo, procurando um momento ideal para roubar ou atacar novamente.</p><h3>Combate</h3><p>Bandidos dependem de emboscada para ganhar vantagem. Alguns de seu grupo atacam com armas à distância de posições escondidas, mirando nos inimigos aparentemente mais fortes, enquanto outros convergem sobre os inimigos mais fracos com machados, espadas e lanças etc. Se presente, um líder bandido grita ordens da retaguarda para coordenar o assalto.</p><h3>Derrota</h3><p>Bandidos se dispersam quando veem que uma batalha não está indo a seu favor ou, se possível, fazem um refém. Se seu líder for subjugado, ou quando seu grupo for reduzido à metade, eles fazem um Teste de Brio ou fogem/se rendem.</p><h3>Vitória</h3><p>Quando bandidos são vitoriosos, eles levam o que vieram buscar. Eles pegam qualquer coisa brilhante, mas frequentemente ignoram coisas como livros ou artefatos discretos, independentemente de seu valor real. Bandidos raramente matam inimigos Derrotados que se rendem, mas os levam para resgate.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Bandido",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/bandido.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 23
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!ciCHJ6CQSOtptfHs"
+}

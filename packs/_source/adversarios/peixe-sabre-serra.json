@@ -1,0 +1,83 @@
+{
+ "_id": "Hbd6hnoXRAWPhGBI",
+ "name": "Peixe-sabre-serra",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/peixe-sabre-serra.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 146</em></p><p>São perseguidores temíveis e predadores com dentes imensos como sabres e um som gutural característico, semelhante a um zurro, quando abrem suas bocas gigantes. Habitando águas profundas (doces e salgadas), escondem-se sob barcos de pesca esperando para puxar os pescadores pelo anzol.</p><p><strong>Nomes: </strong>Manda-braba, Sabre-presas, Uivador, Boca-falante</p><h3>Habilidades</h3><p><strong class=\"ability\">Dentes Sabre</strong> Em um Acerto Crítico, o alvo fica <strong>SANGRANDO</strong> e deve Resistir a Ferimentos.</p><p><strong class=\"ability\">Engolir</strong> Se um peixe-sabre-serra Acertar um alvo <strong>SANGRANDO</strong>, esse alvo fica <strong>ENGOLFADO</strong>.</p><h3>Vulnerabilidades</h3><p>Peixes-sabre têm medo natural de jacarés e tubarões-ligre, nadando para longe se acreditarem que tais bichos estão por perto. Eles também amam vermichupetas e abandonarão tudo para devorá-los.</p><h3>Combate</h3><p>Um peixe-sabre-serra é um perseguidor, às vezes caçando barcos por horas antes de atacar. Prefere não se envolver em briga direta com suas presas, preferindo alvos <em>Pequenos</em> e os fugitivos. Depois que um peixe-sabre-serra engole alguém, ele recua para as profundezas da água para terminar de digerir.</p><h3>Manufatura</h3><p>Peixe-Sabre Refogado (Culinária ) Componentes: Filé de Peixe-Sabre. Efeito: Rações Gourmet que curam 2 de Coragem.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande/Enorme",
+   "Solo",
+   "Aquático"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Peixe-sabre-serra",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/peixe-sabre-serra.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 146
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Hbd6hnoXRAWPhGBI"
+}

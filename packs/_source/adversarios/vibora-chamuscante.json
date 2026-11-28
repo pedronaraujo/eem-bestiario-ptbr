@@ -1,0 +1,78 @@
+{
+ "_id": "cTgZqrDBK1IzZmc2",
+ "name": "Víbora Chamuscante",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/vibora-chamuscante.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 185</em></p><p>Seu nome vem não apenas de sua cor vibrante e flamejante, mas do efeito de seu veneno letal. A mordida de uma víbora--chamuscante é semelhante a ser espetado por um atiçador em brasa. O veneno avança pela corrente sanguínea como chumbo derretido: grosso, lento e insuportavelmente quente. A única cura natural conhecida para a mordida de uma víbora chamuscante, além de um antídoto para veneno, é a <strong>ERVA-PRESA</strong>.</p><h3>Habilidades</h3><p><strong class=\"ability\">Mordida Incandescente</strong> Em um Acerto 9+, o alvo fica <strong>ENVENENADO</strong> e sofre –1 de Coragem máxima até ser curado (Teste de Vitalidade para resistir).</p><h3>Vulnerabilidades</h3><p>Víboras chamuscantes detestam <strong>ERVA-PRESA</strong> pois neutraliza seu veneno. Um enxame inteiro de víboras chamuscantes se dispersará com o cheiro dela.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Víbora Chamuscante",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/vibora-chamuscante.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 185
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!cTgZqrDBK1IzZmc2"
+}

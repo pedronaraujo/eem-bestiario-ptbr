@@ -1,0 +1,85 @@
+{
+ "_id": "IHbNNI88HuVSlWao",
+ "name": "Kobold",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/kobold.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 106</em></p><p>Frequentemente os rivais naturais dos gnomos, têm apenas alguns centímetros a mais de altura que suas contrapartes e variam muito em temperamento. São conhecidos por seus grandes olhos arredondados que brilham como poços sob o luar, e são cobertos por pelo oleoso, em tons que vão do azul sujo ao avelã. Adversários kobolds se dedicam a importunar, enganar e pregar peças mórbidas em outras criaturas e bichos. Usando feitiçaria enganosa, eles se deliciam com transmogrificações, transformando besouros em pássaros e cobras em coelhos, tudo por uma risada fugaz e gargalhante.</p><p><strong>Nomes:</strong> Gagra, Squeem, Izzek, Shankie</p><h3>Habilidades</h3><p><strong class=\"ability\">Transmogrificar</strong> Uma vez a cada 2 rodadas, pode tentar transmogrificar um alvo, que deve fazer um Teste de Vitalidade:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo é transmogrificado e sofre uma <strong>MALDIÇÃO</strong> aleatória (pág. 190).</td></tr><tr><td><strong>3–5</strong></td><td>O alvo é transmogrificado por 1d4 rodadas.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo fica <strong>ATORDOADO</strong>.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo não é afetado.</td></tr><tr><td><strong>12+</strong></td><td>O alvo fica imune a Transmogrificar até o fim do Conflito.</td></tr></tbody></table><p><strong>1d6 Transmogrificações Aleatórias</strong></p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td>Mosca</td></tr><tr><td><strong>2</strong></td><td>Salamandra</td></tr><tr><td><strong>3</strong></td><td>Sapo</td></tr><tr><td><strong>4</strong></td><td>Rato</td></tr><tr><td><strong>5</strong></td><td>Cebola</td></tr><tr><td><strong>6</strong></td><td>Planta em Vaso</td></tr></tbody></table><p><strong class=\"ability\">Distorção Esquisita</strong> Uma vez por rodada, pode alterar qualquer terreno e flora natural, curvando, torcendo e distorcendo conforme seu desejo e comando. Isso pode permitir que manipule plantas para atacar como uma pantuca, ou até mesmo abrir buracos no chão (área de efeito limitada a 60 centímetros x Nível).</p><h3>Social</h3><p>Adversários kobolds são trapaceiros natos e podem fazer acordos que não têm intenção de honrar. Mesmo que a Negociação com um adversário kobold seja bem-sucedida, isso não garante que o kobold não vá distorcer um pouco o acordo. Frequentemente a melhor forma de negociar com um adversário kobold é apelar para seu perverso senso de humor.</p><h3>Combate</h3><p>A maioria dos adversários kobolds não tem intenção de atacar abertamente seus inimigos com coisas pontiagudas e afiadas; em vez disso, eles se divertem em ser mais espertos e atormentá-los. Eles tentam Transmogrificar o inimigo de aparência mais forte primeiro, e então usam Distorção Esquisita para alterar o terreno a seu favor: emaranhando inimigos, atacando--os ou escapando por buracos e importunando-os.</p><h3>Derrota</h3><p>Se um adversário kobold não tem motivo para lutar até a morte, ele tenta minimizar todo o Conflito como se fosse uma grande piada. Tenta apaziguar as coisas dando um ou dois itens aos vencedores; no entanto, há uma chance de 1 em 6 de tais itens serem <strong>AMALDIÇOADOS</strong>.</p><h3>Vitória</h3><p>Adversários kobolds vitoriosos deixam suas vítimas transmogrificadas, amaldiçoadas e confusas, pegando o que querem e saindo disparados.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo/Grupo",
+   "Lacaios",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Kobold",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/kobold.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 106
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!IHbNNI88HuVSlWao"
+}

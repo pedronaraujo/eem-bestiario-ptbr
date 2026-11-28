@@ -1,0 +1,78 @@
+{
+ "_id": "bKWqgmv5Q7aoVgwG",
+ "name": "Saparrão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/saparrao.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 161</em></p><p>Bichos anfíbios pequenos, gelatinosos e sorridentes, com um ouvido para música que deixaria o melhor bardo com inveja. Esses cantores similares a sapos cantam juntos em harmonia cativante, mas só porque são divertidos não significa que não sejam perigosos. Os refrões estilosos dos saparrões têm tendência a invocar infortúnio para aqueles que cruzam seu caminho. Viajantes consideram essas ocorrências estranhas uma maldição, mas gnomos sábios são gratos pela música, pela chuva e pelos habitantes que os saparrões trazem.</p><h3>Habilidades</h3><p><strong class=\"ability\">Cantoria de Saparrão</strong> Saparrões cantam músicas cativantes que têm efeitos variados. Role 1d6:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td>Uma tempestade violenta chega, causando 1d6 de Pavor a todos os alvos e Desvantagem em seu Teste de Viagem.</td></tr><tr><td><strong>2–3</strong></td><td>Perde um dia por causa da cantoria de um saparrão.</td></tr><tr><td><strong>4–6</strong></td><td>Um Intruso Errante é atraído pela canção. Role 1d10 na Tabela de Reação.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Saparrões estão sempre cantando no tom certo, mas se perderem o ritmo e o tom for perdido por uma cantoria profundamente ruim, os efeitos cessam imediatamente.</p>",
+  "dread": "-",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Saparrão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/saparrao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 161
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!bKWqgmv5Q7aoVgwG"
+}

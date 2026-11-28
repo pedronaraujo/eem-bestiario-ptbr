@@ -1,0 +1,82 @@
+{
+ "_id": "jdjO9qDBaJd2gugw",
+ "name": "Lesma Azeda",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/lesma-azeda.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–4 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 112</em></p><p>Essas lesmas grandes e encorpadas habitam cavernas e túneis, reconhecíveis por seu cheiro azedo e pela constante transpiração de uma gosma contendo uma toxina especial. Sua gosma não só é venenosa, mas também é a causa da carapaça quase impenetrável da lesma azeda. Sabe-se que herbalistas transformam a gosma em uma poção que concede invulnerabilidade temporária a quem bebe.</p><p><strong>Nomes: </strong>Runk, Hurb, Slimorn, Blunch</p><h3>Habilidades</h3><p><strong class=\"ability\">Gosma do Enfraquecimento</strong> Alvos, atacantes corpo a corpo e qualquer um que toque a gosma da lesma azeda devem fazer um Teste de Vitalidade. Em um 5–, ficam <strong>ENFRAQUECIDOS</strong>.</p><p><strong class=\"ability\">Carapaça Invulnerável</strong> Uma vez por Combate, pode Bloquear todo o Pavor de um único ataque.</p><p><strong class=\"ability\">Atropelar</strong> A cada 3 rodadas, a lesma azeda pode atacar 1d4 alvos em Curta distância. Em um Acerto 9+, os alvos são derrubados, ficando <strong>PROSTRADOS</strong> e cobertos de Gosma do Enfraquecimento.</p><h3>Vulnerabilidades</h3><p>Armas contundentes causam +2 de Pavor contra lesmas azedas. Lesmas azedas têm fraqueza a sal, mas é preciso uma grande quantidade para afetá-las.</p><h3>Social</h3><p>Lesmas azedas oscilam entre muito dóceis e surpreendentemente hostis. São incrivelmente lentas para falar, e Negociar com uma exige grande paciência, já que elas arrastam a conversa. Algumas ficam frustradas e hostis se as pessoas forem impacientes. Lesmas azedas amam comida, especialmente os pratos gourmet dos povos. Como efeito colateral de seu metabolismo complexo, são necessárias muitas calorias para manter sua gosma transpirando constantemente. A privação de comida pode causar uma fúria faminta.</p><h3>Combate</h3><p>Lesmas azedas são fortes e abordam qualquer Conflito como um aríete. Seu pé musculoso e carapaça dura as tornam excelentes combatentes, que literalmente rolam sobre seus oponentes para esmagá-los. Enquanto isso, sua gosma enfraquece os inimigos em contato com ela, formando uma combinação poderosa.</p><h3>Derrota</h3><p>Como lesmas azedas são naturalmente lentas, não têm chance de fugir. Uma lesma azeda que não esteja louca de fome se retrai para dentro de sua carapaça para aceitar relutantemente a derrota.</p><h3>Vitória</h3><p>Lesmas azedas comem suas presas, a menos que sejam desagradáveis. Vítimas com muitos equipamentos são um grande desestímulo. Elas levam tempo separando equipamento de suas presas e absolutamente detestam mortos-vivos.</p><h3>Manufatura</h3><p><strong>Poção de Quase-Invulnerabilidade (Alquimia)</strong> Componentes: Gosma de Lesma Azeda + <strong>FLOR-DAS-PROFUN-DEZAS</strong>. Efeito: Bloqueia todo o Pavor de um único ataque nas próximas 24 horas.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Lesma Azeda",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/lesma-azeda.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–4",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 112
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!jdjO9qDBaJd2gugw"
+}

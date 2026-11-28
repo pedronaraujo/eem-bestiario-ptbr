@@ -1,0 +1,83 @@
+{
+ "_id": "KZqKNGfLUlGiU6rl",
+ "name": "Vulcanoide",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/vulcanoide.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 187</em></p><p>Criaturas misteriosas e primordiais compostas de rocha vulcânica e magma que habitam vulcões e o núcleo do mundo. Alguns dizem que vulcanoides foram criados por um acidente mágico calamitoso nas mãos de um mago, há milhares de anos. O mago, tentando acalmar um vulcão em erupção, em vez disso despertou seu espírito, que explodiu em um milhão de vulcanoides.</p><p><strong>Nomes:</strong> Krag, Voltag, Shosh, Zava</p><h3>Habilidades</h3><p><strong class=\"ability\">Veias de Magma</strong> Quando um vulcanoide sofre 4+ de Pavor em um único Acerto, magma jorra, causando 1d4 de Pavor a todos em Curta distância.</p><p><strong class=\"ability\">Área de Explosão</strong> Uma vez por Combate, pode explodir e derrubar o ambiente no entorno para prejudicar seus inimigos. Todos os alvos em Curta e Média distância da área de explosão sofrem Pavor (Teste de Agilidade para resistir).</p><p><strong class=\"ability\">Erupção</strong> Uma vez por Combate, pode entrar em erupção numa explosão de rocha e magma líquido, destruindo-se no processo. A explosão causa Pavor a todos os alvos em Curta e Média distância (Teste de Agilidade para resistir).</p><h3>Vulnerabilidades</h3><p>Se encharcados com água fria, gelo ou qualquer substância que possa sufocar fogo, rolam Pavor com Desvantagem.</p><h3>Social</h3><p>Vulcanoides falam em gorgolejos lentos e crepitantes. Embora sua cultura seja bastante estranha, eles valorizam trabalho criativo e esforçado. Frequentemente, podem ser encontrados reconstruindo vulcões ou montanhas que acreditam precisar de cuidados, como jardins flamejantes. Vulcanoides não são tão agressivos se deixados em paz, mas se perturbados, ou se seus lares forem invadidos ou danificados, retaliarão com fúria flamejante.</p><h3>Combate</h3><p>Vulcanoides podem atacar à distância, atirando magma de suas mãos. Usam seu ambiente a seu favor: derrubando pedras, arremessando rochas, ateando fogo, tudo para destruir ou desorientar qualquer um que os ameace. Quando reduzidos a baixa Coragem, alguns escolhem Erupção, sacrificando-se pelo bem de sua colônia.</p><h3>Derrota</h3><p>Uma vez perturbados, vulcanoides são difíceis de convencer a sair de sua fúria flamejante. Frequentemente o melhor que se pode obter é persuadir vulcanoides a recuar ou deixar uma área. Em casos raros, podem ser persuadidos a ajudar na construção de algo.</p><h3>Vitória</h3><p>Vulcanoides que Derrotaram seus inimigos às vezes os encarceram em uma prisão de rocha, onde não podem mais ameaçar ninguém, similar a ser petrificado em pedra.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Grupo"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Vulcanoide",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/vulcanoide.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 187
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!KZqKNGfLUlGiU6rl"
+}

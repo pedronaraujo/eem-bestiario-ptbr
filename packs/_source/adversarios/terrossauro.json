@@ -1,0 +1,82 @@
+{
+ "_id": "drbsxx8mbu5h79Ea",
+ "name": "Terrossauro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/terrossauro.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 1,
+  "class": "champion",
+  "courage": {
+   "max": 20,
+   "value": 20
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 3–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 171</em></p><p>Enormes lagartos predadores voadores cuja aparência aterrorizante e guincho fizeram com que marinheiros da Costa dos Velhacos batizassem a famosa Ilha do Terror em homenagem às bestas. Terrossauros são extraordinariamente longevos, e muitos dos povos presumem que os bichos devem ser relacionados aos dragões de outrora. Embora possuam considerável fortitude e força, carecem da inteligência de seus supostos parentes distantes. Essa qualidade bestial do terrossauro tem tentado muitos cavaleiros Felmog tolos a tentar domá-los como montarias voadoras em uma de suas missões, arriscando a vida e os membros para provar seu valor.</p><p><strong>Nomes:</strong> Asa-Gancho, Mordida-pavor, Paira-Morte, Bico-cruel</p><h3>Habilidades</h3><p><strong class=\"ability\">Força Esmaga-Pedras</strong> Pavor sempre ignora Bloqueio, e todos os Testes de Perícia Física contra eles sofrem Desvantagem.</p><p><strong class=\"ability\">Amaciar</strong> Em um Acerto Crítico, o terrossauro agarra o alvo, voa pelos ares e o solta, deixando-o <strong>ATORDOADO</strong> e <strong>PROSTRADO</strong>.</p><p><strong class=\"ability\">Guincho Aterrorizante</strong> A cada 2 rodadas, pode guinchar, causando medo extremo. Todos os alvos em Curta, Média e Longa distância devem fazer um Teste de Brio:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo fica <strong>PARALISADO</strong> de medo.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo derruba suas armas e fica <strong>APAVORADO</strong>.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo sofre –1 em seu próximo Teste.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo não é afetado.</td></tr><tr><td><strong>12+</strong></td><td>O alvo é tomado de coragem, ganhando +1 em seu próximo Teste.</td></tr></tbody></table><p><strong class=\"ability\">Ataque Planado</strong> Uma vez a cada 3 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância, antes de voar de volta para Longa distância. Apenas armas à distância podem Contra-atacar um Ataque Planado.</p><h3>Vulnerabilidades</h3><p>Terrossauros têm visão fraca, apesar de serem predadores aéreos. Em vez disso, dependem de um bico extremamente sensível que pode captar cheiros por quilômetros. Se um cheiro for confundido, eles têm dificuldade para mirar sua presa.</p><h3>Combate</h3><p>Terrossauros usam seu guincho aterrorizante para assustar inimigos, enquanto atacam de cima. Contra inimigos fortes, usam seu Ataque Planado como sua Ação final em uma rodada para criar distância. São espertos o suficiente para tentar neutralizar atacantes à distância, mas além disso, ou focam em mirar a presa mais fraca, ou no combatente que está causando mais dano.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Voador"
+  ],
+  "level": 3,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Terrossauro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/terrossauro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 171
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!drbsxx8mbu5h79Ea"
+}

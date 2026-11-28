@@ -1,0 +1,81 @@
+{
+ "_id": "uqv9jk4LkgZT1k87",
+ "name": "Glugo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/glugo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 89</em></p><p>Bichos desajeitados nativos dos pântanos e brejos de Eem. Pelo que se sabe, passam a maior parte de suas horas acordados se alimentando languidamente de algas e insetos do brejo enquanto mugem contentes. Glugos são bastante fortes, impulsionando seu corpo através de pântanos turvos com suas pernas musculosas gigantes que nunca atolam na lama. Exploradores de pântano espertos domesticam glugos para montá-los e atravessar os pântanos mais densos.</p><p><strong>Nomes: </strong>Rooga, Moo, Olho-sonolento, Rabugento</p><h3>Habilidades</h3><p><strong class=\"ability\">Mestre da Lama</strong> Ganha +1 de Ataque e se move sem impedimentos quando está na lama, brejo ou pântano.</p><p><strong class=\"ability\">Pisão na Lama</strong> Em um Acerto 9+, o alvo é derrubado, ficando <strong>PROS-TRADO</strong> e <strong>ENREDADO</strong>. Se estiver sob lama ou água, o alvo se torna <strong>ENGOLFADO</strong> em vez disso.</p><h3>Vulnerabilidades</h3><p>Glugos são menos eficazes quando não estão submersos em lama, tendo pouca agilidade lateral e dificuldade para se virar rapidamente. Também têm metabolismo rápido e precisam pastar constantemente. Alimentar um glugo com <strong>MUSGO-DO--BREJO</strong>, mucilascos, vermichupetas ou sanguessuguinhas o acalma, e talvez o torna um amigo.</p><h3>Combate</h3><p>Glugos chutam com suas pernas poderosas e saltam sobre inimigos para enterrá-los na lama. São mestres de seu domínio e raramente perseguem fora d'água. Se superados, glugos se enterram no fundo de uma poça de lama para se esconder.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Glugo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/glugo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "B"
+   ],
+   "page": 89
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!uqv9jk4LkgZT1k87"
+}

@@ -1,0 +1,82 @@
+{
+ "_id": "cVqZ2RoCT0ePdJEz",
+ "name": "Ettin",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/ettin.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 3–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 68</em></p><p>Criaturas enormes e peludas, de focinho comprido. Ettins geralmente não são muito brilhantes, mas são bastante astutos quando se trata de trocadilhos e insultos. Eles adoram zombar uns dos outros e adoram disputar em jogos competitivos. Acima de tudo, gostam de brincar com a presa. Se estiverem com fome, vagam calmamente mordiscando frutas, nozes e matando passarinhos com um estalar de dedos. Se estão famintos ou apenas de mau humor, ettins atacam rebanhos de gado, aldeias e importunam viajantes em passagens nas montanhas.</p><p><strong>Nomes: </strong>Bludok, Thrag, Esmaga, Malvado</p><h3>Habilidades</h3><p><strong class=\"ability\">Arremesso de Pedra</strong> Pode arremessar uma pedra (supondo que haja uma por perto) em um alvo em Longa ou Remota distância. Em um Acerto Crítico, a pedra estilhaça e explode, também causando metade do Pavor a qualquer um em Curta distância ao alvo.</p><p><strong class=\"ability\">Golpe Varredor</strong> Uma vez por rodada, pode atacar 1d4 alvos em Curta distância.</p><p><strong class=\"ability\">Uivo</strong> Uma vez por Combate, quando reduzido a 5– de Coragem, um ettin <em>Solo</em> uiva, chamando seus irmãos. 1d4 Ettins chegam ao local em 1d4 rodadas.</p><h3>Vulnerabilidades</h3><p>Em uma Falha Crítica, um ettin sempre causa o Pavor máximo a si mesmo ou a outro ettin em Curta ou Média distância.</p><h3>Social</h3><p>Acima de tudo, ettins querem comer coisas. Mas se têm algum vício, é que gostam de brincar com a comida, tendo grande prazer em importunar, cutucar e zombar de sua presa. Quando em grupos, ettins assumem uma mentalidade de multidão e se incentivam mutuamente nesse aspecto. Embora isso os torne mais ameaçadores, também significa que são propensos a brigar entre si se adequadamente enganados ou confundidos.</p><h3>Combate</h3><p>Ettins dependem de sua força bruta para esmagar e golpear os outros. Frequentemente empunhando troncos de árvores e arremessando pedras, eles causam dano devastador a múltiplos alvos ao mesmo tempo. São desajeitados e lentos, no entanto, e podem ser superados em manobra e astúcia. Se um ettin acidentalmente machucar outro ettin, eles tendem a largar tudo e lutar entre si.</p><h3>Derrota</h3><p>Quando Derrotados, ettins gemem e choramingam miseravelmente, ou se submetem aos termos dos vencedores, ou recuam para suas cavernas. A notícia sobre um inimigo forte e terrível provavelmente se espalhará entre os ettins locais.</p><h3>Vitória</h3><p>Se vitoriosos, eles penduram os perdedores em uma gaiola feita de ossos. Então, provavelmente vão buscar especiarias e ervas na natureza que combinem bem com seu futuro banquete; no entanto, um grupo sempre deixa um ou dois ettins para trás para guardar os cativos.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo/Grupo"
+  ],
+  "level": 3,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Ettin",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/ettin.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 68
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!cVqZ2RoCT0ePdJEz"
+}

@@ -1,0 +1,84 @@
+{
+ "_id": "SR0kcXfkQScD366N",
+ "name": "Anorque",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/anorque.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 17</em></p><p>Conhecidos por suas caravanas mercantes que vagam tanto pelas Subterras quanto pelas Sobreterras, eles procuram criaturas raras para adicionar a suas coleções. Embora alguns falem a Língua do Povo, os anorques se comunicam entre si por meio de assobios guturais e berros estomacais, que outros povos têm dificuldade de traduzir. Mas pouca interação verbal é necessária ao encontrar anorques na natureza. Ou você fica deslumbrado com sua exibição de riquezas, ou é capturado e adicionado à sua bizarra coleção de desafortunados subterrâneos.</p><p><strong>Nomes: </strong>Drg, Gunda, Myrn, Rogo</p><h3>Habilidades</h3><p><strong class=\"ability\">Captura</strong> Uma vez por Combate, três ou mais anorques podem combinar suas Ações para fazer um único Ataque (+1 de Ataque para cada anorque adicional acima de 3) para capturar um alvo. Em um Acerto 6+, o alvo é <strong>ENREDADO</strong> com uma rede ou corda. Após 1 rodada, a rede/corda se contrai, e o alvo não pode se soltar sem ajuda.</p><p><strong class=\"ability\">Cuspe-de-fogo (B, Cm)</strong> Brutos e Campeões anorques empunham armas à distância chamadas cuspes-de-fogo, que são na verdade lagartos mágicos das Subterras amarrados a paus que cospem bolas de chamas. Em um Acerto 9+, o alvo fica <strong>QUEIMANDO</strong>. Os lagartos são chamados de skurgs na língua anorque e devem comer uma Ração por dia para funcionar.</p><h3>Social</h3><p>Anorques em caravanas patrulham as Subterras e Sobreterras em busca de riquezas, especialmente bichos e criaturas para adicionar a suas coleções imorais. Geralmente não desejam nada além dessas duas coisas. Se o preço for justo, anorques podem se engajar em troca de bens para apaziguar hostilidades. Eles frequentemente têm Componentes de todos os tipos à mão. Anorques individuais que se integraram à sociedade em geral são menos rígidos em seu modo de vida e muito mais cosmopolitas; estes não infligem Desvantagem em Negociar.</p><h3>Combate</h3><p>Anorques mantêm lacaios, que frequentemente incluem quobs, mungos, weorgs, vermichupetas e gogomelos, entre muitos outros. Eles os soltam de suas gaiolas e correntes e os incentivam a atacar seus inimigos como primeira linha de ataque, enquanto anorques com cuspes-de-fogo atacam à distância. Anorques armados com redes e cordas tentam capturar indivíduos de povos incomuns, enquanto outros empunham armas como martelos e espadas-foice. Se os anorques estiverem defendendo uma caravana, eles ganham tempo para que as carroças e vagões fujam da área.</p><h3>Derrota</h3><p>Quando anorques percebem que sua derrota é iminente, eles tentam recuar para seu grupo principal se os outros conseguirem deixar a área. Caso contrário, anorques se rendem aos vencedores. Anorques esperam ser roubados, pois quase todo anorque já foi despojado de seus pertences em algum momento de suas vidas.</p><h3>Vitória</h3><p>Se anorques derrotam um grupo de inimigos, eles tomam os pertences dos inimigos e enfiam os prisioneiros em gaiolas, já transbordando com todo tipo de criatura. Sua intenção é geralmente vender suas novas aquisições para algum comprador perverso no mercado ilegal das Subterras, ou em algum outro centro das Sobreterras para negócios ilícitos e obscuros.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Grupo/Horda",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "2 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Anorque",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/anorque.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 17
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!SR0kcXfkQScD366N"
+}

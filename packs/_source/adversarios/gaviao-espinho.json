@@ -1,0 +1,82 @@
+{
+ "_id": "TQLe0edeRuTec9Da",
+ "name": "Gavião-espinho",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gaviao-espinho.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 83</em></p><p>Gaviões-espinho têm garras afiadas como navalhas cobertas de espinhos. São companheiros de caça valorizados por qualquer um corajoso o suficiente para domar um, pois suas pernas e pés espinhosos estraçalham os braços de domadores inexperientes. Cavaleiros Felmog costumam viajar com um gavião-espinho engaiolado como símbolo da força e destemor do cavaleiro.</p><p><strong>Nomes:</strong> Lorde Flagelo, Asa-longe, Garra-da-rainha, Evicera</p><h3>Habilidades</h3><p><strong class=\"ability\">Mergulho de Bombardeio</strong> Pode investir e atacar um alvo em Longa ou Remota distância, causando o dobro de Pavor.</p><p><strong class=\"ability\">Garras Espinhosas</strong> Pode fazer um Ataque de Garras Espinhosas. Em um Acerto 9+, o alvo fica <strong>SANGRANDO</strong> e fica <strong>ENREDADO</strong>.</p><h3>Vulnerabilidades</h3><p>Devido à natureza dos pés espinhosos de um gavião-espinho, eles podem se enroscar em tecidos fluidos e redes. Caçadores Felmog giram suas capas sobre os pés de um gavião-espinho caso a ave se torne agressiva demais.</p><h3>Combate</h3><p>Gaviões-espinho mergulham direto dos céus, às vezes recuando para fora de alcance para mergulhar novamente até enfraquecerem seu alvo. Sempre atacam primeiro personagens e bichos <em>Pequenos</em>, como boblins, muçaros, gogomelos e animais de estimação.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Gavião-espinho",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gaviao-espinho.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "B"
+   ],
+   "page": 83
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!TQLe0edeRuTec9Da"
+}

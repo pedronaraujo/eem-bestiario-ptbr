@@ -1,0 +1,83 @@
+{
+ "_id": "vTcJsWcP0bx9d8jF",
+ "name": "Dragonete",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/dragonete.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 53</em></p><p>Caçadores e voadores ágeis que planam nos céus em busca de presas, frequentemente em pares. Assim como seus parentes mais poderosos, os dragões, dragonetes compartilham uma propensão ao acúmulo. Mas em vez de tesouro, dragonetes acumulam pilhas de ossos e crânios, nos quais dormem como em uma toca. Variam em cor e capacidades com base em seu ambiente: dragonetes vermelhos (montanhas), dragonetes azuis (rios e costas), dragonetes negros (pântanos) e dragonetes verdes (florestas, planícies).</p><p><strong>Nomes:</strong> Olho-triste, Putrífex, Rosnado, Azedo</p><h3>Habilidades</h3><p><strong class=\"ability\">Tipo de Dragonete</strong> Role 1d4 ou escolha o tipo de dragonete:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Vermelho. </strong>Imune a fogo. Uma vez a cada 2 rodadas, pode soprar uma bola de fogo como um Ataque à distância. O alvo e qualquer um em Curta distância a ele sofrem 3d6 de Pavor (Teste de Agilidade para reduzir o Pavor à metade).</td></tr><tr><td><strong>2</strong></td><td><strong>Azul. </strong>Imune a frio. Uma vez a cada 2 rodadas, pode soprar uma poderosa corrente de água congelante como um Ataque à distância, causando 2d6 de Pavor ao alvo, derrubando-o e deixando-o <strong>PROS-TRADO</strong>, além de empurrá-lo uma faixa de distância para longe.</td></tr><tr><td><strong>3</strong></td><td><strong>Negro. </strong>Imune a doenças e <strong>MALDIÇÕES</strong>. Uma vez a cada 2 rodadas, pode soprar uma nuvem ácida que causa 1d10 de Pavor a todos os alvos em Curta e Média distância e destrói itens metálicos <em>Mundanos</em>.</td></tr><tr><td><strong>4</strong></td><td><strong>Verde. </strong>Imune a veneno. Uma vez por rodada, pode cuspir veneno em um alvo em Curta ou Média distância. Em um Acerto 9+, o alvo fica <strong>ENVENENADO</strong>.</td></tr></tbody></table><p><strong class=\"ability\">Ataque Planado</strong> Uma vez a cada 2 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância antes de voar de volta para Longa distância. Apenas armas à distância podem Contra-atacar um Ataque Planado.</p><h3>Vulnerabilidades</h3><p>Armas de #[aço frio] causam +2 de Pavor contra dragonetes.</p><h3>Social</h3><p>Dragonetes possuem personalidades travessas e às vezes francamente sádicas. São conhecidos por atormentar e zombar de viajantes, ou persegui-los silenciosamente à distância. Embora exalem uma confiança brutal, sentem-se inseguros com suas limitações em comparação com os dragões e não aceitam bem insultos visando seu intelecto e tamanho inferiores. Dragonetes podem ser convencidos a fazer coisas precipitadas e tolas para provar seu valor nesse aspecto. Em última análise, dragonetes desejam comida, ossos (para acumular) e poder para ostentar — geralmente dominando um território.</p><h3>Combate</h3><p>Dragonetes preferem atacar em espaços abertos onde possam planar e recuar livremente. Usam sua arma de sopro sempre que disponível e eliminam primeiro inimigos de aparência mais fraca. Quando lutam em áreas confinadas ou florestadas, atacam e depois recuam para cobertura para evitar serem cercados.</p><h3>Derrota</h3><p>Dragonetes fogem para os céus quando mortalmente feridos, gritando e praguejando. Sendo bastante territoriais, guardam rancor profundo contra aqueles que os expulsaram.</p><h3>Vitória</h3><p>Para um dragonete, presas Derrotadas são como pequenos invólucros de carne que guardam sua recompensa de ossos. Obviamente, isso não é bom para vertebrados, mas às vezes dragonetes estão mais interessados em passar uma mensagem intimidante a seus inimigos do que ganhar uma recompensa.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Dragonete",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/dragonete.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 53
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!vTcJsWcP0bx9d8jF"
+}

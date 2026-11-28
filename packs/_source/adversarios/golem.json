@@ -1,0 +1,83 @@
+{
+ "_id": "rWpGDb83Mw8xA3Y3",
+ "name": "Golem",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/golem.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 92</em></p><p>São seres mágicos construídos por feiticeiros e magos como servos e protetores. Mantidos coesos e animados por runas poderosas, golens são construídos de materiais variados que determinam suas capacidades. No entanto, poucos golens foram criados desde a era dos magos. E embora os que restaram tenham resistido ao teste do tempo e se mostrado incrivelmente resilientes, eles estão frequentemente vagando sem propósito, perdidos.</p><p><strong>Nomes: </strong>Atouk, Urlo, Brynk, Vortan</p><h3>Habilidades</h3><p><strong class=\"ability\">Material Mágico</strong> Role 1d6 ou escolha o tipo do golem:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Pedra.</strong> O tipo mais comum de golem. Ganha +1 de Bloqueio (exceto contra armas contundentes).</td></tr><tr><td><strong>2</strong></td><td><strong>Bronze.</strong> Magos frequentemente criavam golens de bronze para preencher fileiras de exércitos. 3 Ações por rodada, em vez de 2.</td></tr><tr><td><strong>3</strong></td><td><strong>Gelo.</strong> Encantado com magia para nunca derreter. Uma vez por Conflito, pode congelar 1d4 alvos em Curta e Média distância, deixando-os <strong>PARALI-SADOS</strong> em seus lugares (Teste de Vitalidade para resistir). Ganha +1 de Bloqueio (exceto contra armas contundentes e contra fogo).</td></tr><tr><td><strong>4</strong></td><td><strong>Obsidiana.</strong> Afiado e imponente. Ganha +1 de Ataque e +3 de Pavor.</td></tr><tr><td><strong>5</strong></td><td><strong>Barro. </strong>Maleável e pegajoso. Em um Acerto 6–8 contra o golem, o atacante fica <strong>LENTO</strong> por 2 rodadas. Sofre metade do Pavor de armas contundentes.</td></tr><tr><td><strong>6</strong></td><td><strong>Meteórico. </strong>Tão mortal quanto valioso. Ganha +2 de Bloqueio e 1d12 de Pavor. Sofre metade do Pavor de magia e itens <em>Mágicos</em>.</td></tr></tbody></table><h3>Social</h3><p>Golens são geralmente solitários, mas há casos em que magos criaram grupos ou exércitos de golens. Frequentemente são encontrados no lugar exato em que foram construídos muitos anos atrás, deixados para acumular vegetação e poeira, guardando algo valioso ou importante. Mas quanto mais tempo passou, mais esses construtos diligentes ficaram esquecidos e confusos. No entanto, a mente de um golem é facilmente estimulada e, quando ele se lembra de seu propósito, não mede esforços para cumprir seus deveres. Desde que não se oponham a suas diretivas, golens podem ser úteis e ajudar quem estiver em necessidade. No entanto, os golens de feiticeiros malignos foram construídos à imagem e semelhança dos corações distorcidos e cruéis de seus criadores.</p><h3>Combate</h3><p>Golens são combatentes brutais que investem, golpeiam e esmagam seus inimigos. Não são muito estratégicos em escolher alvos; sua maior preocupação é defender um lugar ou uma coisa.</p><h3>Derrota</h3><p>Golens preferem perecer a falhar em cumprir suas diretivas. No entanto, é possível persuadir um golem a desistir de uma busca fútil e ultrapassada, mas qualquer tentativa sofre Desvantagem.</p><h3>Vitória</h3><p>Golens raramente perseguem seus inimigos. Contanto que tenham protegido aquilo que guardam ou cumprido as diretivas de seu mestre, ficam satisfeitos em afugentar os intrusos.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo/Grande/Enorme",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Golem",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/golem.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 92
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!rWpGDb83Mw8xA3Y3"
+}

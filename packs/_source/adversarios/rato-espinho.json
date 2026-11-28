@@ -1,0 +1,78 @@
+{
+ "_id": "MKrKtGhwJWu3jcD0",
+ "name": "Rato-espinho",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/rato-espinho.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 157</em></p><p>Roedores gigantes com espinhos projetáveis defensivos. Seus espinhos serrilhados são difíceis de remover, liberando uma toxina aromática que cheira a carne crua. Embora não seja ameaçadora por si só, o cheiro forte atrai predadores próximos que espantam ou devoram os atacantes originais dos ratos-espinhos.</p><h3>Habilidades</h3><p><strong class=\"ability\">Barragem de Espinhos</strong> Em um Acerto 6+, o alvo fica com 1 espinho preso para cada 1 de Pavor causado. No início de cada rodada, alvos afetados fazem um Teste de Intruso Errante com chance igual ao número de espinhos presos neles (ex.: 4 espinhos é uma chance de 4 em 6). Eles podem usar uma Ação para remover 1d4+1 espinhos.</p><h3>Vulnerabilidades</h3><p>Ratos-espinhos amam carne crua e se aglomeram para devorá-la.</p><h3>Manufatura</h3><p><strong>Poção de Atração </strong>(Alquimia) Componentes: <strong>ESPINHOS DE RATO-ESPINHO</strong> + Poção de Charme. Efeito: Quando é derramada no solo da natureza, atrai um Intruso Errante amigável para a área.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Rato-espinho",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/rato-espinho.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 157
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!MKrKtGhwJWu3jcD0"
+}

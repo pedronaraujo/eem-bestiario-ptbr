@@ -1,0 +1,2629 @@
+{
+ "_id": "usc97Cpi4V6WOv3v",
+ "name": "Feitiços",
+ "img": "systems/land-of-eem-rpg/assets/tokens/roll.webp",
+ "description": "<p>Feitiços podem ser encontrados em pergaminhos, que são itens de uso único. A menos que especificado de outra forma, os efeitos dos feitiços duram indefinidamente, e o conjurador deve ter linha de visão para o alvo e estar, no máximo, a Longa distância. Todas as referências a [Nível] se referem ao Nível do conjurador. Alguns feitiços são mais livres e abertos do que outros. Se houver neces- sidade de mais detalhes (tamanho, área, duração, poder), o conjurador faz um Teste de Brio para orientar os resultados; no entanto, um resultado ruim não significa que o feitiço falha.</p>",
+ "results": [
+  {
+   "_id": "Sf136z9t5SpGkqBO",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.Sf136z9t5SpGkqBO",
+   "type": "text",
+   "name": "Adagas Venenosas",
+   "description": "Adagas mágicas voam das mãos do conjurador, <strong>ENVENENANDO</strong> automaticamente um alvo.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "gsQ49BnAd7TzkqUO",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.gsQ49BnAd7TzkqUO",
+   "type": "text",
+   "name": "Amnésia de Abner",
+   "description": "Faça um alvo esquecer os últimos #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "u97vqpaSjaFjeDal",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.u97vqpaSjaFjeDal",
+   "type": "text",
+   "name": "Animar",
+   "description": "Anime um objeto inanimado. Ele não pode falar, mas obedece a comandos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "2Q7r37WTQw9xnlLr",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.2Q7r37WTQw9xnlLr",
+   "type": "text",
+   "name": "Armadura de Ossos",
+   "description": "Conceda +2 em Bloqueio a um alvo por uma sessão.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "oWG6eanQYeIferW2",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.oWG6eanQYeIferW2",
+   "type": "text",
+   "name": "Armas Encantadas",
+   "description": "Faça uma arma se tornar Mágica pela sessão. Ela concede +1 em Ataque, +2 em Pavor e brilha com energia azul.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "3h8TKJVb2Zd7hNLg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.3h8TKJVb2Zd7hNLg",
+   "type": "text",
+   "name": "Assustar",
+   "description": "Deixe 1d6 Capangas ou um Bruto <strong>APAVORADOS</strong>.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "p9Z3bav5I5IBoAXI",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.p9Z3bav5I5IBoAXI",
+   "type": "text",
+   "name": "Aumentar",
+   "description": "Faça uma criatura ou item alvo crescer até 10 vezes seu tamanho por #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "SWJeN08fEph7YceC",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.SWJeN08fEph7YceC",
+   "type": "text",
+   "name": "Balada de Fruta-de-Bobamora",
+   "description": "Cante uma balada encantadora que inspira uma multidão, ou torna um alvo cativado pelo conjurador.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "vxJH5Xq7SWVR4HPP",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.vxJH5Xq7SWVR4HPP",
+   "type": "text",
+   "name": "Batedor Feérico de Fifer",
+   "description": "Invoque uma pequena fada que voa sob o comando do conjurador e relata o que encontra. Fica até encontrar outras fadas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "WTMkCH7YlwBRuphM",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.WTMkCH7YlwBRuphM",
+   "type": "text",
+   "name": "Bênção",
+   "description": "Ganhe 3 bênçãos aleatórias (veja a tabela de Bênçãos na pág. 232 do <em>Livro Básico</em>).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "8iCdWaff60io1Kc7",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.8iCdWaff60io1Kc7",
+   "type": "text",
+   "name": "Braços de Macarrão",
+   "description": "Os braços do alvo ficam finos e moles por #[Nível] minutos, e ele mal consegue levantar uma adaga, quanto mais realizar tarefas que exigem força.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "j2y36HJyYWUs1w9F",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.j2y36HJyYWUs1w9F",
+   "type": "text",
+   "name": "Caminhada Cronal",
+   "description": "O conjurador e #[Nível] outros no local atual podem voltar no tempo até 1d100 anos no mesmo local. Dura #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "tlUwIDyT0Z1VP8SU",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.tlUwIDyT0Z1VP8SU",
+   "type": "text",
+   "name": "Caminhada das Sombras",
+   "description": "O conjurador e #[Nível] outros podem se mover através de sombras e escuridão sem impedimentos e sem serem detectados por #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "HeOBOECD4o3mdrwT",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.HeOBOECD4o3mdrwT",
+   "type": "text",
+   "name": "Caminhada de Aranha",
+   "description": "O conjurador e #[Nível] outros podem andar em superfícies como uma aranha por #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "jndwtSO9lj2Z8c9c",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.jndwtSO9lj2Z8c9c",
+   "type": "text",
+   "name": "Caminhada de Fantasma",
+   "description": "O conjurador e #[Nível] outros podem atravessar paredes como um fantasma por #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "eT9u3z7cFfzxrTYf",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.eT9u3z7cFfzxrTYf",
+   "type": "text",
+   "name": "Caminhada de Peixe",
+   "description": "O conjurador e #[Nível] outros podem respirar e nadar debaixo d'água como peixes por #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "b1vRb7JeOV4n0hSJ",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.b1vRb7JeOV4n0hSJ",
+   "type": "text",
+   "name": "Caminhada dos Sonhos",
+   "description": "O conjurador e #[Nível] outros podem entrar nos sonhos de um alvo adormecido por #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "LEDk1eQGaTmxe73C",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.LEDk1eQGaTmxe73C",
+   "type": "text",
+   "name": "Capa Invisível",
+   "description": "Torne-se invisível por #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "RKT7joceHaFe3Wz5",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.RKT7joceHaFe3Wz5",
+   "type": "text",
+   "name": "Ciclone",
+   "description": "Conjure um pequeno ciclone. Em Combate, ele envolve 1d4 Adversários por 1d4+1 rodadas. Eles não podem escapar, atacar ou ser atacados enquanto estiverem do lado de dentro.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "TUseMTlr3334VPuL",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.TUseMTlr3334VPuL",
+   "type": "text",
+   "name": "Cochilo",
+   "description": "Todos os Capangas em Média distância imediatamente adormecem por #[Nível] minutos. Teste de Brio: Em 6+, Brutos também adormecem; em 12+, Campeões também.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "BpXtc2f8i5cKKdKq",
+   "weight": 1,
+   "range": [
+    21,
+    21
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.BpXtc2f8i5cKKdKq",
+   "type": "text",
+   "name": "Compreensão Instantânea de Garibaldo",
+   "description": "Receba a resposta para um enigma ou quebra-cabeça. Alternativamente, torne-se permanentemente fluente em um idioma.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "yJnFWx2cOMPTBA1t",
+   "weight": 1,
+   "range": [
+    22,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.yJnFWx2cOMPTBA1t",
+   "type": "text",
+   "name": "Construto Vivo de Ashrandir",
+   "description": "Invoque um servo golem (Ataque: +1, Defesa: –1, Coragem: 15, Pavor: 1d10, Bloqueio: +2) por #[Nível] dias.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "20xcBdZ2zTjbtxYU",
+   "weight": 1,
+   "range": [
+    23,
+    23
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.20xcBdZ2zTjbtxYU",
+   "type": "text",
+   "name": "Controle do Clima",
+   "description": "Mude o clima em um Aglomerado de Hexágonos para um tipo desejado por #[Nível] dias.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "fHY9UalVgAC7AhlP",
+   "weight": 1,
+   "range": [
+    24,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.fHY9UalVgAC7AhlP",
+   "type": "text",
+   "name": "Coração de Leão",
+   "description": "Conceda a um alvo uma Ação extra por rodada por #[Nível] rodadas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "MlEqwhwWlSoOERsc",
+   "weight": 1,
+   "range": [
+    25,
+    25
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.MlEqwhwWlSoOERsc",
+   "type": "text",
+   "name": "Derreter",
+   "description": "Derreta metal ou outra substância inorgânica suscetível ao calor. Criaturas em armaduras de metal sofrem 1d12 de Pavor.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "fWGmzf9SyJqtAl3F",
+   "weight": 1,
+   "range": [
+    26,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.fWGmzf9SyJqtAl3F",
+   "type": "text",
+   "name": "Desfeitiço de Jasper",
+   "description": "Anule um feitiço ou desfaça um efeito mágico.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "lYwYLv796xEpooJV",
+   "weight": 1,
+   "range": [
+    27,
+    27
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.lYwYLv796xEpooJV",
+   "type": "text",
+   "name": "Distorcer",
+   "description": "Distorça um objeto ou superfície em uma nova forma de massa aproximadamente equivalente.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "UXoJYt5IqqYwIeyy",
+   "weight": 1,
+   "range": [
+    28,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.UXoJYt5IqqYwIeyy",
+   "type": "text",
+   "name": "Embobrecimento",
+   "description": "Deixe um alvo chocantemente burro por 1 hora. O alvo sofre Desvantagem em Testes de Perícia de Saber durante esse período.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "dRNeyIxWIS0EL5Iv",
+   "weight": 1,
+   "range": [
+    29,
+    29
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.dRNeyIxWIS0EL5Iv",
+   "type": "text",
+   "name": "Encolhimento",
+   "description": "Encolha um alvo para o tamanho Minúsculo por até #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "mivjQl2unBLLRfPP",
+   "weight": 1,
+   "range": [
+    30,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.mivjQl2unBLLRfPP",
+   "type": "text",
+   "name": "Enfeitiçar",
+   "description": "Deixe um alvo <strong>ENFEITIÇADO</strong>. Ele não prejudicará a si mesmo ou a quem ama. Dura #[Nível] rodadas ou, fora de Combate, #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ZowsNG60VYtOdSOz",
+   "weight": 1,
+   "range": [
+    31,
+    31
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.ZowsNG60VYtOdSOz",
+   "type": "text",
+   "name": "Escravo do Miasma",
+   "description": "Invoque um servo <strong>ESQUELETO</strong> morto-vivo, sem inteligência. Se nenhum esqueleto morto estiver presente, o esqueleto chega em 1d6 dias. Role 1d100 com Desvantagem: Em 100, o esqueleto mantém sua inteligência, personalidade e a autonomia que tinha em vida.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "VdllIrqz9ByqKPUb",
+   "weight": 1,
+   "range": [
+    32,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.VdllIrqz9ByqKPUb",
+   "type": "text",
+   "name": "Escudeiro Armadurado de Larbie",
+   "description": "Invoque uma armadura animada que fará as vontades do conjurador por uma sessão. Ela tem +1 em todas as Estatísticas e 20 de Coragem.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "CQVR6pY72rbDyVI9",
+   "weight": 1,
+   "range": [
+    33,
+    33
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.CQVR6pY72rbDyVI9",
+   "type": "text",
+   "name": "Espetacular Feitiço de Regeneração de Telônius",
+   "description": "Cure todos os <strong>FERIMENTOS</strong> e Lesões Permanentes de um alvo e remova as condições <strong>SAN-GRANDO</strong> e <strong>ENVENENADO</strong>.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "6iqlwLDtUEWIBR78",
+   "weight": 1,
+   "range": [
+    34,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.6iqlwLDtUEWIBR78",
+   "type": "text",
+   "name": "Exaustão",
+   "description": "O alvo fica <strong>CANSADO</strong> e se cansa facilmente com atividades físicas. Dura até que ele tenha 2 Descansos Longos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "lgWdnLxuTbNhnSfY",
+   "weight": 1,
+   "range": [
+    35,
+    35
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.lgWdnLxuTbNhnSfY",
+   "type": "text",
+   "name": "Familiar",
+   "description": "Vincule um bicho ou rastejante Pequeno ao conjurador como seu servo mágico.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "bsOKdFwoG3zHIiyO",
+   "weight": 1,
+   "range": [
+    36,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.bsOKdFwoG3zHIiyO",
+   "type": "text",
+   "name": "Florescer",
+   "description": "Faça uma área florescer e se cobrir de vegetação densa.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "9R48sPrxcfMb0pTx",
+   "weight": 1,
+   "range": [
+    37,
+    37
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.9R48sPrxcfMb0pTx",
+   "type": "text",
+   "name": "Força de Gigante",
+   "description": "O alvo automaticamente é bem-sucedido em Testes de Potência para demonstrações de força e inflige +3 de Pavor em combate corpo a corpo por #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "86gz70xlJxmwtP7a",
+   "weight": 1,
+   "range": [
+    38,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.86gz70xlJxmwtP7a",
+   "type": "text",
+   "name": "Fuga de Ilfendorf",
+   "description": "O conjurador e #[Nível] outros automaticamente escapam do Combate e não podem ser perseguidos por aqueles Adversários por #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "y1bVQrVfdS2q3zvC",
+   "weight": 1,
+   "range": [
+    39,
+    39
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.y1bVQrVfdS2q3zvC",
+   "type": "text",
+   "name": "Fumaça do Feiticeiro",
+   "description": "Transforme-se em vapor esfumaçado. O conjurador pode atravessar paredes e é imune a Pavor físico por #[Nível] rodadas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Rs3Cf2287GJcERlr",
+   "weight": 1,
+   "range": [
+    40,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.Rs3Cf2287GJcERlr",
+   "type": "text",
+   "name": "Gafanhotos",
+   "description": "Convoque um enxame de gafanhotos que devasta uma localização ou Hexágono específico.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Dc4RvTb1yR9MPWNf",
+   "weight": 1,
+   "range": [
+    41,
+    41
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.Dc4RvTb1yR9MPWNf",
+   "type": "text",
+   "name": "Ganância do Dragão",
+   "description": "Um alvo fica ganancioso por algo específico e fará de tudo para adquiri-lo por #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "y8GVXo0fbja0cmnB",
+   "weight": 1,
+   "range": [
+    42,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.y8GVXo0fbja0cmnB",
+   "type": "text",
+   "name": "Glamour Feérico",
+   "description": "Lance uma ilusão auditiva ou visual simples para fazer aqueles na área verem ou ouvirem algo que não está realmente ali. Dura #[Nível] x 10 minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "GcifyZvtybSVFmiK",
+   "weight": 1,
+   "range": [
+    43,
+    43
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.GcifyZvtybSVFmiK",
+   "type": "text",
+   "name": "Gnomenclatura",
+   "description": "Fale fluentemente com todos os bichos e animais pela sessão.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ruak3JA40pwNHKmZ",
+   "weight": 1,
+   "range": [
+    44,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.ruak3JA40pwNHKmZ",
+   "type": "text",
+   "name": "Gosma",
+   "description": "Cubra uma superfície ou alvo com gosma escorregadia.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "cJmMEZminWGdjwdH",
+   "weight": 1,
+   "range": [
+    45,
+    45
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.cJmMEZminWGdjwdH",
+   "type": "text",
+   "name": "Inseto Gigante de Fornby",
+   "description": "Invoque um inseto Grande que pode agir como montaria pela sessão. Pode atacar uma vez por rodada em Combate. Ataque: +1, Pavor: 1d8, Defesa: –1, Coragem: 10, Brio: +2.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "OCUL9xTGEBcxPCTw",
+   "weight": 1,
+   "range": [
+    46,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.OCUL9xTGEBcxPCTw",
+   "type": "text",
+   "name": "Invocar",
+   "description": "Invoque um Intruso Errante aleatório com uma rolagem de Reação aleatória.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "O0qfN47ZCXFb8xMc",
+   "weight": 1,
+   "range": [
+    47,
+    47
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.O0qfN47ZCXFb8xMc",
+   "type": "text",
+   "name": "Item Falante",
+   "description": "Imbua permanentemente um item com inteligência e personalidade. Para definir os detalhes, role na tabela de PNJs Aleatórios do <em>Livro Básico</em> (págs. 185 a 188). Arma: concede +1 em Ataque. Armadura: concede +1 em Bloqueio. Ferramenta, Vestuário, Adorno: concede +1 em Testes de Perícia relevantes.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "LKQsZdqROGiqau0S",
+   "weight": 1,
+   "range": [
+    48,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.LKQsZdqROGiqau0S",
+   "type": "text",
+   "name": "Lerdismo",
+   "description": "O alvo fica Lento. Em Combate, ele perde uma ação por rodada por #[Nível] rodadas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "s7rArvJOUiAaGRUH",
+   "weight": 1,
+   "range": [
+    49,
+    49
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.s7rArvJOUiAaGRUH",
+   "type": "text",
+   "name": "Língua do Miasma",
+   "description": "Fale com os mortos e mortos-vivos por #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "HVVXbikvJYQhzYts",
+   "weight": 1,
+   "range": [
+    50,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.HVVXbikvJYQhzYts",
+   "type": "text",
+   "name": "Língua Rúnica",
+   "description": "Detecte e entenda qualquer magia e leia qualquer escrita por uma sessão.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ZY9QDgavvtA74Hb1",
+   "weight": 1,
+   "range": [
+    51,
+    51
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.ZY9QDgavvtA74Hb1",
+   "type": "text",
+   "name": "Localizador Incrível de Ix",
+   "description": "Nomeie uma pessoa ou coisa e saiba a direção em linha reta para localizá-la.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "tGcp6QlYeDL2KSyn",
+   "weight": 1,
+   "range": [
+    52,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.tGcp6QlYeDL2KSyn",
+   "type": "text",
+   "name": "Lufada",
+   "description": "Lance uma rajada de vento poderosa, forte o suficiente para derrubar árvores e pessoas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "vpDo4iSbg8ggpeQc",
+   "weight": 1,
+   "range": [
+    53,
+    53
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.vpDo4iSbg8ggpeQc",
+   "type": "text",
+   "name": "Luz Cegante",
+   "description": "Todos os Adversários em Curta e Média distância ficam Cegos. Adversários subterrâneos e mortos-vivos sofrem 1d12 de Pavor.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "4MsrFSYeEMf4QKYr",
+   "weight": 1,
+   "range": [
+    54,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.4MsrFSYeEMf4QKYr",
+   "type": "text",
+   "name": "Luz de Brasa",
+   "description": "Lance uma chama flutuante mágica tão fraca ou brilhante quanto desejado. Dura a sessão, a menos que seja feita para emitir luz ofuscante (Teste de Vitalidade para resistir a ficar <strong>CEGO</strong>).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "UxXJgaOBrmy4QroX",
+   "weight": 1,
+   "range": [
+    55,
+    55
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.UxXJgaOBrmy4QroX",
+   "type": "text",
+   "name": "Maldição",
+   "description": "Conjure uma <strong>MALDIÇÃO</strong> aleatória (pág. 190).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Sn3bhzhyWEGMldtw",
+   "weight": 1,
+   "range": [
+    56,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.Sn3bhzhyWEGMldtw",
+   "type": "text",
+   "name": "Mão Agarradora",
+   "description": "Um grande braço e mão mágicos se estendem do conjurador até 3 metros x #[Nível].",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "qfkN12L6mzWY7Gnc",
+   "weight": 1,
+   "range": [
+    57,
+    57
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.qfkN12L6mzWY7Gnc",
+   "type": "text",
+   "name": "Metamorfose",
+   "description": "Transforme-se em um bicho Grande ou menor por até #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ZHicaDolEn1LWPcL",
+   "weight": 1,
+   "range": [
+    58,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.ZHicaDolEn1LWPcL",
+   "type": "text",
+   "name": "Mudo de Mileus",
+   "description": "Deixe um alvo incapaz de falar por #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "CYDTdiabfiJPvytN",
+   "weight": 1,
+   "range": [
+    59,
+    59
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.CYDTdiabfiJPvytN",
+   "type": "text",
+   "name": "Mula",
+   "description": "O alvo ganha +20 Espaços de Inventário pela sessão.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "kG16LOprGJ0zAkpf",
+   "weight": 1,
+   "range": [
+    60,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.kG16LOprGJ0zAkpf",
+   "type": "text",
+   "name": "Mungo",
+   "description": "Transforme-se em um mungo por até #[Nível] horas. Capaz de deslizar sob portas e através de rachaduras, e desintegrar um item Mundano dentro do corpo do mungo a cada hora.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "fn0Hc5IDskI0lh3O",
+   "weight": 1,
+   "range": [
+    61,
+    61
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.fn0Hc5IDskI0lh3O",
+   "type": "text",
+   "name": "Muralha de Gelo",
+   "description": "Conjure uma muralha de gelo que pode bloquear passagens, barricar portas ou atrapalhar perseguidores em espaço aberto.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "eXvZ5eIKCfYPUKq0",
+   "weight": 1,
+   "range": [
+    62,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.eXvZ5eIKCfYPUKq0",
+   "type": "text",
+   "name": "Nariz de Dracão",
+   "description": "Sinta o cheiro de qualquer coisa em uma área por uma sessão.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "TFKABKUQCOZDaGID",
+   "weight": 1,
+   "range": [
+    63,
+    63
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.TFKABKUQCOZDaGID",
+   "type": "text",
+   "name": "Noite de Evendra",
+   "description": "A Coragem atual de todos os combatentes é somada e dividida igualmente entre eles. Ninguém pode exceder sua Coragem máxima.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "tTBW0D84KN0TOPG8",
+   "weight": 1,
+   "range": [
+    64,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.tTBW0D84KN0TOPG8",
+   "type": "text",
+   "name": "Num Piscar de Olhos",
+   "description": "Teletransporte-se à vontade para um ponto em Média ou Longa distância dentro da linha de visão por #[Nível] minutos. Ganhe –2 em Defesa em Combate.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "xiA7R6YWZKkr6FZY",
+   "weight": 1,
+   "range": [
+    65,
+    65
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.xiA7R6YWZKkr6FZY",
+   "type": "text",
+   "name": "Ofuscar",
+   "description": "Todos os Capangas e Brutos ficam distraídos por #[Nível] minutos, ou <strong>ATORDOADOS</strong> por 1d4 rodadas em Combate.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "3pFhYnMCdxPeTXwg",
+   "weight": 1,
+   "range": [
+    66,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.3pFhYnMCdxPeTXwg",
+   "type": "text",
+   "name": "Olho Mágico de Linell",
+   "description": "Veja através de paredes e barreiras por #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ypImFxyzBZZySnV3",
+   "weight": 1,
+   "range": [
+    67,
+    67
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.ypImFxyzBZZySnV3",
+   "type": "text",
+   "name": "Onda Gigante",
+   "description": "Conjure uma onda de água Enorme e poderosa que causa 1d12 de Pavor, derruba árvores e danifica estruturas. O alvo principal da onda e qualquer um em Curta, Média e Longa distância são arrastados para Remota distância em direções aleatórias.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "365dYNx05Mcb0waA",
+   "weight": 1,
+   "range": [
+    68,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.365dYNx05Mcb0waA",
+   "type": "text",
+   "name": "Orbe Explosivo de Larbie",
+   "description": "Arremesse um orbe mágico que explode com gás tóxico, fazendo aqueles em uma área tossirem e engasgarem. Em Combate, o alvo e qualquer um em Curta e Média distância a ele sofrem 1d8 de Pavor, ficam <strong>LENTOS</strong> e <strong>ENFRAQUECIDOS</strong>.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "rQHlpYu3frOxL7B9",
+   "weight": 1,
+   "range": [
+    69,
+    69
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.rQHlpYu3frOxL7B9",
+   "type": "text",
+   "name": "Pardal-Sprite",
+   "description": "Invoque um pardal-sprite para enviar uma mensagem a qualquer pessoa em Eem. O pássaro retorna com uma resposta em 1d6 dias.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "9Me1H9HebfBSPCm9",
+   "weight": 1,
+   "range": [
+    70,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.9Me1H9HebfBSPCm9",
+   "type": "text",
+   "name": "Paz",
+   "description": "Todos os Capangas e Brutos em Média distância deixam de ser hostis durante o encontro.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "OrDvgcBF7RJU2ewJ",
+   "weight": 1,
+   "range": [
+    71,
+    71
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.OrDvgcBF7RJU2ewJ",
+   "type": "text",
+   "name": "Peso Pena",
+   "description": "Um alvo ou item fica leve como uma pena por até #[Nível] x 10 minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Tt85cQkf8PD2qQoM",
+   "weight": 1,
+   "range": [
+    72,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.Tt85cQkf8PD2qQoM",
+   "type": "text",
+   "name": "Porta Secreta",
+   "description": "Abra uma porta secreta para uma passagem alternativa ou esconderijo dentro do local atual.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "PjJ4KvdKXNDBwsVx",
+   "weight": 1,
+   "range": [
+    73,
+    73
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.PjJ4KvdKXNDBwsVx",
+   "type": "text",
+   "name": "Proteção",
+   "description": "Nomeie uma pessoa ou tipo de criatura, bicho ou rastejante. Os seres nomeados não podem entrar na área designada pelo conjurador nem prejudicar nada que esteja dentro dela por #[Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "mHC4zUPgWxJSemJK",
+   "weight": 1,
+   "range": [
+    74,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.mHC4zUPgWxJSemJK",
+   "type": "text",
+   "name": "Provocar",
+   "description": "Faça um alvo atacar o conjurador ou um aliado por #[Nível] rodadas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "GXPHj0ohhUVosz62",
+   "weight": 1,
+   "range": [
+    75,
+    75
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.GXPHj0ohhUVosz62",
+   "type": "text",
+   "name": "Ração Eterna de Seamus, o Vermelho",
+   "description": "Conjure uma Ração Gourmet especial. Role 1d20 após cada uso. Em 1, a ração é consumida.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "NyRR5amG8knXbOf0",
+   "weight": 1,
+   "range": [
+    76,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.NyRR5amG8knXbOf0",
+   "type": "text",
+   "name": "Rapidez",
+   "description": "Deixe #[Nível] alvos tão rápidos quanto um cavalo (2 de Velocidade) por #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "NJfyeMeFz0WVXdN6",
+   "weight": 1,
+   "range": [
+    77,
+    77
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.NJfyeMeFz0WVXdN6",
+   "type": "text",
+   "name": "Roubo de Pensamento",
+   "description": "Saiba os pensamentos superficiais gerais de um alvo ou seus pensamentos profundos sobre um assunto específico.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "NzJ6uyMF2ZSoSThj",
+   "weight": 1,
+   "range": [
+    78,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.NzJ6uyMF2ZSoSThj",
+   "type": "text",
+   "name": "Salto de Portal",
+   "description": "Crie dois portais interligados, ambos a até Remota distância do conjurador, que duram até [Nível] horas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "k5FdEgQ9x49akyzH",
+   "weight": 1,
+   "range": [
+    79,
+    79
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.k5FdEgQ9x49akyzH",
+   "type": "text",
+   "name": "Semente do Pensamento",
+   "description": "Plante um pensamento ou ideia na mente de um alvo.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "sOs7IUEqZ0TJpReL",
+   "weight": 1,
+   "range": [
+    80,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.sOs7IUEqZ0TJpReL",
+   "type": "text",
+   "name": "Sortilégio Selvagem",
+   "description": "Lance um feitiço aleatório da tabela de Feitiços.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Yzu4ec63GLwc8QEk",
+   "weight": 1,
+   "range": [
+    81,
+    81
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.Yzu4ec63GLwc8QEk",
+   "type": "text",
+   "name": "Tecnobobagem",
+   "description": "Confunda um alvo com jargão técnico e raciocínios cheios de rodeios, ofuscando a verdade sobre um assunto e tornando-o incapaz de tomar uma decisão ou pensar claramente sobre o assunto.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "R4FLDqB3Lou5G1IY",
+   "weight": 1,
+   "range": [
+    82,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.R4FLDqB3Lou5G1IY",
+   "type": "text",
+   "name": "Teias",
+   "description": "Conjure teias de aranha pegajosas em uma área. Todos na área ficam Lentos e devem fazer um Teste de Atletismo ou ficarão <strong>ENREDADOS</strong>.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "lp2BQZ1jMlzlYu0C",
+   "weight": 1,
+   "range": [
+    83,
+    83
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.lp2BQZ1jMlzlYu0C",
+   "type": "text",
+   "name": "Telepatia",
+   "description": "O conjurador pode falar telepaticamente por uma sessão.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "sc53GEadtyDa7Mp8",
+   "weight": 1,
+   "range": [
+    84,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.sc53GEadtyDa7Mp8",
+   "type": "text",
+   "name": "Teletransporte de Tigby",
+   "description": "O conjurador e #[Nível] outros podem se teletransportar para outro local no mesmo reino.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "fSP2ICJUELHVCZEz",
+   "weight": 1,
+   "range": [
+    85,
+    85
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.fSP2ICJUELHVCZEz",
+   "type": "text",
+   "name": "Terror",
+   "description": "Faça um alvo sentir medo mortal de algo ou de um conceito específico. Dura #[Nível] horas em Campeões, e permanentemente em Capangas e Brutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "l9aaA5u2Ym1Ivydo",
+   "weight": 1,
+   "range": [
+    86,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.l9aaA5u2Ym1Ivydo",
+   "type": "text",
+   "name": "Traça de Livro",
+   "description": "Invoque um pequeno verme que pode ler um livro em 10 segundos e transmitir todas as informações importantes contidas nele. A traça desaparece em 1 dia.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "vObsAULJSqHIR7mB",
+   "weight": 1,
+   "range": [
+    87,
+    87
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.vObsAULJSqHIR7mB",
+   "type": "text",
+   "name": "Transmogrificar",
+   "description": "Transforme um alvo disposto em uma criatura ou bicho diferente por #[Nível] dias. Ou transforme um alvo não disposto em uma criatura ou bicho aleatório por #[Nível] dias.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "gYQ2yyooSHnAhB2E",
+   "weight": 1,
+   "range": [
+    88,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.gYQ2yyooSHnAhB2E",
+   "type": "text",
+   "name": "Trapalhada",
+   "description": "Faça um alvo ser obscenamente desajeitado, incapaz de pegar objetos, se movimentar ou correr sem se atrapalhar por #[Nível] minutos. Quaisquer Testes de 1–5 contam como Falhas Totais.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "kIvwLg4zEb6YbvOa",
+   "weight": 1,
+   "range": [
+    89,
+    89
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.kIvwLg4zEb6YbvOa",
+   "type": "text",
+   "name": "Trepadeira- espinhosa",
+   "description": "Uma moita de <strong>TREPADEIRA-ESPINHOSA</strong> densa e emaranhada brota da terra em uma área.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "TIIrAl5INgk5MQYr",
+   "weight": 1,
+   "range": [
+    90,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.TIIrAl5INgk5MQYr",
+   "type": "text",
+   "name": "Troca Escorregadia de Elemrique",
+   "description": "Troque um item na mão do conjurador por outro item à vista.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "VuO22lDdxCzo6Sga",
+   "weight": 1,
+   "range": [
+    91,
+    91
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.VuO22lDdxCzo6Sga",
+   "type": "text",
+   "name": "Truque",
+   "description": "Lance um truque simples (apagar uma tocha, derrubar as calças de alguém, arrumar um cômodo, emitir um borrifo de cores).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "t8CRt3Haimyc7UyZ",
+   "weight": 1,
+   "range": [
+    92,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.t8CRt3Haimyc7UyZ",
+   "type": "text",
+   "name": "Truque de Giratopo",
+   "description": "Invoque uma duplicata do conjurador (com o mesmo equipamento, exceto itens Mágicos e Relíquias), que pode agir autonomamente sob o comando do conjurador por #[Nível] minutos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Pq92Y5yfR47M7cKd",
+   "weight": 1,
+   "range": [
+    93,
+    93
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.Pq92Y5yfR47M7cKd",
+   "type": "text",
+   "name": "Truque de Orlin",
+   "description": "Trapaceie em um jogo ou competição sem que ninguém perceba. Se Testes estiverem envolvidos, o conjurador ganha Vantagem.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "1Zy7DX4KNCg5nycQ",
+   "weight": 1,
+   "range": [
+    94,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.1Zy7DX4KNCg5nycQ",
+   "type": "text",
+   "name": "Velha Névoa",
+   "description": "Invoque <strong>MIASMA</strong> sobre uma área.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "x86wlSwzppIAyQBD",
+   "weight": 1,
+   "range": [
+    95,
+    95
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.x86wlSwzppIAyQBD",
+   "type": "text",
+   "name": "Ventos da Deflexão",
+   "description": "Durante um encontro, nenhum Ataque à distância pode acertar o alvo escolhido.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "l1IY0f6tXBrPlil2",
+   "weight": 1,
+   "range": [
+    96,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.l1IY0f6tXBrPlil2",
+   "type": "text",
+   "name": "Ventriloquismo",
+   "description": "O conjurador pode fazer parecer que sua própria voz, ou uma que ele imita, está vindo de outra fonte, como uma pessoa ou objeto.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "m0TUGB3MIEEddvOI",
+   "weight": 1,
+   "range": [
+    97,
+    97
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.m0TUGB3MIEEddvOI",
+   "type": "text",
+   "name": "Vinhas Emaranhantes",
+   "description": "<strong>ENREDE</strong> um alvo. Ele sofre Desvantagem para escapar.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Hwj2PiGzJDRZxPFl",
+   "weight": 1,
+   "range": [
+    98,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.Hwj2PiGzJDRZxPFl",
+   "type": "text",
+   "name": "Visão do Futuro",
+   "description": "Concentre-se em um assunto e tenha uma visão imprecisa do futuro relacionada a ele, conforme descrito pelo Mestre.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ny3xi03FgTkw5389",
+   "weight": 1,
+   "range": [
+    99,
+    99
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.ny3xi03FgTkw5389",
+   "type": "text",
+   "name": "Visão Verdadeira de Teeloa",
+   "description": "Perceba truques, ilusões e disfarces por uma sessão.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "L5lrQ6Hh7LKMT7Fr",
+   "weight": 1,
+   "range": [
+    100,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!usc97Cpi4V6WOv3v.L5lrQ6Hh7LKMT7Fr",
+   "type": "text",
+   "name": "Voo",
+   "description": "Conceda a um alvo o poder de voar por uma sessão.",
+   "img": "icons/svg/d20-black.svg"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 2000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!usc97Cpi4V6WOv3v"
+}

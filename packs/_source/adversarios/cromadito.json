@@ -1,0 +1,82 @@
+{
+ "_id": "yOUBRbxzHsNBKmDR",
+ "name": "Cromadito",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/cromadito.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 45</em></p><p>Criaturas coloridas e espinhosas feitas de cristal duro que habitam as Subterras, protegendo os minerais da terra. Não possuem traços faciais, exceto por uma boca em forma de fenda. Nascidos de uma rocha cristalina que se torna seu abdômen e da qual brotam, com o tempo, um tronco e membros, cromaditos crescem em várias formas e tamanhos, e não existem dois iguais.</p><p><strong>Nomes: </strong>Krkk, Rak, Koom, Pok</p><h3>Habilidades</h3><p><strong class=\"ability\">Pele Cristalina</strong> Armas de lâmina e à distância causam metade do Pavor contra cromaditos.</p><p><strong class=\"ability\">Cristalizar</strong> Em um Acerto Crítico, o alvo fica <strong>PARALISADO</strong> enquanto começa a se transformar em uma estátua de cristal (Teste de Vitalidade para resistir). Se falhar em 3 Testes de Vitalidade subsequentes, é cristalizado permanentemente. Um cromadito pode desfazer parcialmente este efeito, mas a vítima fica com pele de cristal duro (+1 de Bloqueio, –1 de Defesa, Atletismo, Charme, Agilidade e Furtividade).</p><h3>Vulnerabilidades</h3><p>Armas contundentes causam o dobro de Pavor contra cromaditos.</p><h3>Social</h3><p>Cromaditos são geralmente uma espécie pacífica, interessados apenas na preservação das Subterras, especificamente cristais preciosos, rochas e gemas. São receptivos a aceitar presentes de tais minerais, para que possam plantá--los de volta na terra. Qualquer um que escave, cave ou destrua seu território certamente enfrentará sua ira.</p><h3>Combate</h3><p>Cromaditos atacam com os espinhos cristalinos que brotam de seus corpos. Focam em qualquer um carregando picaretas, pás, capacetes — todos os apetrechos de mineiros e masmorreiros. Seu objetivo é cristalizar e subjugar intrusos particularmente audaciosos e intrometidos.</p><h3>Derrota</h3><p>Cromaditos que testemunham a derrota de um cromadito Campeão param tudo e correm para pegar os pedaços quebrados. Se um grupo de cromaditos for Derrotado, ou se as probabilidades impedirem que recuperem seus companheiros, eles obedecem relutantemente aos vencedores.</p><h3>Vitória</h3><p>Cromaditos cristalizam seus inimigos Derrotados e os deixam nas Subterras como punição e aviso aos outros.</p><h3>Manufatura</h3><p><strong>Traço de Armadura #[Cristalino] </strong>(Manufaturar ) Componentes: Pó de Cromadito + qualquer receita de Armadura Pesada artesanal. Efeito: A armadura ganha um traço adicional — #[cristalino] +1 de Bloqueio.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Cromadito",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/cromadito.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 45
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!yOUBRbxzHsNBKmDR"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "nQa5KNU59Flw9kqA",
+ "name": "Gigatina",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gigatina.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 88</em></p><p>Titãs silenciosos e planantes do mar aberto, inspirando admiração nos corações dos marinheiros por eras. Gigatinas podem atingir comprimentos de dezenas a centenas de metros, com tentáculos cintilantes que crepitam e ferroam com choques de relâmpago. Elas mudam de cor conforme seu humor, localização ou época do ano, e diz-se que se comunicam por seus pensamentos de maneira mágica. Uma frota de gigatinas é uma coisa perigosa de se encontrar na água. Felizmente, são mais comumente solitárias.</p><p><strong>Nomes: </strong>Grande Oomra, Pó das Profundezas, Sorda, Gamra'nor</p><h3>Habilidades</h3><p><strong class=\"ability\">Tentáculo Cremitante</strong> Uma vez por rodada, pode fazer um Ataque de Tentáculo Cremitante. Em um Acerto 9+, o alvo fica <strong>QUEIMANDO</strong> se não estiver debaixo d'água.</p><p><strong class=\"ability\">Tentáculo Atordoante</strong> Uma vez por rodada, pode fazer um Ataque de Tentáculo Atordoante. Em um Acerto 6+, o alvo fica <strong>ATORDOADO</strong>.</p><p><strong class=\"ability\">Tentáculo de Fusão Mental</strong> Uma vez por alvo, pode fundir-se com os pensamentos do alvo. O alvo sofre Desvantagem até o fim do Conflito (Teste de Brio para resistir). Além disso, a gigatina aprende todos os detalhes superficiais da vida do alvo.</p><h3>Vulnerabilidades</h3><p>Gigatinas são fascinadas pelos pensamentos dos povos e se tornam dóceis se um alvo voluntariamente entregar sua mente. Isso tem um risco, no entanto. Qualquer um que o faça sofre Pavor e –1 de Saber até se recuperar.</p><h3>Combate</h3><p>A menos que estejam caçando, não são excessivamente agressivas até serem abordadas. Mesmo que não ataquem, são um perigo natural para navegadores por virtude de seus tentáculos enormes que podem ferroar involuntariamente. Gigatinas são conhecidas por atacar navios, golpeando com seus tentáculos. Há histórias dos bichos incendiando embarcações com seus Tentáculos Cremitantes. Elas usam seu Tentáculo de Fusão Mental para descobrir as intenções de seus inimigos, o que frequentemente determina se escolhem destruir, comer ou, em casos mais raros, fugir.</p><h3>Manufatura</h3><p><strong>Pó de Fusão Mental (Alquimia)</strong> Componentes: Tentáculo de Gigatina + <strong>PÓ DO PENSAMENTO</strong>. Efeito: Teste de Brio: Toque um alvo para aprender sua história e segredos em meros segundos.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo/Grupo",
+   "Aquático"
+  ],
+  "level": 5,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Gigatina",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gigatina.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 88
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!nQa5KNU59Flw9kqA"
+}

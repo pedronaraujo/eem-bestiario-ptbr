@@ -1,0 +1,78 @@
+{
+ "_id": "n8ZL4cfTS2mMskd7",
+ "name": "Fungoçal",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/fungocal.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 78</em></p><p>Pequenos cogumelos carnívoros ligados à terra. Frequentemente crescem em grandes canteiros — alguns com dezenas de metros de extensão — esperando um viajante azarado tropeçar neles. Só então revelam suas bocas espumantes e cheias de dentes e olhos vermelhos brilhantes, prontos para infligir uma mordida com toxina que paralisa suas vítimas.</p><h3>Habilidades</h3><p><strong class=\"ability\">Mordida Tóxica</strong> Pavor ignora Bloqueio a menos que o alvo esteja usando armadura nas pernas ou pés. Alvos que sofram Pavor de um Fungoçal devem fazer um Teste de Vitalidade para resistir a ficar <strong>PARALISADOS</strong>.</p><p><strong class=\"ability\">Canteiro Mortal</strong> Um canteiro de fungoçais entra em frenesi de fome quando um alvo cai <strong>PARALISADO</strong> entre eles. Após 3 rodadas <strong>PARALISADO</strong>, o alvo deve rolar para Desafiar a Morte a cada rodada seguinte ou ser devorado pelos fungoçais.</p><h3>Vulnerabilidades</h3><p>Fungoçais são suscetíveis a vinagre, que os faz fechar os olhos e bocas e encolher de horror.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Fungoçal",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/fungocal.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 78
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!n8ZL4cfTS2mMskd7"
+}

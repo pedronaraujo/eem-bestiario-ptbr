@@ -1,0 +1,82 @@
+{
+ "_id": "e4ec7X8XgSBslosE",
+ "name": "Dracão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/dracao.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "champion",
+  "courage": {
+   "max": 7,
+   "value": 7
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 48</em></p><p>Dragões alados com cara de cachorro que habitam florestas montanhosas. Conhecidos por sua lealdade feroz e comportamento brincalhão, dracões têm o olfato mais poderoso do mundo. Diz-se que podem rastrear um amigo ou inimigo do outro lado do mundo e sentir o perigo no ar. Dracões são inteligentes e intuitivos, e alguns rumores dizem que até falam com pessoas.</p><p><strong>Nomes: </strong>Ligeiro, Sortílio, Sabre, Trixie</p><h3>Habilidades</h3><p><strong class=\"ability\">Nariz Mágico</strong> Dracões podem seguir o cheiro de qualquer alvo com quem estejam familiarizados através de um reino inteiro. Além disso, o primeiro Ataque a cada rodada contra um dracão sofre Desvantagem porque eles podem sentir o cheiro do perigo.</p><p><strong class=\"ability\">Carga Aérea</strong> Pode investir e atacar um alvo em Longa ou Remota distância, rolando Pavor com Vantagem e derrubando o alvo, que fica <strong>PROSTRADO</strong>.</p><h3>Vulnerabilidades</h3><p>Dracões são arrogantes e rápidos para atacar uma ameaça evidente. Mas devido à sua natureza audaciosa, são facilmente enganados e atraídos para posições desvantajosas. Eles também amam cafuné na barriga.</p><h3>Combate</h3><p>Dracões são totalmente corajosos e avançam de cabeça em conflitos contra inimigos. Eles sobem aos ares e atacam seus inimigos para desequilibrá-los. Dracões correm em círculos ao redor de inimigos maiores numa tentativa de provocá-los a errar feio, deixando-os abertos para contra-ataques.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Dracão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/dracao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cm"
+   ],
+   "page": 48
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!e4ec7X8XgSBslosE"
+}

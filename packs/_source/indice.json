@@ -1,0 +1,2196 @@
+[
+ {
+  "name": "Abobrino",
+  "id": "R2fMdXGO9ZMhnb8x",
+  "type": "creature",
+  "level": "1–8",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 10,
+  "art": true
+ },
+ {
+  "name": "Abutroz",
+  "id": "laR6x80fm2ppd2gM",
+  "type": "critter",
+  "level": "3–8",
+  "classes": [
+   "B"
+  ],
+  "page": 11,
+  "art": true
+ },
+ {
+  "name": "Afundoca",
+  "id": "G1lYxIE1ILiPJE2G",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 12,
+  "art": true
+ },
+ {
+  "name": "Agourimo",
+  "id": "44l02o2BMTd1xZ1J",
+  "type": "creature",
+  "level": "1–7",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 12,
+  "art": true
+ },
+ {
+  "name": "Amorelha",
+  "id": "g3njjWRDQGfP2Wqz",
+  "type": "creature",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 13,
+  "art": true
+ },
+ {
+  "name": "Anda-fino",
+  "id": "qyuB8oCJWkGuOW1w",
+  "type": "creature",
+  "level": "1–5",
+  "classes": [
+   "B"
+  ],
+  "page": 14,
+  "art": true
+ },
+ {
+  "name": "Anelfo",
+  "id": "POzTMQn6tMnWhcwd",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 15,
+  "art": true
+ },
+ {
+  "name": "Anomo",
+  "id": "O7RwcRZ1OEufaxxc",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 16,
+  "art": true
+ },
+ {
+  "name": "Anorque",
+  "id": "SR0kcXfkQScD366N",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 17,
+  "art": true
+ },
+ {
+  "name": "Arácneo",
+  "id": "ekdEIiw7fewYoI8c",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 18,
+  "art": true
+ },
+ {
+  "name": "Aranha Tinteira",
+  "id": "hM4X63ZqqkPCdST9",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 19,
+  "art": true
+ },
+ {
+  "name": "Aranha Tinteira Gigante",
+  "id": "tJQaScD8cZdjB4di",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 20,
+  "art": true
+ },
+ {
+  "name": "Aranhita Rabequista",
+  "id": "2Rk9pzeEjIRof1cr",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 21,
+  "art": true
+ },
+ {
+  "name": "Arbustinho",
+  "id": "mhhb3gan7hbc3GXc",
+  "type": "creature",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 21,
+  "art": true
+ },
+ {
+  "name": "Armaruja",
+  "id": "X5HiJ5A7Ub3w5CTn",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 22,
+  "art": true
+ },
+ {
+  "name": "Bandido",
+  "id": "ciCHJ6CQSOtptfHs",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 23,
+  "art": true
+ },
+ {
+  "name": "Banduzangão",
+  "id": "L8Fxq9bpzSetJmxg",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 24,
+  "art": true
+ },
+ {
+  "name": "Barbatano",
+  "id": "HnEJ2RvIuVgAOtNP",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 24,
+  "art": true
+ },
+ {
+  "name": "Barrasco",
+  "id": "WfbXCifLGmuN2iym",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 25,
+  "art": true
+ },
+ {
+  "name": "Belvado",
+  "id": "u30iWWUmpE3AdWWD",
+  "type": "creature",
+  "level": "1–8",
+  "classes": [
+   "Cm"
+  ],
+  "page": 26,
+  "art": true
+ },
+ {
+  "name": "Berra-lama",
+  "id": "GYbsiVmxQjpEoHyi",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 27,
+  "art": true
+ },
+ {
+  "name": "Blêmio",
+  "id": "w2D7cKvCBfts3hKi",
+  "type": "creature",
+  "level": "1–8",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 28,
+  "art": true
+ },
+ {
+  "name": "Blorp",
+  "id": "bpLE0PwfRIrlbUbU",
+  "type": "critter",
+  "level": "1–3",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 29,
+  "art": true
+ },
+ {
+  "name": "Bruxa",
+  "id": "TIjZymkY2AqljKb7",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 29,
+  "art": true
+ },
+ {
+  "name": "Butuelho",
+  "id": "e9U60gKvP5t3Re9K",
+  "type": "critter",
+  "level": "1",
+  "classes": [
+   "Cp"
+  ],
+  "page": 30,
+  "art": true
+ },
+ {
+  "name": "Caçador de Recompensas",
+  "id": "9wTfOpSR25crETTK",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 31,
+  "art": true
+ },
+ {
+  "name": "Caleidoscóprio",
+  "id": "0nFrk72bM3UwfVt6",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 32,
+  "art": true
+ },
+ {
+  "name": "Caranguejo Conquistador",
+  "id": "lADD6L7efTvTBe2x",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 32,
+  "art": true
+ },
+ {
+  "name": "Caranguiri",
+  "id": "JZylpdfg0gknckLt",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 33,
+  "art": true
+ },
+ {
+  "name": "Carrapato-Cálice",
+  "id": "iDGOGcfdrsaaphSq",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 34,
+  "art": true
+ },
+ {
+  "name": "Cascalhota",
+  "id": "v3ffbLTYTwcST02i",
+  "type": "creature",
+  "level": "3–8",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 35,
+  "art": true
+ },
+ {
+  "name": "Cavaleiro Felmog",
+  "id": "Y3wYJUjUpAxkvrfc",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 36,
+  "art": true
+ },
+ {
+  "name": "Centauro",
+  "id": "ycmpXoHaVLZjoeQ0",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 37,
+  "art": true
+ },
+ {
+  "name": "Chacoelho",
+  "id": "RBuEAKYDQ17Kwrbo",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "B"
+  ],
+  "page": 38,
+  "art": true
+ },
+ {
+  "name": "Chifre-trovão",
+  "id": "wm5KzpoheyQWqd7F",
+  "type": "critter",
+  "level": "1–7",
+  "classes": [
+   "B"
+  ],
+  "page": 39,
+  "art": true
+ },
+ {
+  "name": "Chirrupe",
+  "id": "hTKUf6CGdiz4a7VI",
+  "type": "critter",
+  "level": "1–3",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 40,
+  "art": true
+ },
+ {
+  "name": "Com-tudo",
+  "id": "4ySi43Crcgjc7fcL",
+  "type": "critter",
+  "level": "1–3",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 41,
+  "art": true
+ },
+ {
+  "name": "Corujaz",
+  "id": "b9cjiaezRet9hJ5C",
+  "type": "critter",
+  "level": "1",
+  "classes": [
+   "Cp"
+  ],
+  "page": 42,
+  "art": true
+ },
+ {
+  "name": "Craca Zumbi",
+  "id": "RIOB0vf979xjByeX",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 42,
+  "art": true
+ },
+ {
+  "name": "Crepita-Fera",
+  "id": "ikXuu5W9NHtBgK47",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "B"
+  ],
+  "page": 43,
+  "art": true
+ },
+ {
+  "name": "Crepitaguarda",
+  "id": "Nsl9huHdUo8sI8Kx",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 44,
+  "art": true
+ },
+ {
+  "name": "Cromadito",
+  "id": "yOUBRbxzHsNBKmDR",
+  "type": "creature",
+  "level": "1–5",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 45,
+  "art": true
+ },
+ {
+  "name": "Cultista",
+  "id": "GL0Pa7IOmPTkHrn7",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 46,
+  "art": true
+ },
+ {
+  "name": "Cupitite",
+  "id": "fhhL95PccaC1yxa5",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 47,
+  "art": true
+ },
+ {
+  "name": "Dracão",
+  "id": "e4ec7X8XgSBslosE",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cm"
+  ],
+  "page": 48,
+  "art": true
+ },
+ {
+  "name": "Dracurana",
+  "id": "rfuWfx52wbHPyVeZ",
+  "type": "critter",
+  "level": "3–8",
+  "classes": [
+   "B"
+  ],
+  "page": 49,
+  "art": true
+ },
+ {
+  "name": "Dragão",
+  "id": "Gwqn29pw7jkdfOSy",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 50,
+  "art": true
+ },
+ {
+  "name": "Dragão-reboco",
+  "id": "udKl7LoSfGKd3szi",
+  "type": "critter",
+  "level": "4–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 52,
+  "art": true
+ },
+ {
+  "name": "Dragonete",
+  "id": "vTcJsWcP0bx9d8jF",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 53,
+  "art": true
+ },
+ {
+  "name": "Dratche",
+  "id": "RjZua9yoIVH05iSU",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 54,
+  "art": true
+ },
+ {
+  "name": "Dríade",
+  "id": "7fgk15YOuTpPUxxO",
+  "type": "creature",
+  "level": "10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 55,
+  "art": true
+ },
+ {
+  "name": "Enguia-relâmpago",
+  "id": "8020T5GG7l1sQ6TI",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 57,
+  "art": true
+ },
+ {
+  "name": "Enguidra",
+  "id": "CwRIh60qazGz9ZGg",
+  "type": "critter",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 58,
+  "art": true
+ },
+ {
+  "name": "Enroscador",
+  "id": "Wc2dnN5pRPyAc67n",
+  "type": "critter",
+  "level": "1–3",
+  "classes": [
+   "Cp"
+  ],
+  "page": 59,
+  "art": true
+ },
+ {
+  "name": "Era-Tigre",
+  "id": "HmQZFYLxDzrwQuOm",
+  "type": "critter",
+  "level": "3–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 60,
+  "art": true
+ },
+ {
+  "name": "Esfarrapado",
+  "id": "2m74SjqdOPaavmwm",
+  "type": "critter",
+  "level": "1",
+  "classes": [
+   "Cp"
+  ],
+  "page": 61,
+  "art": true
+ },
+ {
+  "name": "Espantajo",
+  "id": "iVgOYSkBqiAxejBa",
+  "type": "creature",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 62,
+  "art": true
+ },
+ {
+  "name": "Espectro",
+  "id": "xTw1mT6HBCdEf4qD",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 63,
+  "art": true
+ },
+ {
+  "name": "Espinholusco",
+  "id": "oe4NcjvNhTkkY0XR",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 64,
+  "art": true
+ },
+ {
+  "name": "Espinhopião",
+  "id": "FwHGgazT2Ke6iZk4",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 64,
+  "art": true
+ },
+ {
+  "name": "Espirradinha",
+  "id": "e4kBVRfWllhe4u1o",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 65,
+  "art": true
+ },
+ {
+  "name": "Esponjossauro",
+  "id": "7fKlFUTBTh7aoIIW",
+  "type": "critter",
+  "level": "1–4",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 66,
+  "art": true
+ },
+ {
+  "name": "Esqueleto",
+  "id": "0vgzkiSJutAXSP27",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 67,
+  "art": true
+ },
+ {
+  "name": "Ettin",
+  "id": "cVqZ2RoCT0ePdJEz",
+  "type": "creature",
+  "level": "3–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 68,
+  "art": true
+ },
+ {
+  "name": "Fada",
+  "id": "1eSwN3f0sQpku284",
+  "type": "creature",
+  "level": "1–3",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 69,
+  "art": true
+ },
+ {
+  "name": "Familiar Diabrete",
+  "id": "Dm4u0iReacSErkhO",
+  "type": "creature",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 70,
+  "art": true
+ },
+ {
+  "name": "Fantasma",
+  "id": "QcgRRaal1M2HoOmO",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 71,
+  "art": true
+ },
+ {
+  "name": "Feiticeiro",
+  "id": "odDH1a1zhbAV96LY",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 72,
+  "art": true
+ },
+ {
+  "name": "Feixenaro",
+  "id": "3hsSn43WgqdMzHZw",
+  "type": "creature",
+  "level": "1–5",
+  "classes": [
+   "B"
+  ],
+  "page": 74,
+  "art": true
+ },
+ {
+  "name": "Ferrão-das-pedras",
+  "id": "5W6Wtp2AcxhShd4a",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 75,
+  "art": true
+ },
+ {
+  "name": "Fluviossauro",
+  "id": "Q0YcwA0WQPhCiFTM",
+  "type": "critter",
+  "level": "5–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 75,
+  "art": true
+ },
+ {
+  "name": "Focano",
+  "id": "RcMqnGddtuea8ewQ",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 76,
+  "art": true
+ },
+ {
+  "name": "Fogo-fátuo",
+  "id": "zjYXN2ZoVzzyPfX7",
+  "type": "creature",
+  "level": "1–8",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 77,
+  "art": true
+ },
+ {
+  "name": "Fungoçal",
+  "id": "n8ZL4cfTS2mMskd7",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 78,
+  "art": true
+ },
+ {
+  "name": "Gaitaço",
+  "id": "q0UMpITtqprxej9h",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 79,
+  "art": true
+ },
+ {
+  "name": "Ganso-bolha",
+  "id": "U6bGRqMfHM3cFOCT",
+  "type": "critter",
+  "level": "1–3",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 80,
+  "art": true
+ },
+ {
+  "name": "Gargabesta",
+  "id": "jE5JVD0gpmIw5tdi",
+  "type": "critter",
+  "level": "8–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 81,
+  "art": true
+ },
+ {
+  "name": "Gaturana",
+  "id": "TvVf2QbMQR8hScPN",
+  "type": "critter",
+  "level": "1–4",
+  "classes": [
+   "B"
+  ],
+  "page": 82,
+  "art": true
+ },
+ {
+  "name": "Gavião-espinho",
+  "id": "TQLe0edeRuTec9Da",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "B"
+  ],
+  "page": 83,
+  "art": true
+ },
+ {
+  "name": "Gelatina Gelada",
+  "id": "Lb1k5USclbvfE8EI",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 83,
+  "art": true
+ },
+ {
+  "name": "Gelpia",
+  "id": "6Pnz4rgwqCf3X9Ob",
+  "type": "creature",
+  "level": "1–5",
+  "classes": [
+   "Cm"
+  ],
+  "page": 84,
+  "art": true
+ },
+ {
+  "name": "Giganso",
+  "id": "8NigVcmKfvsdaX8n",
+  "type": "critter",
+  "level": "3–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 85,
+  "art": true
+ },
+ {
+  "name": "Gigante",
+  "id": "F5yIexPaRXmtQwVF",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 86,
+  "art": true
+ },
+ {
+  "name": "Gigatina",
+  "id": "nQa5KNU59Flw9kqA",
+  "type": "critter",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 88,
+  "art": true
+ },
+ {
+  "name": "Glugo",
+  "id": "uqv9jk4LkgZT1k87",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "B"
+  ],
+  "page": 89,
+  "art": true
+ },
+ {
+  "name": "Goblin do Rio",
+  "id": "h7sIaMlW6RsWrxGl",
+  "type": "creature",
+  "level": "1–8",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 90,
+  "art": true
+ },
+ {
+  "name": "Gogomelo",
+  "id": "fdcLLVpoJUbRj6O5",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 91,
+  "art": true
+ },
+ {
+  "name": "Golem",
+  "id": "rWpGDb83Mw8xA3Y3",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 92,
+  "art": true
+ },
+ {
+  "name": "Goliota",
+  "id": "PAFw8f02fCyqys20",
+  "type": "critter",
+  "level": "3–8",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 93,
+  "art": true
+ },
+ {
+  "name": "Gremlin",
+  "id": "6xsXndHyX9EtNG83",
+  "type": "creature",
+  "level": "1",
+  "classes": [
+   "Cp"
+  ],
+  "page": 94,
+  "art": true
+ },
+ {
+  "name": "Guarda",
+  "id": "aPWH4Up6ifXXwQdC",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 95,
+  "art": true
+ },
+ {
+  "name": "Guerreiro",
+  "id": "limdEcafFLJ6c05g",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 96,
+  "art": true
+ },
+ {
+  "name": "Harpia",
+  "id": "07zPB1vkWS45t05f",
+  "type": "creature",
+  "level": "1–8",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 97,
+  "art": true
+ },
+ {
+  "name": "Hierofante Serpentio",
+  "id": "KCfPRsI5Uh7eaxbm",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 98,
+  "art": true
+ },
+ {
+  "name": "Hipogrofo",
+  "id": "AXlOkdpUXZGX2cA0",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cm"
+  ],
+  "page": 99,
+  "art": true
+ },
+ {
+  "name": "Hipopotalco",
+  "id": "5VrnIpzmNoutKgJw",
+  "type": "critter",
+  "level": "3–8",
+  "classes": [
+   "B"
+  ],
+  "page": 100,
+  "art": true
+ },
+ {
+  "name": "Homem-caca",
+  "id": "xUrxu0DcCe8jkKRd",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 101,
+  "art": true
+ },
+ {
+  "name": "Homúnculo",
+  "id": "Ej0vyW9xMt0ohmqx",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 102,
+  "art": true
+ },
+ {
+  "name": "Jacaré",
+  "id": "2jnRTvsKSgx1KZXi",
+  "type": "critter",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 103,
+  "art": true
+ },
+ {
+  "name": "Jacaruja",
+  "id": "jhwdjlv9rQ0p12tm",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 104,
+  "art": true
+ },
+ {
+  "name": "Jagostão",
+  "id": "0VgKrz6csJ2CTzXc",
+  "type": "critter",
+  "level": "1–8",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 105,
+  "art": true
+ },
+ {
+  "name": "Kobold",
+  "id": "IHbNNI88HuVSlWao",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 106,
+  "art": true
+ },
+ {
+  "name": "Kraken",
+  "id": "O3nbEFnCvmw9Hbyn",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 107,
+  "art": true
+ },
+ {
+  "name": "Lacraia Pisca-pisca",
+  "id": "uhqL7NaoSzBTdubX",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 108,
+  "art": true
+ },
+ {
+  "name": "Ladrão",
+  "id": "skGM2rNyECab3A0G",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 108,
+  "art": true
+ },
+ {
+  "name": "Lagalce",
+  "id": "OM41pAOy4tS5f9EX",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 110,
+  "art": true
+ },
+ {
+  "name": "Lagarto-das-fragas",
+  "id": "VVu1smSq4NiF6bGV",
+  "type": "critter",
+  "level": "1–8",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 111,
+  "art": true
+ },
+ {
+  "name": "Lesca",
+  "id": "DWIE0waKae8YhKuh",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 111,
+  "art": true
+ },
+ {
+  "name": "Lesma Azeda",
+  "id": "jdjO9qDBaJd2gugw",
+  "type": "creature",
+  "level": "1–4",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 112,
+  "art": true
+ },
+ {
+  "name": "Leviatã",
+  "id": "dhGfhENjHUly1QzY",
+  "type": "critter",
+  "level": "10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 113,
+  "art": true
+ },
+ {
+  "name": "Lich",
+  "id": "R479FIxZXOkysQib",
+  "type": "creature",
+  "level": "10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 115,
+  "art": true
+ },
+ {
+  "name": "Lince-das-sombras",
+  "id": "hTzjSLYz3HQOuACi",
+  "type": "critter",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 117,
+  "art": true
+ },
+ {
+  "name": "Lobisomem",
+  "id": "WOkrsJPrtLeAm4Xg",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 118,
+  "art": true
+ },
+ {
+  "name": "Mafioso",
+  "id": "uwLgZRtiqHp0TUmb",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 120,
+  "art": true
+ },
+ {
+  "name": "Mandra",
+  "id": "bM2cXUzLYsyU9Qf4",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 121,
+  "art": true
+ },
+ {
+  "name": "Mantícora",
+  "id": "mxP9cfLOXGk25Yi0",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 122,
+  "art": true
+ },
+ {
+  "name": "Maripovo",
+  "id": "NqOw2Gi4KrM7H3Ta",
+  "type": "creature",
+  "level": "1–8",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 123,
+  "art": true
+ },
+ {
+  "name": "Masmorreiro Rival",
+  "id": "IbquhQb3bO3rU5LV",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 124,
+  "art": true
+ },
+ {
+  "name": "Melecurcho",
+  "id": "uSgLFatlf2bRwcf7",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 125,
+  "art": true
+ },
+ {
+  "name": "Mercenário",
+  "id": "laSAgkRjIVWrZXYP",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 126,
+  "art": true
+ },
+ {
+  "name": "Merga Sapo",
+  "id": "blJ1g7lOe2iZic0S",
+  "type": "critter",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 127,
+  "art": true
+ },
+ {
+  "name": "Miasma",
+  "id": "aFLbAfsWuYc7rAlF",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 128,
+  "art": true
+ },
+ {
+  "name": "Montez",
+  "id": "DPfADSubXJjwvNRf",
+  "type": "critter",
+  "level": "1–10",
+  "classes": [
+   "B"
+  ],
+  "page": 129,
+  "art": true
+ },
+ {
+  "name": "Morcego-das-Terras-Cacas",
+  "id": "fGOKNXAJlaHLSrjk",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 130,
+  "art": true
+ },
+ {
+  "name": "Mucilascos",
+  "id": "KpSKQGHMNbltGVtd",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 130,
+  "art": true
+ },
+ {
+  "name": "Mungo",
+  "id": "o7lvyEpGZIcpMZd2",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 131,
+  "art": true
+ },
+ {
+  "name": "Mutante",
+  "id": "4x3DDazUTz3G1vkA",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 132,
+  "art": true
+ },
+ {
+  "name": "Nabinho",
+  "id": "u28PdE8vvOvd2BG6",
+  "type": "critter",
+  "level": "1–4",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 133,
+  "art": true
+ },
+ {
+  "name": "Narbo",
+  "id": "2Gcqk3Rz8i9dWucU",
+  "type": "critter",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 133,
+  "art": true
+ },
+ {
+  "name": "Narvorsa",
+  "id": "PVmjGfeRkCVzk95k",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cm"
+  ],
+  "page": 134,
+  "art": true
+ },
+ {
+  "name": "Níade das Profundezas",
+  "id": "lGh4qvU6Ko7FrcwL",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 135,
+  "art": true
+ },
+ {
+  "name": "Níade dos Recifes",
+  "id": "U4Vqx6Ff4H6hS0cj",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 136,
+  "art": true
+ },
+ {
+  "name": "Nublim",
+  "id": "LrXVrfBwiZSQ4b3X",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 137,
+  "art": true
+ },
+ {
+  "name": "Ogro",
+  "id": "yKZruwlY8oJBg4UL",
+  "type": "creature",
+  "level": "10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 137,
+  "art": true
+ },
+ {
+  "name": "Orque",
+  "id": "0bKYR6ZzHRoDtItT",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 139,
+  "art": true
+ },
+ {
+  "name": "Pantachorro",
+  "id": "rHeiYUOb0DFuJ5Ir",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "B"
+  ],
+  "page": 140,
+  "art": true
+ },
+ {
+  "name": "Pantegra",
+  "id": "iaH8ASOqqvPdWHII",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "B"
+  ],
+  "page": 141,
+  "art": true
+ },
+ {
+  "name": "Pantuca",
+  "id": "tjDiwMANJCTO8BmV",
+  "type": "critter",
+  "level": "1–8",
+  "classes": [
+   "B"
+  ],
+  "page": 142,
+  "art": true
+ },
+ {
+  "name": "Pardal-sprite",
+  "id": "hoqqMncON97kGyNN",
+  "type": "creature",
+  "level": "1–5",
+  "classes": [
+   "Cm"
+  ],
+  "page": 143,
+  "art": true
+ },
+ {
+  "name": "Pássaro Rodo",
+  "id": "xJRpCX9pabUy5TqT",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp"
+  ],
+  "page": 144,
+  "art": true
+ },
+ {
+  "name": "Pássaro Zozo",
+  "id": "YBNl32eTAEqOb1rK",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 144,
+  "art": true
+ },
+ {
+  "name": "Peixe-aríete",
+  "id": "TlPwrJWM8qR1jgC3",
+  "type": "critter",
+  "level": "1–5",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 145,
+  "art": true
+ },
+ {
+  "name": "Peixe-sabre-serra",
+  "id": "Hbd6hnoXRAWPhGBI",
+  "type": "critter",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 146,
+  "art": true
+ },
+ {
+  "name": "Pernilongo",
+  "id": "ZdZZ8baPm2wbx0hN",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 147,
+  "art": true
+ },
+ {
+  "name": "Pexote",
+  "id": "RLX7f2jekfVESCNm",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 148,
+  "art": true
+ },
+ {
+  "name": "Pirata",
+  "id": "vKPYpRjJ2XS5eiqd",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 148,
+  "art": true
+ },
+ {
+  "name": "Piscalume",
+  "id": "zfTUR2WKNNcAkDlO",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 149,
+  "art": true
+ },
+ {
+  "name": "Pixie",
+  "id": "MKoZHHa5aeuF4op6",
+  "type": "creature",
+  "level": "1",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 150,
+  "art": true
+ },
+ {
+  "name": "Pombula",
+  "id": "XRGWiPtWHd63hh0P",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 151,
+  "art": true
+ },
+ {
+  "name": "Pulga Sonífera",
+  "id": "iNwJidIanPMZ0YRu",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 151,
+  "art": true
+ },
+ {
+  "name": "Queixaga",
+  "id": "ZgoUJt553qhkEedZ",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 152,
+  "art": true
+ },
+ {
+  "name": "Quilorato",
+  "id": "uDaingLhAJVfrIyq",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 153,
+  "art": true
+ },
+ {
+  "name": "Quimera",
+  "id": "TT0F07RajAptBWym",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 154,
+  "art": true
+ },
+ {
+  "name": "Quimera do Mar",
+  "id": "KmdkfwEERMtciYw4",
+  "type": "critter",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 155,
+  "art": true
+ },
+ {
+  "name": "Quob",
+  "id": "VDf3qrXjel3pkOph",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 156,
+  "art": true
+ },
+ {
+  "name": "Rato-espinho",
+  "id": "MKrKtGhwJWu3jcD0",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 157,
+  "art": true
+ },
+ {
+  "name": "Rato-ladrão",
+  "id": "X2CazSqCddqRJiGz",
+  "type": "creature",
+  "level": "1–5",
+  "classes": [
+   "Cp"
+  ],
+  "page": 157,
+  "art": true
+ },
+ {
+  "name": "Rato-lunar",
+  "id": "eKhQybJDDdEbb6T7",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 158,
+  "art": true
+ },
+ {
+  "name": "Rizofante",
+  "id": "r3EKz61Yir0rCEqI",
+  "type": "critter",
+  "level": "3–8",
+  "classes": [
+   "B"
+  ],
+  "page": 159,
+  "art": true
+ },
+ {
+  "name": "Rola-rocha",
+  "id": "rbNcn2zdkcfCPezT",
+  "type": "critter",
+  "level": "1–8",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 160,
+  "art": true
+ },
+ {
+  "name": "Sanguessuguinha",
+  "id": "9DBURqTWsgJoTXcS",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 161,
+  "art": true
+ },
+ {
+  "name": "Saparrão",
+  "id": "bKWqgmv5Q7aoVgwG",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 161,
+  "art": true
+ },
+ {
+  "name": "Sapão",
+  "id": "i63ieOXqqL0jxYdb",
+  "type": "creature",
+  "level": "3–8",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 162,
+  "art": true
+ },
+ {
+  "name": "Saqueador Serpentio",
+  "id": "lLKPiTQ6UI804qau",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 163,
+  "art": true
+ },
+ {
+  "name": "Sargo",
+  "id": "9tvRYaVdknvoKefb",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 164,
+  "art": true
+ },
+ {
+  "name": "Sarvang",
+  "id": "2l8CYFRE8bQSJ1gs",
+  "type": "critter",
+  "level": "1–8",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 165,
+  "art": true
+ },
+ {
+  "name": "Serpente Marinha",
+  "id": "Axh2QVYNiEUQO9NR",
+  "type": "critter",
+  "level": "7–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 166,
+  "art": true
+ },
+ {
+  "name": "Serpentrava",
+  "id": "B5svoXhiB6ZfMVd2",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 167,
+  "art": true
+ },
+ {
+  "name": "Skraruda",
+  "id": "HJ37f7uZEs00HQ8G",
+  "type": "critter",
+  "level": "5–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 167,
+  "art": true
+ },
+ {
+  "name": "Sombralhão",
+  "id": "kh8s4DZNJqY6hlDy",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 168,
+  "art": true
+ },
+ {
+  "name": "Sprite",
+  "id": "2iA4UPanZ1JloRw8",
+  "type": "creature",
+  "level": "1–3",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 169,
+  "art": true
+ },
+ {
+  "name": "Tartaruga Bogrília",
+  "id": "lcKMKzhxhtebJB0u",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 170,
+  "art": true
+ },
+ {
+  "name": "Terrossauro",
+  "id": "drbsxx8mbu5h79Ea",
+  "type": "critter",
+  "level": "3–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 171,
+  "art": true
+ },
+ {
+  "name": "Terroruga",
+  "id": "SjjwcGvIiS8HmDPs",
+  "type": "critter",
+  "level": "2–8",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 172,
+  "art": true
+ },
+ {
+  "name": "Tombanque",
+  "id": "3MQyf7vUL65KBqJ1",
+  "type": "creature",
+  "level": "1–5",
+  "classes": [
+   "Cm"
+  ],
+  "page": 173,
+  "art": true
+ },
+ {
+  "name": "Touperíete",
+  "id": "vX23fgdfsF0Z2ueO",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 174,
+  "art": true
+ },
+ {
+  "name": "Trogo",
+  "id": "XhMVZJvseVAvZoqw",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 175,
+  "art": true
+ },
+ {
+  "name": "Troll",
+  "id": "MlRyGSaLaKdT0mdn",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 176,
+  "art": true
+ },
+ {
+  "name": "Trombesta",
+  "id": "7WvxLwrpiGbNmDk9",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "B"
+  ],
+  "page": 177,
+  "art": true
+ },
+ {
+  "name": "Tubarão-ligre",
+  "id": "QCZt2GsILiVaAWaL",
+  "type": "critter",
+  "level": "1–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 178,
+  "art": true
+ },
+ {
+  "name": "Tubarúni",
+  "id": "p6jkzwaExtKDWZfs",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 179,
+  "art": true
+ },
+ {
+  "name": "Unicórnio",
+  "id": "dfLBBvYsSJaSGT3c",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "Cm"
+  ],
+  "page": 180,
+  "art": true
+ },
+ {
+  "name": "Vampiro",
+  "id": "u1ACmNfMsTvUsdtE",
+  "type": "creature",
+  "level": "5–10",
+  "classes": [
+   "B",
+   "Cm"
+  ],
+  "page": 181,
+  "art": true
+ },
+ {
+  "name": "Verme de Pilha Plyxiano",
+  "id": "UFG5cRVVgJFZPnNr",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 182,
+  "art": true
+ },
+ {
+  "name": "Vermichupeta",
+  "id": "jYDezq3Sh95InXsn",
+  "type": "critter",
+  "level": "1–6",
+  "classes": [
+   "Cp",
+   "B"
+  ],
+  "page": 183,
+  "art": true
+ },
+ {
+  "name": "Vespão",
+  "id": "i4oVB17zhA2jeOWM",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 184,
+  "art": true
+ },
+ {
+  "name": "Víbora Chamuscante",
+  "id": "cTgZqrDBK1IzZmc2",
+  "type": "creeper",
+  "level": "",
+  "classes": [],
+  "page": 185,
+  "art": true
+ },
+ {
+  "name": "Víverna",
+  "id": "frN6Lch2MXnyn67w",
+  "type": "critter",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 186,
+  "art": true
+ },
+ {
+  "name": "Vulcanoide",
+  "id": "KZqKNGfLUlGiU6rl",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 187,
+  "art": true
+ },
+ {
+  "name": "Weorg",
+  "id": "hcoHZdd6BpEso2eb",
+  "type": "creature",
+  "level": "1–10",
+  "classes": [
+   "Cp",
+   "B",
+   "Cm"
+  ],
+  "page": 188,
+  "art": true
+ }
+]

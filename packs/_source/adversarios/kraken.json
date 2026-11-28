@@ -1,0 +1,84 @@
+{
+ "_id": "O3nbEFnCvmw9Hbyn",
+ "name": "Kraken",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/kraken.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 4,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 107</em></p><p>Cefalópodes gigantes que residem nas profundezas aquáticas de Eem. Naturalmente pretos e vermelhos, possuem a habilidade incrível de mudar sua textura e cor para se camuflar em qualquer ambiente, incluindo a superfície do oceano — um truque útil para surpreender tubarões-ligre, gigatinas e navios. Apesar de seu tamanho, krakens são extremamente ágeis e elásticos, capazes de se espremer em pequenas fissuras e fendas para se esconder ou, mais provavelmente, emboscar presas. E com seus olhos enormes, podem ver na escuridão total.</p><p><strong>Nomes:</strong> Velho Agarrador, Pavor Borbulhante, Guardião das Profundezas, O Terror</p><h3>Habilidades</h3><p><strong class=\"ability\">Tentáculos Poderosos</strong> Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong>, ou <strong>ENGOLFADO</strong> se estiver debaixo d’água.</p><p><strong class=\"ability\">Desaparecer e Destruir</strong> Uma vez por Combate, pode desaparecer pelos arredores, evitando todos os ataques subsequentes na rodada. Revela-se na rodada seguinte e age primeiro no Combate.</p><p><strong class=\"ability\">Nuvem de Tinta</strong> Uma vez por Conflito, pode liberar uma imensa e desorientadora nuvem de tinta. Alvos em Curta, Média e Longa distância sofrem Desvantagem pelo resto do Conflito (Teste de Percepção para resistir). Em um 2–, o alvo sofre amnésia de curto prazo e esquece quem é ou onde está.</p><h3>Social</h3><p>Extremamente inteligentes, krakens são eremitas rabugentos que desejam ser deixados em paz. Pouco se sabe sobre suas vidas íntimas, exceto que podem se comunicar telepaticamente. Marinheiros descrevem essas conversas como bem estranhas e misteriosas, como falar com um demônio do submundo. Muitos são criaturas vingativas que se lembram de todos que já os prejudicaram, datando de centenas e centenas de anos.</p><h3>Combate</h3><p>Krakens são predadores de emboscada apesar de sua força física e resiliência. Preferem se esconder e emergir com rapidez e violência. Usam seus muitos tentáculos para imobilizar embarcações e arrancar marinheiros do convés do navio, arrastando--os para as profundezas. Aprenderam que quanto maior o chapéu, mais saboroso o marinheiro.</p><h3>Derrota</h3><p>Krakens recuam para seus covis profundos, onde mantêm pilhas de tesouro Anciãs ou Míticas. Guardam grandes rancores e lembram-se dos navios e indivíduos que os superaram com raiva ardente.</p><h3>Vitória</h3><p>Krakens arrastam suas presas para as profundezas para afogá-las e, finalmente, devorá-las com um estalo de seus bicos negros. Em alguns casos, krakens estão apenas entediados e gostam de destruir navios por diversão, vendo as pessoas pequenas gritarem de horror.</p><h3>Manufatura</h3><p><strong>Refrigerante de Amnésia </strong>(Culinária ) Componentes: Tinta de Kraken + sidra de malandro. Efeito: Apaga as últimas 2d6 horas de memória de quem ingerir.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Aquático",
+   "Rápido"
+  ],
+  "level": 5,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Kraken",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/kraken.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 107
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!O3nbEFnCvmw9Hbyn"
+}

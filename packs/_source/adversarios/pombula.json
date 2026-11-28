@@ -1,0 +1,81 @@
+{
+ "_id": "XRGWiPtWHd63hh0P",
+ "name": "Pombula",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pombula.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 151</em></p><p>Chamadas de beija-cara por marinheiros, essas pequeninas lulas aladas nadam em bandos e saltam para fora d'água para devorar pássaros. No entanto, também gostam de saltar em navios para devorar passageiros. As ventosas nos tentáculos de pombulas são incrivelmente fortes, envolvendo o rosto da vítima e a sufocando.</p><h3>Habilidades</h3><p><strong class=\"ability\">Agarra-Rosto</strong> Em um Acerto 6+, o alvo fica <strong>CEGO</strong>. Em um Acerto 9+, o rosto do alvo também fica <strong>ENGOLFADO</strong>.</p><h3>Vulnerabilidades</h3><p>Pombulas se soltam de suas vítimas ou fogem de fogo ou calor ardente.</p><h3>Manufatura</h3><p><strong>Luvas de Sucção </strong>(Manufaturar ) Componentes: Ventosas de Pombula + <strong>GOSMA DE LESCA</strong>. Efeito: Uma vez por sessão, nunca perde a pegada de algo até que queira.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Aquático",
+   "Voador",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pombula",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pombula.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 151
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!XRGWiPtWHd63hh0P"
+}

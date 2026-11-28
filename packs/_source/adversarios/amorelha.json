@@ -1,0 +1,83 @@
+{
+ "_id": "g3njjWRDQGfP2Wqz",
+ "name": "Amorelha",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/amorelha.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 13</em></p><p>Do tamanho de abutres, amorelhas são temidas por seu ferrão doloroso que queima como brasa. Vivem em domos de colmeias espinhosas feitos de <strong>TREPADEIRA-ESPINHOSA</strong> ou <strong>CARDO-GRIMPADOR</strong>. Na verdade, amorelhas são as maiores proliferadoras de ambas as plantas por todas as Terras Cacas devido à sua polinização. Uma colmeia típica, que parece um labirinto esférico selvagem de espinhos, abriga cerca de trinta abelhas compactadas, todas zumbindo em um coro ensurdecedor (embora se saiba de algumas colmeias que abrigam centenas).</p><p><strong>Nomes:</strong> Zee, Burz, Wuzz, Zurb</p><h3>Habilidades</h3><p><strong class=\"ability\">Ferrão Ardente</strong> Em uma rolagem de Pavor com resultado 6, role mais 1d6 de Pavor. Se dois ou mais 6 forem rolados em sequência, o alvo incha e fica <strong>LENTO</strong> pela sessão.</p><p><strong class=\"ability\">Abelha-Rainha (Cm)</strong> Uma rainha por colmeia. Uma vez a cada Conflito, pode <strong>EN-FEITIÇAR</strong> todos os alvos em Curta, Média e Longa distância (Teste de Brio para resistir).</p><h3>Vulnerabilidades</h3><p>Amorelhas são altamente suscetíveis a <strong>ICOR CHOROSO</strong>, que as deixa muito doentes.</p><h3>Social</h3><p>Amorelhas possuem uma mentalidade de colmeia insetoide, querendo apenas o que é melhor para suas colmeias e sua amada rainha. Elas barganham em nome da rainha e da expansão e preservação de sua colmeia. Amorelhas, especialmente as rainhas, são grandes amantes de flores raras, doces e gestos de submissão. Elas detestam mentirosos e pessoas arrogantes que fazem exigências.</p><h3>Combate</h3><p>Amorelhas enxameiam alvos individuais em grupos de três ou mais, furando-os com seus ferrões. São implacáveis em sua perseguição a inimigos enfraquecidos.</p><h3>Derrota</h3><p>Amorelhas recuam para a segurança de suas colmeias se seus números forem reduzidos à metade. Sob nenhuma circunstância abandonam sua colmeia ou rainha, mas abrem mão de itens voluntariamente.</p><h3>Vitória</h3><p>O objetivo principal das amorelhas é neutralizar ameaças, mas sabe-se que pegam itens brilhantes para presentear a rainha.</p><h3>Manufatura</h3><p><strong>Prato de Mel de Amorelha </strong>(Culinária ) Componentes: Mel de Amorelha + qualquer receita de Culinária. Efeito: Além dos efeitos normais da comida, concede +3 de Coragem pela sessão.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Amorelha",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/amorelha.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 13
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!g3njjWRDQGfP2Wqz"
+}

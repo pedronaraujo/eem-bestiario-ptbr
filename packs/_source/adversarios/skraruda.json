@@ -1,0 +1,82 @@
+{
+ "_id": "HJ37f7uZEs00HQ8G",
+ "name": "Skraruda",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/skraruda.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 3,
+  "block": 2,
+  "class": "champion",
+  "courage": {
+   "max": 33,
+   "value": 33
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 167</em></p><p>As maiores aves predatórias de toda Eem, skrarudas patrulham lá do alto sobre rotas comerciais, esperando para mergulhar e levar caravanas inteiras. Se uma sombra súbita se estender sobre um céu sem nuvens, seguida pelos sons de um <em>estalo</em> crepitante e trovejante... corra. A força de suas batidas de asas levanta redemoinhos de poeira, e suas garras podem decepar membros. Skrarudas fazem seus ninhos no topo dos picos mais altos, feitos de cera regurgitada e pegajosa que as aves enrolam em cúpulas e torres.</p><p><strong>Nomes:</strong> Escurecéu, Grito-do-sol, Bico-trovão, O Tornado</p><h3>Habilidades</h3><p><strong class=\"ability\">Batida de Asa</strong> Quando a skraruda levanta voo ou manobra no ar, todos os alvos em Curta e Média distância devem passar num Teste de Potência 9+ ou serão derrubados, ficando <strong>PROSTRADOS</strong>, e sofrerão 1d6 de Pavor.</p><p><strong class=\"ability\">Bico Navalha</strong> Pode fazer um Ataque de Bico Navalha. Em um Acerto Crítico, o alvo fica <strong>SANGRANDO</strong>.</p><p><strong class=\"ability\">Golpe de Garra</strong> Pode fazer um Ataque de Golpe de Garra. Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> e sofre 1d6 de <strong>PAVOR CONTÍNUO</strong>. A skraruda não pode usar Golpe de Garra enquanto dois alvos estiverem <strong>ENREDADOS</strong>.</p><p><strong class=\"ability\">Estalo</strong> Uma vez a cada 3 rodadas, pode emitir um guincho ensurdecedor afetando todos os alvos em Curta, Média, Longa ou Remota distância, que devem fazer um Teste de Brio:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo sofre 1d6 de Pavor e fica <strong>PARALISADO</strong> e <strong>SURDO</strong>.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo sofre 1d6 de Pavor e fica <strong>APAVORADO</strong> e <strong>SURDO</strong>.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo fica <strong>SURDO</strong>.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo não é afetado.</td></tr><tr><td><strong>12+</strong></td><td>O alvo é tomado de coragem e ganha +1 em seu próximo Teste.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Skrarudas são criaturas inteligentes, mas só falam “passarês”. Espantar uma skraruda é quase impossível, mas é possível distrair ou cativar uma com um objeto brilhante a ponto de ela parar tudo para obtê-lo.</p><h3>Combate</h3><p>Skrarudas são adversários formidáveis, mas preferem levar sua presa desejada para os céus e de volta aos seus ninhos a perder tempo lutando. Se necessário, batem suas asas para desorientar inimigos e atacam com seus bicos e garras. Elas odeiam arcos e flechas e priorizarão atacar qualquer um que os esteja usando.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Voador"
+  ],
+  "level": 5,
+  "parley": "1 (D)",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Skraruda",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/skraruda.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 167
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!HJ37f7uZEs00HQ8G"
+}

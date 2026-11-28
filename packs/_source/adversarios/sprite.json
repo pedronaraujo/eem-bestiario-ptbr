@@ -1,0 +1,84 @@
+{
+ "_id": "2iA4UPanZ1JloRw8",
+ "name": "Sprite",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/sprite.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–3 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 169</em></p><p>Pequeninos e brilhantes seres feéricos que vivem em prados e florestas, sprites são visualmente similares a vaga-lumes à distância. Sua luz fria cintila através de galhos e folhas, enquanto vozes suaves e minúsculas cantam harmonias. Embora bela, essa mesma luz é encantada com magia que pode ferir até as maiores criaturas. Trolls contam histórias de sprites atraindo pessoas para clareiras arborizadas apenas para eletrocutá-las com um único beijo no nariz.</p><p><strong>Nomes:</strong> Pyra, Spro, Wyk, Kyp</p><h3>Habilidades</h3><p><strong class=\"ability\">Elemental</strong> Role 1d6 ou escolha o tipo de sprite:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td><strong>Sprite do Frio. </strong>Em um Acerto 9+, o alvo fica <strong>PARA-LISADO</strong> de frio.</td></tr><tr><td><strong>3–4</strong></td><td><strong>Sprite do Raio. </strong>Em um Acerto 9+, o alvo sofre +6 de Pavor.</td></tr><tr><td><strong>5–6</strong></td><td><strong>Sprite do Fogo. </strong>Em um Acerto 9+, o alvo fica <strong>QUEIMANDO</strong>.</td></tr></tbody></table><p><strong class=\"ability\">Atrair</strong> Qualquer um até Remota distância de um sprite ouve seu zumbido harmonioso (Teste de Brio para resistir a segui-lo).</p><h3>Vulnerabilidades</h3><p>Sprites são vulneráveis aos dois elementos opostos de seu tipo e sofrem o dobro de Pavor de tais fontes (ex.: sprites do frio são vulneráveis a raio e fogo).</p><h3>Social</h3><p>Sprites levam vidas sonhadoras e independentes uns dos outros, apesar de voarem em grandes grupos. Cada sprite é na verdade um ser antigo que passou seus anos refletindo sobre a vida e a natureza do mundo. São criaturas sábias e iluminadas — difíceis para o aventureiro comum entender. Sprites não gostam de nada mais do que discutir filosofia e cantar, o que soa como um zumbido sonhador e agudo.</p><h3>Combate</h3><p>Sprites são geralmente amigáveis, mas se perceberem uma ameaça ou a presença de uma criatura com más intenções, eles as atraem para perto e as tocam com seu Beijo Elemental. Em alguns casos infelizes, uma bruxa, um trapaceiro kobold ou um feiticeiro tomaram sprites como escravos, usando-os para guardar suas terríveis espeluncas ou atacar viajantes.</p><h3>Derrota</h3><p>Sprites se dispersam na floresta antes de sucumbir à morte. Se encurralados, oferecem segredos da floresta, como direções para tesouros escondidos ou locais de descanso mágico.</p><h3>Vitória</h3><p>Sprites geralmente não têm interesse em violência, tesouro ou fazer prisioneiros. Simplesmente desejam a proteção de sua terra.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo",
+   "Grupo/Horda",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Sprite",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/sprite.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–3",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 169
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!2iA4UPanZ1JloRw8"
+}

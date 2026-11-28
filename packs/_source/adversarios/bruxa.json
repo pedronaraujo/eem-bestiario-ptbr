@@ -1,0 +1,84 @@
+{
+ "_id": "TIjZymkY2AqljKb7",
+ "name": "Bruxa",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/bruxa.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 29</em></p><p>Manipuladoras de magia, maldições, rezas, rituais e poções. Sua magia pode empalidecer em comparação com os grandes magos do passado, mas seu poder é real e medonho. Elas tendem a ser reclusas, preferindo a companhia de seus livros e familiares à do povo comum. Algumas bruxas modernas migraram para as cidades para ganhar um bom dinheiro com seu comércio mágico.</p><p><strong>Nomes:</strong> Balva, Magga, Gweldivere, Felleth</p><h3>Habilidades</h3><p><strong class=\"ability\">Familiar</strong> Bruxas mantêm familiares, frequentemente uma gaturana, armaruja, diabrete ou homúnculo. A bruxa pode ver e ouvir por meio do familiar, que também possui <em>Sortilegista</em> além de suas Habilidades inerentes.</p><p><strong class=\"ability\">Mandinga</strong> Uma vez a cada 2 rodadas, pode fazer uma mandinga sobre todos os personagens em Curta, Média e Longa distância, que devem fazer um Teste de Brio:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo sofre Desvantagem e –1 de Ataque pela duração do Conflito.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo sofre –1 de Ataque pela duração do Conflito.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo sofre 1d8 de Pavor.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo não é afetado.</td></tr><tr><td><strong>12+</strong></td><td>O alvo não é afetado e não pode ser afetado pela Mandinga pelo resto do Conflito.</td></tr></tbody></table><p><strong class=\"ability\">Maldição</strong> Uma vez a cada 2 rodadas, pode infligir uma <strong>MALDIÇÃO</strong> (pág. 190) aleatória em um alvo em Curta, Média ou Longa distância (Teste de Brio para resistir).</p><p><strong class=\"ability\">Bruxaria (Cm)</strong> Role 2 feitiços aleatórios da tabela de Feitiços (pág. 192). A bruxa pode lançar estes feitiços uma vez por rodada.</p><p><strong class=\"ability\">Forma de Bicho (Cm)</strong> A bruxa pode se transformar em um bicho (por exemplo: um lince-das-sombras, um terrossauro ou um dragão-reboco), mas conserva traços de sua aparência e fica impedida de lançar feitiços enquanto estiver nesta forma.</p><h3>Social</h3><p>Bruxas são pragmáticas e preferem não lutar se puderem evitar. Claro, algumas bruxas são decididamente más, mas outras são bondosas. Mas a maioria das bruxas quer algo em troca, trocando um favor por outro. Frequentemente desejam componentes de feitiço raros e difíceis de adquirir. Bruxas especialmente astutas adoram enganar os mais ingênuos para fazerem suas vontades com acordos ruins, ou enganá-los para fazer trabalho sujo com algum propósito nefasto.</p><h3>Combate</h3><p>Bruxas deixam seus familiares se envolverem em combate corpo a corpo enquanto lançam feitiços longe da confusão. Elas usam mandinga e maldição o máximo possível, e só tendem a se transformar quando as coisas parecem terríveis ou para mostrar dominância.</p><h3>Derrota</h3><p>Quando uma bruxa poderosa se mete em apuros, ela se transforma para escapar ou ter uma última chance. A maioria aceita a derrota quando todos os seus recursos se esgotam, ou se a luta não parece mais valer a pena.</p><h3>Vitória</h3><p>Bruxas gostam de se gabar e zombar de inimigos Derrotados, amaldiçoando-os ou forçando-os à servidão.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo",
+   "Lacaios",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Bruxa",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/bruxa.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 29
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!TIjZymkY2AqljKb7"
+}

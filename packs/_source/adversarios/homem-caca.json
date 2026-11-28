@@ -1,0 +1,83 @@
+{
+ "_id": "xUrxu0DcCe8jkKRd",
+ "name": "Homem-caca",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/homem-caca.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 101</em></p><p>Alguns dizem que todos os homens-caca descendem de uma única montanha poderosa que insultou o céu. Vingativo, o céu choveu sobre a montanha por mil anos e, com o tempo, a montanha caiu e se despedaçou no Lamaçal, onde todos os homens-caca emergem. Mas homens-caca podem aparecer em qualquer lugar onde haja lama, lodo e detritos, contorcendo-se e murmurando de forma ininteligível, não querendo nada mais que consumir carne dentro de sua lama terrível.</p><p><strong>Nomes:</strong> Cara-de-gota, Gemedor, Bocarra-de-lama, O Infindável</p><h3>Habilidades</h3><p><strong class=\"ability\">Forma Amorfa</strong> Armas à distância não causam Pavor a homens-caca, exceto armas de artilharia.</p><p><strong class=\"ability\">Taca-Caca</strong> Pode atacar à distância um alvo em Média ou Longa distância com uma bola de lama. Fazer isso causa 1 de Pavor ao homem-caca.</p><p><strong class=\"ability\">Engolfar</strong> Em um Acerto corpo a corpo 9+, o alvo é <strong>ENGOLFADO</strong> no corpo lamacento do homem-caca. Pessoas que morram por serem <strong>ENGOL-FADAS</strong> se tornam homens-caca.</p><h3>Vulnerabilidades</h3><p>Homens-caca sofrem o dobro de Pavor de grandes quantidades de soluções de sabão e água. Também é possível espantar um bando de homens-caca com uma grande demonstração de magia poderosa.</p><h3>Social</h3><p>Homens-caca são predadores ameaçadores e sem inteligência, com os quais não se pode negociar facilmente. Embora ainda seja possível Negociar de maneira rudimentar, homens-caca não operam na mesma frequência que a maioria das outras criaturas. Tudo o que lhes importa é expandir seu território e consumir almas infelizes para assimilá-las em sua colmeia faminta.</p><h3>Combate</h3><p>Homens-caca usam Taca-Caca para iniciar o Combate antes de se aproximar no corpo a corpo. Seu objetivo é sempre <strong>ENGOLFAR</strong> vítimas, cercando-as como um enxame de zumbis. Homens-caca não fazem distinção entre seus alvos e geralmente se espalham igualmente entre eles.</p><h3>Derrota</h3><p>Homens-caca são implacáveis, lutando até a morte — mas são relativamente lentos e podem ser superados em corrida. Homens-caca Derrotados se dissolvem na terra lamacenta de onde saíram.</p><h3>Vitória</h3><p>O espírito de um PJ que perece nas profundezas lamacentas de um pântano de homens-caca na verdade se torna um homem-caca, condenado a vagar pelos pântanos e áreas úmidas para sempre.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Qualquer Tamanho",
+   "Qualquer Número"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Homem-caca",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/homem-caca.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 101
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!xUrxu0DcCe8jkKRd"
+}

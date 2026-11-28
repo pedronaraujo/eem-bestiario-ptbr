@@ -1,0 +1,86 @@
+{
+ "_id": "lGh4qvU6Ko7FrcwL",
+ "name": "Níade das Profundezas",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/niade-das-profundezas.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 135</em></p><p>Criaturas completamente aquáticas, incapazes de viver fora das águas oceânicas, níades das profundezas têm cabelos como algas marinhas fluidas e pele azul-esverdeada brilhante. São frequentemente descritas por marinheiros como criaturas encantadoras. Embora um dia tenham governado os mares profundos, seus impérios submarinos ruíram, e agora níades das profundezas estão espalhadas pela Costa dos Velhacos em pequenos números e comunidades remotas. Ao contrário das níades dos recifes, as níades das profundezas são hábeis em sortilégios, capazes de confundir e encantar seus oponentes.</p><p><strong>Nomes:</strong> Na’soo, Za’Roona, Ka’Mar, Ja’Voru</p><h3>Habilidades</h3><p><strong class=\"ability\">Canção das Profundezas</strong> Uma vez por rodada, pode cantar uma melodia encantadora para um alvo, que deve fazer um Teste de Brio:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo fica <strong>ENFEITIÇADO</strong>.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo fica <strong>PARALISADO</strong>.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo fica <strong>ATORDOADO</strong> e sofre –1 de Brio até o fim do Conflito.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo sofre –1 de Brio pela duração do Conflito.</td></tr><tr><td><strong>12+</strong></td><td>O alvo fica imune à Canção das Profundezas até o fim do Conflito.</td></tr></tbody></table><h3>Social</h3><p>Apenas os clãs de níades das profundezas mais xenófobos atacam à vista. Caso contrário, elas fazem barganhas, especialmente porque seu povo conhece as duras consequências da violência. Frequentemente solicitam tarefas e missões que só podem ser completadas em terra.</p><h3>Combate</h3><p>Níades das profundezas tentam controlar a batalha com controle mental e incapacitação. Elas colocam inimigos uns contra os outros para que possam ficar longe do combate corpo a corpo. No entanto, muitas empunham espadas e adagas de coral, por via das dúvidas. Algumas níades das profundezas mantêm pombulas, tubarões-ligre ou até krakens como lacaios.</p><h3>Derrota</h3><p>Níades das profundezas nadam a grandes velocidades e escapam facilmente de nadadores normais se a derrota parecer iminente. Níades que estão à mercê de outros barganham por suas vidas.</p><h3>Vitória</h3><p>Como estão presas à água, níades das profundezas podem ser indulgentes se desejarem algo que só pode ser obtido ou realizado em terra.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo",
+   "Aquático",
+   "Lacaios",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Níade das Profundezas",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/niade-das-profundezas.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 135
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!lGh4qvU6Ko7FrcwL"
+}

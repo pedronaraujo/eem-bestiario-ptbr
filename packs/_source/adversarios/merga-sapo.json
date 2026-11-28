@@ -1,0 +1,83 @@
+{
+ "_id": "blJ1g7lOe2iZic0S",
+ "name": "Merga Sapo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/merga-sapo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 127</em></p><p>Sapos nocivos e insaciáveis que habitam lugares escuros e lamacentos. Merga sapos são bastante territoriais, nunca se afastam muito de suas massas de ovos bulbosos. Possuem uma surpreendente variedade de gases destinados a repelir predadores e atordoar presas, que emitem por arrotos e flatulências nocivas.</p><p><strong>Nomes:</strong> Gordo, Verruguento, Mordebrejo, Catingão</p><h3>Habilidades</h3><p><strong class=\"ability\">Engolir</strong> Em um Acerto 9+, pode <strong>ENGOLFAR</strong> o alvo em sua boca. Enquanto um alvo está <strong>ENGOLFADO</strong>, o merga sapo não pode atacar outros alvos, mas ainda pode liberar Gás Nocivo.</p><p><strong class=\"ability\">Gás Nocivo</strong> Uma vez a cada 2 rodadas, pode emitir gás nocivo passivamente. Todos os personagens em Curta e Média distância devem fazer um Teste de Vitalidade. Em um 5–, role 1d4:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Arroto Estupefaciente.</strong> O alvo fica <strong>ATORDOADO</strong>.</td></tr><tr><td><strong>2</strong></td><td><strong>Flatulência Fétida.</strong> O alvo fica <strong>ENFRAQUECIDO</strong>.</td></tr><tr><td><strong>3</strong></td><td><strong>Fedor Sufocante.</strong> O alvo sofre +1 de Defesa pelo restante do Combate.</td></tr><tr><td><strong>4</strong></td><td><strong>Catinga Tóxica.</strong> O alvo sofre 1d6 de Pavor.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Se um inimigo deixar seu território, um merga sapo pode simplesmente ficar ali, contente em permanecer quieto. Eles também acham fragrâncias doces e aromáticas detestáveis, e recuam diante delas.</p><h3>Combate</h3><p>Merga sapos alternam a emissão de gás nocivo em um coro de arrotos e peidos. Eles não são muito móveis, preferindo enfraquecer seus inimigos antes de se aproximar para morder e engolir com suas bocas escancaradas. Nunca abandonam seus ovos, mas na ausência deles, saltam na água para fugir do perigo.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Merga Sapo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/merga-sapo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 127
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!blJ1g7lOe2iZic0S"
+}

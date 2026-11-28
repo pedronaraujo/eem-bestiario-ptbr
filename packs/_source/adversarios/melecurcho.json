@@ -1,0 +1,83 @@
+{
+ "_id": "uSgLFatlf2bRwcf7",
+ "name": "Melecurcho",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/melecurcho.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 125</em></p><p>Um pequeno bicho peludo com reputação de tremenda coragem e teimosia, apesar de seu tamanho. Nativo de pântanos e áreas úmidas, melecurchos costumam ser animais de estimação, companheiros e até guardas para gogomelos e arbustinhos. Um melecurcho ameaçado pode ser um oponente poderoso contra um predador ou adversário, pois ele pode propelir seu corpo como uma bala de canhão e não sente medo.</p><p><strong>Nomes:</strong> Hork, Wardle, Roggle, Chooka</p><h3>Habilidades</h3><p><strong class=\"ability\">Destemido</strong> Não pode ser intimidado nem ficar <strong>APAVORADO</strong>.</p><p><strong class=\"ability\">Bola Meleca</strong> Melecurchos se enrolam em bolas compactas e saltam contra seus inimigos com a força de uma bala de canhão. Podem atacar qualquer número de alvos diferentes em Curta e Média distância em uma rodada até errarem ou serem Contra-atacados.</p><h3>Vulnerabilidades</h3><p>Melecurchos tendem a morder mais do que podem mastigar e defendem seus companheiros a qualquer custo, o que pode deixá-los em desvantagem.</p><h3>Combate</h3><p>Melecurchos atacam primeiro qualquer um que tente ferir seus companheiros, quicando de um lado para outro com velocidade vertiginosa. Mostram pouco autocontrole e frequentemente tentam manobras ousadas, que podem ou não feri-los no processo. Se o companheiro de um melecurcho for Derrotado, ele luta até a morte sem apego à própria vida.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo/Grupo",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Melecurcho",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/melecurcho.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 125
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!uSgLFatlf2bRwcf7"
+}

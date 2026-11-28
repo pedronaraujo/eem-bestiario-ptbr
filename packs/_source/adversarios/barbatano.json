@@ -1,0 +1,84 @@
+{
+ "_id": "HnEJ2RvIuVgAOtNP",
+ "name": "Barbatano",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/barbatano.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 24</em></p><p>Criaturas anfíbias semelhantes a peixes com uma gama vertiginosa de formas, escamas e padrões de barbatanas. Espalhados por todas as Terras de Eem em lagos, rios, cursos d'água e oceanos, mais recentemente entraram na sociedade em geral. Há, no entanto, alguns barbatanos que detestam se misturar com o mundo exterior além de seus refúgios aquáticos, acreditando que os habitantes da terra firme devem permanecer em terra, onde é o seu lugar.</p><p><strong>Nomes: </strong>Panyo, Quish, Ooble, Finnbar</p><h3>Habilidades</h3><p><strong class=\"ability\">Guerreiros da Água</strong> Barbatanos ganham +1 de Ataque e –1 de Defesa na água.</p><p><strong class=\"ability\">Camada de Gosma</strong> Barbatanos são cobertos por uma camada de gosma que os torna imunes a doenças e veneno. Uma vez por Combate, enquanto em terra, um <em>Grupo</em> ou <em>Horda</em> de barbatanos pode secretar gosma concentrada que emite um fedor horrível de peixe. Qualquer um até Média distância sofre Desvantagem por 1d4 rodadas.</p><h3>Vulnerabilidades</h3><p>Barbatanos ressecam facilmente, especialmente em dias quentes. Se afastados de uma fonte de água por mais de algumas horas, ficam <strong>CANSADOS</strong>.</p><h3>Social</h3><p>Barbatanos raramente estão sozinhos e se reúnem especialmente quando se aventuram em terra. São bastante similares aos pantaneiros culturalmente, pois valorizam construção, artesanato e cultivo. Alguns barbatanos parecem ingênuos e crédulos para o povo da terra, já que podem não estar familiarizados com certos costumes e novas tecnologias. Esse estigma só fez muitos barbatanos ficarem desconfiados e receosos de serem explorados por viajantes. E eles desconfiam muito de corporações e industriais em busca de expansão para áreas costeiras.</p><h3>Combate</h3><p>Barbatanos gostam de anzóis, tridentes e lanças. Eles se dividem igualmente em esquadrões para enfrentar cada inimigo. Frequentemente miram primeiro em atacantes à distância, tendo profundo desgosto por arcos e bacamartes. Às vezes mantêm capangas <em>Aquáticos</em> como peixes-sabre-serra, enguias-relâmpago e peixes-aríete.</p><h3>Derrota</h3><p>Barbatanos fogem para evitar perigo mortal. Se perto da água, mergulham o mais fundo possível e se escondem em fendas e sob rochas. Se não tiverem outra escolha, barbatanos aceitam relutantemente os termos para Negociar.</p><h3>Vitória</h3><p>Barbatanos fazem prisioneiros e, dependendo da situação, encarceram cativos ou os entregam às autoridades locais. Em outros casos, roubam suas vítimas e retornam a suas moradas subaquáticas ocultas.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Grupo/Horda",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Barbatano",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/barbatano.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 24
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!HnEJ2RvIuVgAOtNP"
+}

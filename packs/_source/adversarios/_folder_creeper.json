@@ -1,0 +1,23 @@
+{
+ "_id": "yQGVNjQcpz4fIdB8",
+ "name": "Rastejantes",
+ "type": "Actor",
+ "folder": null,
+ "sorting": "a",
+ "sort": 0,
+ "color": null,
+ "description": "",
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!folders!yQGVNjQcpz4fIdB8"
+}

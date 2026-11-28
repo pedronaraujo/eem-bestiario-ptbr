@@ -1,0 +1,83 @@
+{
+ "_id": "44l02o2BMTd1xZ1J",
+ "name": "Agourimo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/agourimo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–7 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 12</em></p><p>Criaturas aquáticas de quatro olhos, bulbosas e tentaculadas que se reúnem em pequenos grupos secretos para esperar até a hora certa para aterrorizar os inimigos. Agourimos são pavorosos, impiedosos e paranoicos, dedicados ao momento em que seus cultos secretos possam surgir da lama e reivindicar um reino há muito esquecido, coberto por um céu sem estrelas. Frequentemente atraem andarilhos para suas poças e os arrastam para debaixo d'água com seus longos dedos tentaculados para realizar rituais profanos destinados a apressar o fim de todas as coisas.</p><p><strong>Nomes:</strong> Bloorth, Uug’elth, Ootharog, Drong</p><h3>Habilidades</h3><p><strong class=\"ability\">Atrair</strong> Agourimos têm poderes telepáticos que atraem andarilhos para perto de suas águas escuras. Todos os alvos em Curta, Média e Longa distância devem fazer um Teste de Brio para resistir ao impulso de investigar a água.</p><p><strong class=\"ability\">Agarrar</strong> Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> pelas mãos tentaculosas do agourimo. Em terra, o alvo é puxado em direção à água. Na água, fica <strong>ENGOLFADO</strong>.</p><h3>Vulnerabilidades</h3><p>Embora possam emergir da água para lutar em terra, são bastante vulneráveis ao fazer isso, e sofrem +2 de Defesa. Armas de #[feitura estelar] e #[aço frio] causam +2 de Pavor contra agourimos.</p><h3>Social</h3><p>Agourimos são sorrateiros clandestinos que conhecem pouco do mundo exterior. Estão sempre tramando e sonhando com grandes desígnios de uma nova era de escuridão e lama, e estão atentos a qualquer coisa que possa promover esse objetivo. Falam com lábios balbuciantes e tendem a concordar audivelmente entre si depois que um deles diz algo intimidador ou profundo. Eles detestam música chiclete com todas as forças e preferem seus próprios zumbidos assombrosos e dissonantes.</p><h3>Combate</h3><p>Agourimos preferem muito mais agarrar seus inimigos enquanto estão na água e puxá-los para baixo para afogá-los. Mas se aventuram em terra se estiverem famintos e desesperados. Nas profundezas de suas águas escuras certamente há mais agourimos empunhando lâminas e lanças cruéis, apenas esperando para agarrar, apalpar e jogar fora os itens de seus inimigos um por um.</p><h3>Derrota</h3><p>Agourimos são covardes e recuam se seu ataque falhar. Se não puderem recuar, aceitam quaisquer exigências, até mesmo entregando tesouros para poupar suas vidas hediondas.</p><h3>Vitória</h3><p>Agourimos tendem a afogar seus inimigos. Se seus inimigos se renderem, são magicamente controlados para completar algum tipo de tarefa que promova os planos do agourimo.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Agourimo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/agourimo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–7",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 12
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!44l02o2BMTd1xZ1J"
+}

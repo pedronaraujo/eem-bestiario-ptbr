@@ -1,0 +1,83 @@
+{
+ "_id": "bpLE0PwfRIrlbUbU",
+ "name": "Blorp",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/blorp.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–3 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 29</em></p><p>Essas coisinhas viscosas são um tipo de organismo limoso que prolifera em masmorras úmidas e pântanos encharcados. Blorps podem se dividir em dois organismos separados, espalhando-se rapidamente se não forem controlados. Em alguns casos, blorps se moldam nas formas de outros animais silvestres para se camuflar em seu habitat. Então usam sua gosma drenadora de força para deixar a presa fraca e debilitada.</p><p><strong>Nomes: </strong>Divisor, Papa-mosca, Grudento, Sósia</p><h3>Habilidades</h3><p><strong class=\"ability\">Multiplicar</strong> Sempre que quiser ou quando reduzido a 0 de Coragem, um blorp se divide em dois blorps. Sua Classe de Adversário original reduz um grau: um Campeão se torna dois Brutos, e um Bruto se torna dois Capangas. Um Capanga reduzido a 0 de Coragem é Derrotado.</p><p><strong class=\"ability\">Gosma Grudenta</strong> Uma vez por rodada, num Acerto 9+, o alvo fica <strong>ENREDADO</strong>.</p><p><strong class=\"ability\">Sugar Vigor</strong> Pode drenar a força vital de um alvo <strong>ENREDADO</strong>, causando -1 de Vigor pela sessão (Teste de Vitalidade para resistir) e curando o blorp em 2d6 de Coragem.</p><h3>Vulnerabilidades</h3><p>Blorps têm aversão a pedra, areia e rochas. Esses minerais tendem a grudar e torná-los mais lentos pelo peso, às vezes imobilizando-os completamente.</p><h3>Combate</h3><p>Blorps tentam sugar a força dos maiores inimigos. Às vezes até se dividem em dois para cercar e sobrepujá-los. Se forem muito danificados, blorps começam a perder sua forma e derretem em uma poça de gosma, facilitando sua fuga para pequenas frestas.</p><h3>Manufatura</h3><p><strong>Massa de Modelar Flimflam </strong>(Alquimia) Componentes: Gosma de Blorp + <strong>LULA DO BREJO</strong>. Efeito: Pode ser moldada em qualquer item <em>Mundano</em> de (0) Espaço para a sessão.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio",
+   "Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Blorp",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/blorp.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–3",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 29
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!bpLE0PwfRIrlbUbU"
+}

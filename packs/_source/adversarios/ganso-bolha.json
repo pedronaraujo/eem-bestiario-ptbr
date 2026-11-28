@@ -1,0 +1,83 @@
+{
+ "_id": "U6bGRqMfHM3cFOCT",
+ "name": "Ganso-bolha",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/ganso-bolha.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–3 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 80</em></p><p>Águas-vivas redondas com longos pescoços e cabeças de ganso que brilham com cores vibrantes nas ondas à noite. Usando sua luz cintilante para atrair presas, elas ferroam com seu bico venenoso, que incha tanto suas vítimas que elas flutuam até a superfície. Pescadores engenhosos seguem o brilho dos gansos-bolha para encontrar sua pesca diária.</p><p><strong>Nomes: </strong>Brilho-lula, Assobio-ferrão, O Brilho, Bico-bolha</p><h3>Habilidades</h3><p><strong class=\"ability\">Ferrão Bolha</strong> Em um Acerto 9+, o alvo fica <strong>ENVENENADO</strong> e um de seus braços ou pernas incha como um balão por 1d4 horas. Isso faz o alvo subir à superfície da água, e todas as tentativas de resistir sofrem Desvantagem. Além disso, itens empunhados em uma mão inchada são derrubados.</p><p><strong class=\"ability\">Tempestade de Bolhas</strong> Uma vez a cada Combate, pode criar uma tempestade de bolhas girando violentamente seus tentáculos. Todos os personagens em Curta e Média distância ficam <strong>CEGOS</strong> e Ataques à distância contra o ganso-bolha sofrem Desvantagem.</p><h3>Vulnerabilidades</h3><p>Gansos-bolha temem narvorsas e outras baleias que os predam. Assustam-se facilmente com canções de baleia. Gansos-bolha também são extremamente alérgicos ao xixi de aspargo, que coincidentemente cura o veneno de seu ferrão.</p><h3>Combate</h3><p>Gansos-bolha ferroam mãos e pés para incapacitar seus inimigos e forçá-los a chegar à superfície da água. Qualquer um incapacitado dessa forma é então alvo de todos os gansos-bolha em um frenesi grupal. Quando cercados, criam uma tempestade de bolhas para se proteger em batalha ou para escapar.</p><h3>Manufatura</h3><p><strong>Suco Inchante </strong>(Alquimia)</p><p>Componentes: Veneno de Ganso-Bolha. Efeito: Aplicar em uma arma. Em um Acerto 6+, o membro do alvo incha como um balão. O membro afetado infla e flutua na água e não pode ser usado por 1d4 horas.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo/Grupo",
+   "Aquático"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Ganso-bolha",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/ganso-bolha.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–3",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 80
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!U6bGRqMfHM3cFOCT"
+}

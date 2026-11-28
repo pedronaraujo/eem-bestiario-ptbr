@@ -1,0 +1,83 @@
+{
+ "_id": "skGM2rNyECab3A0G",
+ "name": "Ladrão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/ladrao.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 108</em></p><p>Corriqueiros em qualquer cidade grande, ladrões se esgueiram nas sombras de ruas escuras, entrando por janelas e furtando o que encontram nos bolsos alheios. Temidos por nobres e plebeus igualmente, a maioria dos ladrões tem orgulho de seu ofício — arrombar fechaduras, abrir cofres e furtar as bolsas de qualquer um desatento.</p><p><strong>Nomes:</strong> Joca, Jessé, Bino, Quico</p><h3>Habilidades</h3><p><strong class=\"ability\">Punguista</strong> Em um Acerto 6+, pode roubar um item de 0 ou 1 espaço do inventário do alvo (Teste de Percepção para resistir fora de Conflito).</p><p><strong class=\"ability\">Punhalada nas Costas</strong> Pode fazer um Ataque de Punhalada nas Costas contra um alvo que não o veja:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>Errou!</td></tr><tr><td><strong>3–5</strong></td><td>Acerto!</td></tr><tr><td><strong>6–8</strong></td><td>Causa Pavor x2.</td></tr><tr><td><strong>9–11</strong></td><td>Causa Pavor x3.</td></tr><tr><td><strong>12+</strong></td><td>Causa Pavor máximo x3.</td></tr></tbody></table><p><strong class=\"ability\">Desaparecer</strong> Uma vez a cada 2 rodadas, pode desaparecer da vista. Todos os outros personagens são incapazes de ver ou atacar o ladrão até que ele ataque ou se revele de outra forma (Teste de Percepção para localizá-lo).</p><h3>Social</h3><p>Em virtude de sua profissão, ladrões são sorrateiros e reservados. Tendem a ser falastrões, charlatães e vigaristas; melhor falar para sair de encrenca e sair correndo com o que furtaram. Muitos ladrões trabalham sozinhos, mas guildas de ladrões são populares em grandes cidades, onde rondam em bando e trabalham juntos para ser mais espertos e mais rápidos que seus alvos. Ladrões não são tão fáceis de enganar, mas sua fraqueza é a ganância, e podem ser atraídos para propostas perigosas com a promessa de tesouro. Mas na maioria das vezes, um ladrão está apenas esperando o momento oportuno para trair.</p><h3>Combate</h3><p>Ladrões atacam das sombras se possível, apunhalando alvos desavisados pelas costas. Sua ordem preferida de Ações é atacar, Desaparecer e então usar Punhalada nas Costas contra um alvo na rodada seguinte. São combatentes astutos, mas às vezes são seduzidos por objetos brilhantes, mirando inimigos que parecem ricos mesmo que não seja a escolha mais sábia.</p><h3>Derrota</h3><p>Não há nada mais patético do que um ladrão capturado. Ele dirá qualquer coisa para sair de encrenca, mas é difícil saber se o ladrão realmente cumprirá quaisquer promessas.</p><h3>Vitória</h3><p>Ladrões se contentam em escapar da encrenca com tesouro novo na mão. Só matam quando não têm outra escolha (ou se são assassinos). Podem também usar a vantagem para extorquir informações úteis.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Ladrão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/ladrao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 108
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!skGM2rNyECab3A0G"
+}

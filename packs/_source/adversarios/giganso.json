@@ -1,0 +1,81 @@
+{
+ "_id": "8NigVcmKfvsdaX8n",
+ "name": "Giganso",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/giganso.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "champion",
+  "courage": {
+   "max": 20,
+   "value": 20
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 3–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 85</em></p><p>Megafauna rara com um grasnado que parece um trovão, suas vidas consistem principalmente de comer árvores inteiras, da copa às raízes encaracoladas, junto com quaisquer bichos que possam estar habitando nelas. Gigansos são extremamente territoriais e, embora não sejam explicitamente carnívoros, engolem aventureiros desgarrados que se aproximarem de seus poleiros. Devido ao seu tamanho, gigansos só habitam as montanhas com um parceiro, mas se reúnem nos mares do sul durante os meses de inverno em maiores números.</p><p><strong>Nomes:</strong> Trograsnado, Avalanche, Bico-tremor, Rainha Pisoteadora</p><h3>Habilidades</h3><p><strong class=\"ability\">Pisão</strong> Uma vez a cada rodada, pode atacar todos os alvos em Curta distância.</p><p><strong class=\"ability\">Megacarga</strong> Pode investir e atacar um alvo em Longa ou Remota distância, o que também causa Pavor a qualquer um em Curta ou Média distância do alvo.</p><p><strong class=\"ability\">Batida de Asa</strong> Pode bater suas asas em qualquer um em Curta e Média distância. Em um Acerto 9+, o alvo é arremessado para Longa distância, ficando <strong>PROSTRADO</strong>.</p><p><strong class=\"ability\">Grasnado Trovão</strong> Uma vez por rodada, pode soltar um grasnado de ganso ensurdecedor. Escolha uma das opções seguintes: Causa Desvantagem no próximo Ataque do alvo. Todos os alvos em Curta e Média distância ficam <strong>SURDOS</strong>. Causa 1d6 de Pavor a todos os alvos em Curta, Média e Longa distância.</p><h3>Vulnerabilidades</h3><p>Um dos únicos predadores naturais do giganso é a temida skraruda, que também ocupa as altas montanhas de Eem. Guinchados altos e ensurdecedores ou sombras enormes vindas de cima que imitam uma skraruda certamente assustarão gigansos.</p><h3>Combate</h3><p>Gigansos podem ser desagradáveis e implacáveis em sua perseguição, caçando invasores por quilômetros. Embora possam voar, nunca fazem isso numa luta; em vez disso, fazem investidas de um lado para outro, de ameaça em ameaça, com o bater de suas asas estendidas. Também usam seu grasnado perturbador com grande efeito, ensurdecendo seus oponentes e impedindo comunicação com clareza.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo/Grupo"
+  ],
+  "level": 3,
+  "parley": "1 (D)",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Giganso",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/giganso.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 85
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!8NigVcmKfvsdaX8n"
+}

@@ -1,0 +1,84 @@
+{
+ "_id": "i4oVB17zhA2jeOWM",
+ "name": "Vespão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/vespao.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 184</em></p><p>Povo vespa bastante agressivo que vive em planícies áridas e cadeias de montanhas. Habitam grandes ninhos-fortaleza onde servem uma rainha como guardas, batedores e saqueadores, importunando assentamentos próximos para roubar comida e outros recursos. Raramente, vespões exilados se integram às margens da sociedade das Terras Cacas, trabalhando como bandidos ou mercenários livres.</p><p><strong>Nomes:</strong> Ryza, Guza, Urzur, Zish</p><h3>Habilidades</h3><p><strong class=\"ability\">Ferrão Venenoso</strong> Em um Acerto 6+, o próximo vespão a Atingir o alvo causa +1 de Pavor. Esse bônus continua se acumulando contra o mesmo alvo, e a contagem reinicia a cada nova rodada. Em Acerto Crítico, o alvo também fica <strong>ENVENENADO</strong>.</p><p><strong class=\"ability\">Comando da Rainha (Cm)</strong> Apenas uma rainha por ninho. Uma vez por Conflito, <strong>ENFEITI-ÇA</strong> um alvo (Teste de Brio para resistir).</p><h3>Vulnerabilidades</h3><p>Vespões têm olfato sensível e são absolutamente repelidos por <strong>FRUTA-DE-BOBAMORA</strong> e <strong>RAIZ-FUNDIDORA</strong>.</p><h3>Social</h3><p>Vespões vivem em uma sociedade feudal rígida onde a rainha é uma tirana absoluta, mas os vespões reverenciam seu comando. Frequentemente veem outras espécies como tolas, desperdiçando suas vidas sem propósito. Por causa disso, vespões são difíceis de se lidar, e aventureiros seriam sábios em buscar audiência com a própria rainha vespão para ter qualquer esperança de diplomacia. Vespões errantes, por outro lado, por natureza têm uma mente um pouco mais aberta, mas valorizam força e propósito em quem estiver a seu lado.</p><h3>Combate</h3><p>Vespões atacam em grupos coordenados, focando em líderes primeiro. Confiam em feromônios únicos para direcionar ataques rastreando o cheiro do veneno de seu ferrão. Vespões são implacáveis em batalha depois que provam sangue, e perseguem sua presa por grandes distâncias para garantir que intrusos deixem seu território.</p><h3>Derrota</h3><p>Vespões estão longe de serem covardes, mas recuarão estrategicamente para lutar outro dia. Não se deixam mover por vingança — defender a rainha é seu papel principal.</p><h3>Vitória</h3><p>Vespões são saqueadores por ofício e fazem cativos, roubam mercadorias e as levam para seu ninho-fortaleza. Em vez de dinheiro, valorizam comida e itens de poder.</p><h3>Manufatura</h3><p><strong>Lança de Vespão </strong>(Manufaturar ) Componentes: Ferrão de Vespão + <strong>MADEIRA DE HUX</strong>. Efeito: Uma vez por Combate, em um Acerto Crítico, o alvo também fica <strong>ENVENENADO</strong>.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo/Horda",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Vespão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/vespao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 184
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!i4oVB17zhA2jeOWM"
+}

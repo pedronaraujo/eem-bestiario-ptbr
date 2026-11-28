@@ -1,0 +1,78 @@
+{
+ "_id": "e4kBVRfWllhe4u1o",
+ "name": "Espirradinha",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/espirradinha.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 65</em></p><p>Pequenos rastejantes florais temidos por seu pólen debilitante. Habitam florestas e campos, crescendo em tufos onde entoam pequenas canções em harmonia com abelhas e outros insetos zumbidores. Devido ao seu pólen potencialmente perigoso, espirradinhas são frequentemente plantadas em locais para ter mais segurança.</p><h3>Habilidades</h3><p><strong class=\"ability\">Pólen Perigoso</strong> Espirradinhas expelem pólen quando atacam. Em um Acerto 6+, role 1d6 para o efeito (que pode ser curado com um Descanso Longo):</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Os Espirros.</strong> +1 de Defesa.</td></tr><tr><td><strong>2</strong></td><td><strong>A Coriza. </strong>–1 de Charme e Inspirar.</td></tr><tr><td><strong>3</strong></td><td><strong>O Suor. </strong>–1 de Trapaça e Furtividade.</td></tr><tr><td><strong>4</strong></td><td><strong>Os Olhos Semicerrados. </strong>–1 de Busca e Percepção.</td></tr><tr><td><strong>5</strong></td><td><strong>Os Tropeços. </strong>–1 de Agilidade e Atletismo.</td></tr><tr><td><strong>6</strong></td><td><strong>Os Calafrios. </strong>–1 de Sobrevivência e Terras.</td></tr></tbody></table><p><strong class=\"ability\">Jardineiro Rabugento</strong> Há uma chance de 1 em 6 de que um jardineiro rabugento (kobold, arbustinho ou feixenaro) que cuida das espirradinhas chegue para defender suas plantas.</p><h3>Vulnerabilidades</h3><p>Espirradinhas murcham quando qualquer coisa química ou tóxica polui seu solo.</p><h3>Manufatura</h3><p><strong>Pó de Coriza </strong>(Alquimia) Componentes: Pólen de Espirradinha + <strong>BEIJO-DE-BRASA</strong>. Efeito: Quando soprado em um alvo em Curta distância, ele tem um ataque de espirros e coriza (–1 de Ataque e +1 de Defesa por 1d4+1 rodadas).</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Espirradinha",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/espirradinha.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 65
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!e4kBVRfWllhe4u1o"
+}

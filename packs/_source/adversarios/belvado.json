@@ -1,0 +1,82 @@
+{
+ "_id": "u30iWWUmpE3AdWWD",
+ "name": "Belvado",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/belvado.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 1,
+  "class": "champion",
+  "courage": {
+   "max": 7,
+   "value": 7
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 26</em></p><p>Originários do reino de Muçara, belvados são uma espécie resistente de insetoides subterrâneos que lentamente se espalharam, um a um, para as Terras Cacas através das Subterras. Curiosamente, todo belvado acredita ser de linhagem real. Passam seus dias processando areia para fazer vidro, construindo seus próprios castelos e reinos, onde mantêm corte para feudos de insetos e outros habitantes das Subterras. Belvados frequentemente incrustam gemas e peças de armadura em suas carapaças reluzentes, vestem capas e até usam coroas ornamentadas de vidro. Embora não exista sociedade formal entre eles, frequentemente negociam, compartilham recursos e realizam pequenas escaramuças e justas para reivindicar supremacia sobre pequenos trechos de terras subterrâneas onde cultivam seus pequenos e belos impérios.</p><p><strong>Nomes: </strong>Rei Kez, Rainha Alzabez, Imperador Zarl, Imperatriz Orelleaz</p><h3>Habilidades</h3><p><strong class=\"ability\">Exército de um Só</strong> Pode usar uma Ação para fazer dois Ataques com suas armas.</p><p><strong class=\"ability\">Súditos Reais</strong> Uma vez por Combate, pode chamar um enxame de insetos para ajudar. Requer uma Ação para comandar a cada rodada. Role 1d6 ou escolha o enxame:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Cupins. </strong>Em um Acerto 9+, devora uma arma ou item <em>Mundano</em>.</td></tr><tr><td><strong>2</strong></td><td><strong>Formigas-de-fogo. </strong>Causa automaticamente 1d4 de Pavor a todos os inimigos.</td></tr><tr><td><strong>3</strong></td><td><strong>Abelhas. </strong>Em um Acerto 6+, o alvo fica <strong>ATORDOADO</strong>.</td></tr><tr><td><strong>4</strong></td><td><strong>Piolhos-de-cobra.</strong> Secretam uma substância que causa coceira e impõe automaticamente Desvantagem aos Ataques dos PJs.</td></tr><tr><td><strong>5</strong></td><td><strong>Aranhas. </strong>Em um Acerto 6+, o alvo fica <strong>ENREDADO.</strong></td></tr><tr><td><strong>6</strong></td><td><strong>Besouros.</strong> Causa 1d12 de Pavor a um alvo.</td></tr></tbody></table><h3>Social</h3><p>Todos os belvados se consideram realeza, e o uso de palavras como alteza, eminência, mestre, mestra e outros termos associados a cortes nobres certamente ganhará seu favor e respeito. Eles apreciam e frequentemente esperam tributos, e ficam satisfeitos com bobos da corte e bufões servis. No entanto, se alguém zombar de sua pretensão régia, ou tratá-los como qualquer camponês comum, um belvado pode retaliar com hostilidade.</p><h3>Combate</h3><p>Na mente de um belvado, ele é um reino em si mesmo e luta ferozmente por ele. Eles miram nos alvos de aparência mais “nobre” e empunham até quatro armas ao mesmo tempo. Belvados também liberam seus súditos insetoides, comandando-os para atacar e importunar atacantes à distância ou usuários de magia.</p><h3>Derrota</h3><p>Belvados aceitam a derrota nobremente na maioria dos casos, honrados por encontrar um oponente digno. Se ficarem particularmente impressionados por alguém verdadeiramente digno e nobre, podem até chegar a declarar aliança ou lealdade ao vencedor. Por outro lado, um belvado que foi superado por meios astutos ou nefastos declarará os PJs como inimigos mortais.</p><h3>Vitória</h3><p>Belvados tomam prisioneiros, geralmente levando-os para uma masmorra construída exatamente para esse propósito, onde os PJs devem aguardar um julgamento perante o belvado e uma corte de insetos.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Belvado",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/belvado.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "Cm"
+   ],
+   "page": 26
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!u30iWWUmpE3AdWWD"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "R479FIxZXOkysQib",
+ "name": "Lich",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/lich.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 4,
+  "attack": 3,
+  "block": 2,
+  "class": "champion",
+  "courage": {
+   "max": 65,
+   "value": 65
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 115</em></p><p>Uma entidade terrível de horror necromântico, arrancada do sono da morte e focada no serviço de seu mestre: o Rei Miasma. Em livros antigos de ocultismo, esse serviço é às vezes chamado de “Canção do Feiticeiro”. Diferente de esqueletos cambaleantes sem mente, um lich é um recipiente direto da vontade do Rei Miasma, uma extensão de sua atuação e malevolência, o que torna o lich um inimigo incrivelmente poderoso. Lendas contam que liches vêm de antigas famílias reais ou de pessoas que realizaram feitos nobres e notáveis, e que sua ressurreição não natural é, na verdade, um tipo de piada de mau gosto. Nenhum poder, nem senhores nem heróis, é mais preeminente que o do Rei Miasma.</p><p><strong>Nomes:</strong> Desconhecido</p><h3>Habilidades</h3><p><strong class=\"ability\">Vontade do Mestre</strong> Todos os liches comandam uma <em>Horda</em> de esqueletos como lacaios. Além disso, uma vez por rodada, um lich pode <strong>ENFEI-TIÇAR</strong> um personagem esqueleto (Teste de Brio com Desvantagem para resistir).</p><p><strong class=\"ability\">Feitiçaria Sombria</strong> Liches usam magia poderosa. Role 4d12 ou selecione as 4 Habilidades do lich:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Eidolon do Miasma.</strong> Duas vezes por Combate, pode fazer um Acerto passar por ele inofensivamente.</td></tr><tr><td><strong>2</strong></td><td><strong>Aparência Horripilante.</strong> No início de um Conflito, todos os personagens devem fazer um Teste de Brio com Desvantagem. Em um 5–, sofrem Pavor e ficam <strong>APAVORADOS</strong>.</td></tr><tr><td><strong>3</strong></td><td><strong>Relâmpago Espectral. </strong>Usa todas as 4 Ações do lich. O alvo sofre 3d6 de Pavor e fica <strong>ATORDOADO</strong>; se isso levar à Derrota do alvo, ele precisa Resistir a Ferimentos e Desafiar a Morte com Desvantagem. Alvos mortos são transformados em esqueletos sem vida.</td></tr><tr><td><strong>4</strong></td><td><strong>Vanguarda do Lich. </strong>O lich é ladeado por dois Campeões esqueletos de Nível 8 em vestes e armaduras negras. Ninguém pode chegar em Curta distância do lich até que a vanguarda seja Derrotada.</td></tr><tr><td><strong>5</strong></td><td><strong>Toque Definhador. </strong>Em uma Falha Crítica contra o lich em combate corpo a corpo, o braço com que o atacante empunha a arma escurece e definha.</td></tr><tr><td><strong>6</strong></td><td><strong>Erodir. </strong>Uma vez por rodada, pode destruir um item <em>Mundano</em> ou <em>Magnífico</em>.</td></tr><tr><td><strong>7</strong></td><td><strong>Canção do Feiticeiro. </strong>Uma vez por rodada, pode ressuscitar e controlar qualquer cadáver até Remota distância.</td></tr><tr><td><strong>8</strong></td><td><strong>Olhar do Rei Miasma. </strong>Uma vez a cada rodada, pode <strong>AMALDIÇOAR</strong> um alvo, fazendo-o sofrer Desvantagem por 1d4 rodadas.</td></tr><tr><td><strong>9</strong></td><td><strong>Véu de Escuridão. </strong>Envolve o local em uma aura de escuridão sobrenatural. Todos os personagens que não são mortos-vivos ficam <strong>CEGOS</strong> enquanto estiverem no local.</td></tr><tr><td><strong>10</strong></td><td><strong>Espada das Sombras.</strong> Pode fazer um Ataque de Espada das Sombras. Em um Acerto 9+, rola Pavor com Vantagem.</td></tr><tr><td><strong>11</strong></td><td><strong>Força Impossível.</strong> Quaisquer Testes de Perícia física feitos contra o lich sofrem –3.</td></tr><tr><td><strong>12</strong></td><td><strong>Coroa Esquecida.</strong> Uma vez a cada rodada, invoca 1d4 Capangas esqueletos de Nível 1.</td></tr></tbody></table><h3>Social</h3><p>Liches são o mal supremo nas Terras de Eem. Como servos do Rei Miasma, eles executam sua vontade terrível e empunham imenso poder mágico. Eles não Negociam com qualquer um; não precisam. Apenas quando um indivíduo ou facção tem algo que o lich não pode adquirir pela força é que eles considerariam diplomacia. Ainda assim, um lich não pensa ou fala como os mortais. Cada palavra é sofrida, cada gesto é sutil. Não se pode conversar racionalmente com eles e, uma vez que sua mente está decidida a destruir tudo, eles desencadeiam sua feitiçaria espectral sem hesitação. Apenas um PJ esqueleto fascinaria um lich o suficiente para conversar por um longo período.</p><h3>Combate</h3><p>Liches destroem completamente qualquer desafiante que não os sirva para algum propósito. Liches nunca fogem e fazem pouco esforço para evitar perigos no campo de batalha. Eles simplesmente ficam quase como estátuas, posicionando-se para destruir seus alvos, enquanto muito provavelmente um exército de esqueletos auxilia seu ataque.</p><h3>Derrota</h3><p>Liches são quase invulneráveis, mas se Derrotados, seus espíritos malignos deixam de existir e seus aspectos sombrios desaparecem do mundo. Em nenhum momento podem trair a vontade de seu mestre.</p><h3>Vitória</h3><p>Quando a poeira baixa, há a possibilidade muito real de que os mortos sejam ressuscitados e transformados em escravos mortos-vivos. Para aqueles que permanecem vivos, pode ter certeza de que o lich quer algum conhecimento ou item para promover os objetivos do Rei Miasma.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo",
+   "Lacaios",
+   "Sortilegista"
+  ],
+  "level": 10,
+  "parley": "0",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Lich",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/lich.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 115
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!R479FIxZXOkysQib"
+}

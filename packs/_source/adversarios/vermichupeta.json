@@ -1,0 +1,82 @@
+{
+ "_id": "jYDezq3Sh95InXsn",
+ "name": "Vermichupeta",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/vermichupeta.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 183</em></p><p>Vermichupetas são moradores da lama que enterram sua massa pegajosa em poças de lama, terra solta ou detritos, e esperam que sua presa vagueie perto de suas bocas escancaradas e cheias de dentes. Vermichupetas têm cerca de um metro e vinte de comprimento, mas podem engolir presas até cinco vezes seu tamanho, esticando suas membranas cheias de gosma como borracha.</p><p><strong>Nomes:</strong> Engolidor, Velho Goela, Boca-de-escuridão, Larva-de-lama</p><h3>Habilidades</h3><p><strong class=\"ability\">Chupetada</strong> Em um Acerto 9+, o alvo é <strong>ENGOLFADO</strong>, pois o vermichupeta prende sua boca em volta do rosto da vítima; ou, o alvo fica <strong>ENREDADO</strong> se o vermichupeta prender em outra parte do corpo, como as pernas. Testes para escapar sofrem Desvantagem se múltiplos vermichupetas estiverem presos.</p><p><strong class=\"ability\">Atacar e Enterrar</strong> Uma vez a cada 3 rodadas, um vermichupeta pode fazer um Ataque de Atacar e Enterrar. Num Acerto 6–8, o vermichupeta não pode ser Contra-atacado enquanto se enterra no chão e evita todos os ataques até a próxima rodada.</p><h3>Vulnerabilidades</h3><p>Vermichupetas podem ser espantados com fogo, o que geralmente os faz rastejar para dentro de qualquer tipo de fenda, ou enterrar-se rapidamente em terra solta.</p><h3>Combate</h3><p>Vermichupetas não perdem tempo e vão direto para o rosto para começar o processo de chupetada. Vermichupetas sem um rosto para chupar começam os trabalhos pelas pernas de um inimigo. Eles são enxameadores, juntando-se primeiro em alvos <em>Médios</em>, e permanecem obstinadamente presos mesmo se espancados e espremidos.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Qualquer Número"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Vermichupeta",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/vermichupeta.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 183
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!jYDezq3Sh95InXsn"
+}

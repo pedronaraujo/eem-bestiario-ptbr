@@ -1,0 +1,84 @@
+{
+ "_id": "hoqqMncON97kGyNN",
+ "name": "Pardal-sprite",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pardal-sprite.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 0,
+  "class": "champion",
+  "courage": {
+   "max": 7,
+   "value": 7
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 143</em></p><p>Para o povo comum, um pardal-sprite é indistinguível de um pardal de jardim comum. Mas para os iniciados, pardais-sprite são criaturas especiais que podem não só falar, mas frequentemente agem como arautos e companheiros de estrada para aqueles que viajaram para longe de casa. Desenvolveram uma afinidade por viajantes há muito tempo, quando Eem era lar de grandes heróis, muito antes de o mundo ser jogado no caos industrial. Pardais-sprite são bondosos por natureza e guardam em seus corações uma piedade atenciosa por qualquer criatura que não pode vagar livremente de um lugar para outro. Muitos parentes preocupados são visitados por um pardal-sprite com notícias de um ente querido viajando em terras distantes, e muitos andarilhos solitários são confortados por novidades de casa quando o pardal-sprite retorna.</p><p><strong>Nomes:</strong> Ayo, Trilla, Quon, Cheeyoo</p><h3>Habilidades</h3><p><strong class=\"ability\">Mensageiro</strong> Pode atravessar quase qualquer distância para entregar uma mensagem importante e retornar ao remetente. A mensagem e o retorno levam 1d12+2 dias.</p><p><strong class=\"ability\">Coração-de-Grifo</strong> Uma vez por Conflito, um pardal-sprite pode reduzir Pavor contra ele a 0.</p><h3>Social</h3><p>Pardais-sprite são mais provavelmente encontrados em estradas solitárias e lugares remotos. Frequentemente estão carregando uma mensagem ou buscando companhia. Essas criaturinhas boas e nobres valorizam traços como integridade, honestidade, coragem e esperança. Às vezes, pardais-sprite estarão em múltiplas tarefas ao mesmo tempo e precisarão de ajuda para completá-las. Se têm uma fraqueza, é que são confiantes demais e, às vezes, sem saber, fazem as vontades de demônios.</p><h3>Combate</h3><p>Pardais-sprite são valorosos e, apesar de sua minúscula estatura, são conhecidos por sua coragem. Frequentemente empunham pequenas espadas forjadas por fadas, capazes de atacar com grande celeridade. Um pardal-sprite pode até fazer uma investida contra uma skraruda de frente se seus aliados puderem ser salvos, daí seu apelido: Corações-de-Grifo.</p><h3>Derrota</h3><p>Pardais-sprite não cedem a demônios, mas negociarão com inimigos mesmo após um grave mal-entendido. Sendo leves e ágeis, preferem escapar e viver para lutar outro dia se a derrota parecer iminente. E se o pardal-sprite for ferido, ele retorna a seu ninho-castelo para se curar e refletir a respeito.</p><h3>Vitória</h3><p>Pardais-sprite oferecem misericórdia se seus oponentes se renderem, mas com muita autoridade em sua voz pipilante.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo",
+   "Rápido",
+   "Voador",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Pardal-sprite",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pardal-sprite.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cm"
+   ],
+   "page": 143
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!hoqqMncON97kGyNN"
+}

@@ -1,0 +1,84 @@
+{
+ "_id": "2l8CYFRE8bQSJ1gs",
+ "name": "Sarvang",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/sarvang.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 165</em></p><p>Serpentes aladas que assombram os céus à noite e as cavernosas Subterras durante o dia. Os serpentios acreditam que os sarvang são os espíritos perdidos de hierofantes caídos, simbolizando a decadência inevitável que aflige toda vida e civilização. Temidos por sua mordida necrótica, hibernam a maior parte do ano, a menos que sejam perturbados para defender seus poleiros afundados, onde dezenas se enrolam e se contorcem em sono inquieto, presumivelmente sonhando com suas vidas anteriores.</p><p><strong>Nomes:</strong> Sul’vir, Saugrim, Sa-praga, Vento-fedido</p><h3>Habilidades</h3><p><strong class=\"ability\">Nó Espiralado</strong> Pode fazer um Ataque de Nó Espiralado. Em um Acerto 9+, o alvo fica <strong>CEGO</strong> e <strong>ENGOLFADO</strong>, sufocado pela cauda do sarvang. O sarvang não pode usar Nó Espiralado ou Ataque Planado enquanto um alvo estiver <strong>ENGOLFADO</strong>.</p><p><strong class=\"ability\">Mordida Apodrecente</strong> Uma vez a cada rodada, pode fazer um Ataque de Mordida Apodrecente. Em um Acerto 9+, o alvo fica <strong>ENVENENADO</strong>. Em um Acerto Crítico, o alvo tem 3 rodadas para fazer um Teste de Vitalidade 9+ ou então um de seus membros escurece e definha permanentemente (como uma Lesão Permanente).</p><p><strong class=\"ability\">Ataque Planado</strong> Uma vez a cada 3 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância, antes de voar de volta para Longa distância. Apenas armas à distância podem Contra-atacar um Ataque Planado.</p><h3>Vulnerabilidades</h3><p>Armas de #[feitura estelar] causam +2 de Pavor contra sarvang. Curiosamente, sarvangs acham flores, musgo e líquen totalmente repugnantes, e recuam à vista ou cheiro deles.</p><h3>Combate</h3><p>Sarvangs são muito inteligentes, tanto quanto bichos podem ser. Detestam o povo das fadas, gnomos e outras criaturas que representam crescimento, natureza e vida. Sarvangs sabem planar e mergulhar, cravando suas presas perversas na presa mais lenta. Em grupos, dão nós em volta do pescoço e rosto de suas presas antes de afundar as presas na carne macia. Sarvangs são conhecidos por deixar apenas os ossos da presa em questão de minutos. Por outro lado, quando são mortos, apodrecem instantaneamente devido à ruptura de seus sacos de veneno.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo/Grupo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Sarvang",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/sarvang.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 165
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!2l8CYFRE8bQSJ1gs"
+}

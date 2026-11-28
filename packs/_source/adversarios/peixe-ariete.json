@@ -1,0 +1,83 @@
+{
+ "_id": "TlPwrJWM8qR1jgC3",
+ "name": "Peixe-aríete",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/peixe-ariete.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 145</em></p><p>Famosos por suas cabeças ossudas e largas, esses peixes habitam os rios e mares rasos de Eem. As escamas prismáticas de um peixe-aríete cintilam e mudam de cor conforme seu humor. Pantaneiros acreditam que quando um peixe-aríete fica branco sob a lua cheia, boa sorte se segue, mas se ficar vermelho, o infortúnio se aproxima. Durante alguns feriados, pantaneiros se aventuram às margens dos rios e observam os peixes-aríete saltarem e nadarem sob a luz da lua.</p><p><strong>Nomes:</strong> Cintilante, Brilhante, Brilhodardo, Bala Vermelha</p><h3>Habilidades</h3><p><strong class=\"ability\">Troca de Cor</strong> Um peixe-aríete muda constantemente de cor durante o Combate, concedendo-lhe bônus. A cada rodada, escolha uma cor ou role 1d4:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Branco.</strong> Cura 1d4 de Coragem.</td></tr><tr><td><strong>2</strong></td><td><strong>Vermelho. </strong>+2 de Pavor.</td></tr><tr><td><strong>3</strong></td><td><strong>Laranja. </strong>+1 de Ataque.</td></tr><tr><td><strong>4</strong></td><td><strong>Azul. </strong>–1 de Defesa.</td></tr></tbody></table><p><strong class=\"ability\">Aríete Aquático</strong> Em um Acerto 9+, o alvo fica <strong>ATORDO-ADO</strong>. Se um barco for Atingido 3+ vezes em uma rodada por peixes-aríete, eles rompem o casco.</p><h3>Vulnerabilidades</h3><p>Peixes-aríete são hipnotizados por padrões de arco-íris e param para olhar indefinidamente.</p><h3>Combate</h3><p>Peixes-aríete mudam suas escamas para corresponder às fraquezas de seus oponentes. Uma vez que decidem atacar, eles esmagam suas cabeças ossudas contra um inimigo incansavelmente. Como são bastante resilientes, os peixes são uma ameaça perigosa e traiçoeira para encontros prolongados na água.</p><h3>Manufatura</h3><p><strong>Pó de Troca de Cor </strong>(Alquimia) Componentes: Escamas de Peixe-Aríete + <strong>CAUDA DE CA-LEIDOSCÓPRIO</strong>. Efeito: Muda a cor de um item para outra cor desejada.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo",
+   "Aquático"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Peixe-aríete",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/peixe-ariete.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 145
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!TlPwrJWM8qR1jgC3"
+}

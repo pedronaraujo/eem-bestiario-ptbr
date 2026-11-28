@@ -1,0 +1,84 @@
+{
+ "_id": "ycmpXoHaVLZjoeQ0",
+ "name": "Centauro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/centauro.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 37</em></p><p>Uma espécie de povo fada metade cervo que historicamente se mantém em pequenos clãs, no fundo de ravinas ocultas e clareiras secretas da floresta. Nos tempos modernos, centauros têm reputação de comportamento belicoso, mas isso é meramente resultado de uma pequena minoria de clãs agressivos interagindo com viajantes. Na verdade, a maioria dos centauros adora festejar, recebe bem os forasteiros e nada aprecia mais do que cantar e dançar até altas horas da noite.</p><p><strong>Nomes:</strong> Ruella, Trodder, Shandrina, Gartag</p><h3>Habilidades</h3><p><strong class=\"ability\">Atropelar</strong> Uma vez por Combate, pode atacar 1d4+1 alvos em Curta distância.</p><p><strong class=\"ability\">Batalha de Dança (Cm)</strong> Durante a fase Negociar, um centauro pode invocar uma batalha de dança, na qual os dois lados opostos devem executar uma sequência de “batidas de cascos” diante de um juiz. Há 3 rodadas que testam Agilidade, Atletismo e Charme, respectivamente. O perdedor deve aceitar os termos da negociação ou enfrentar uma guerra. Centauros podem rolar com Vantagem durante uma das rodadas.</p><h3>Vulnerabilidades</h3><p>Armas à distância causam +2 de Pavor contra centauros.</p><h3>Social</h3><p>O corte massivo de árvores durante a Era das Masmorras deslocou muitos centauros, que se tornaram criaturas amargas e raivosas que desprezam intrusos. Esses centauros são tensos e distantes, senão hostis a forasteiros. São muito sérios e tratam todas as conversas como diplomacia de guerra. Do outro lado do espectro estão os centauros mais numerosos, mas menos visíveis, de disposição mais alegre. Eles podem até receber cautelosamente forasteiros para participar de sua alegria. Um costume compartilhado por todos os centauros é resolver conflitos não violentos participando de batalhas de dança competitivas, em uma magnífica exibição de batidas e barulhos de cascos.</p><h3>Combate</h3><p>Nascidos já como cavalaria, centauros formam linhas de batalha e investem contra seus inimigos, enquanto arqueiros lançam saraivadas de flechas mais atrás. No corpo a corpo, eles esmagam, chutam e se empinam, num esforço para encurralar seus oponentes. Outros usam seus arredores para se esconder e atacar com arcos de uma cobertura.</p><h3>Derrota</h3><p>Centauros geralmente cedem se Derrotados. Até o centauro mais sombrio e perverso pode demonstrar honra na derrota.</p><h3>Vitória</h3><p>Centauros fazem prisioneiros e realizam julgamentos que frequentemente incluem Batalhas de Dança. Se o prisioneiro for considerado inocente, é libertado num gesto de amizade. Mas se for considerado culpado, é aprisionado ou banido para terras perigosas.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande",
+   "Solo/Grupo",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Centauro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/centauro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 37
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!ycmpXoHaVLZjoeQ0"
+}

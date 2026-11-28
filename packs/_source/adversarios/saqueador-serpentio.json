@@ -1,0 +1,83 @@
+{
+ "_id": "lLKPiTQ6UI804qau",
+ "name": "Saqueador Serpentio",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/saqueador-serpentio.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 163</em></p><p>Uma ameaça antiga agora ressurgida, o Culto de Ehk serpentio emergiu das Subterras em busca de estranhas relíquias associadas a seu antigo deus serpente. Mais do que qualquer outra facção, o Culto de Ehk serpentio é conhecido por ser implacável e maligno, não se importando com ninguém fora de seu culto. Seus guerreiros, os saqueadores, são tão ferozes quanto possível, empunhando lâminas curvas e disparando flechas de serpente venenosas de arcos tortos.</p><p><strong>Nomes:</strong> Zirin, Zar’dul, Yaz, Ssix</p><h3>Habilidades</h3><p><strong class=\"ability\">Mordida de Serpente</strong> Pode fazer um Ataque de Mordida de Serpente. Em um Acerto 9+, o alvo fica <strong>ENFRAQUECI-DO</strong> (Teste de Vitalidade para resistir).</p><p><strong class=\"ability\">Flecha de Serpente</strong> As flechas serpentias são literalmente serpentes. Uma vez por rodada, pode fazer um Ataque de Flecha de Serpente. Em um Acerto 9+, o alvo fica <strong>ENVE-NENADO</strong> (Teste de Vitalidade para resistir).</p><h3>Social</h3><p>A maioria dos saqueadores serpentios é implacável e faminta por poder. Prefeririam destruir seus inimigos a negociar, mas fazem acordos se lhes convier e não tiverem vantagem clara. Membros do Culto de Ehk consideram qualquer aliança temporária, e são propensos a apunhalar seus novos “camaradas” pelas costas mais tarde. Saqueadores serpentios sempre se submetem a seus mestres hierofantes, no entanto. Geralmente isso não é problema, mas às vezes gera desprezo entre os guerreiros mais ambiciosos.</p><h3>Combate</h3><p>Em batalha, poucas criaturas são tão temíveis quanto os saqueadores serpentios. Eles eliminam primeiro os inimigos mais fracos. Metade deles luta corpo a corpo, enquanto a outra metade dispara flechas de serpente à distância. São implacáveis e eficientes, e nunca seguram golpes ou hesitam.</p><h3>Derrota</h3><p>Não há nada mais desonroso para um serpentio do que fugir da batalha ou se render ao inimigo. Aqueles que fazem isso provavelmente sofrerão mais nas mãos de seus iguais do que qualquer derrota em combate.</p><h3>Vitória</h3><p>Serpentios matam seus inimigos se necessário, mas preferem capturar seus inimigos e entregá-los a seus mestres, os hierofantes. O Culto de Ehk tem necessidade constante de sacrifícios e experimentos.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Saqueador Serpentio",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/saqueador-serpentio.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 163
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!lLKPiTQ6UI804qau"
+}

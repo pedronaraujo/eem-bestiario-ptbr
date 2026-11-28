@@ -1,0 +1,82 @@
+{
+ "_id": "Y3wYJUjUpAxkvrfc",
+ "name": "Cavaleiro Felmog",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/cavaleiro-felmog.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 36</em></p><p>Os guerreiros montados de armaduras negras do reino setentrional de Felmog, renomados por seu espírito aventureiro e proeza em batalha. A maioria pertence a uma de três ordens marciais: o Sol de Ferro, a Língua Fendada ou a Vela Negra. Mas todos os Cavaleiros Felmog vivem para cumprir suas missões e obter <em>Relíquias</em> antigas. Os Batedores Felmog, uma aliança informal de todas as ordens marciais, deixam de lado tensões políticas para operar e comerciar em reinos além de Felmog.</p><p><strong>Nomes: </strong>Threx, Uratan, Khasadar, Feoria</p><h3>Habilidades</h3><p><strong class=\"ability\">Aparência Intimidadora</strong> No início de um Conflito, todos os alvos que não sejam Gnomos ou Cavaleiros Errantes devem fazer um Teste de Brio:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo fica <strong>APAVORADO</strong>.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo fica <strong>LENTO</strong> por medo por 1d4 rodadas.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo fica <strong>ATORDOADO</strong> por medo.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo não é afetado.</td></tr><tr><td><strong>12+</strong></td><td>O alvo é tomado de coragem e ganha +1 em seu próximo Teste.</td></tr></tbody></table><p><strong class=\"ability\">Corte Dilacerante</strong> Pavor sempre ignora Bloqueio exceto de armaduras <em>Mágicas</em>. Uma vez por Combate, num Acerto 11, o Cavaleiro Felmog marca um Acerto Crítico.</p><p><strong class=\"ability\">Carga Montada</strong> Quando montado, pode investir e atacar um alvo em Longa ou Remota distância. O Cavaleiro Felmog não pode ser Contra-atacado e rola Pavor com Vantagem.</p><p><strong class=\"ability\">Duelista (Cm)</strong> Uma vez por rodada, pode Contra-atacar contra um Acerto 9–11 contra ele.</p><p><strong class=\"ability\">Item Mágico (Cm)</strong> Possui um item <em>Mágico </em>aleatório.</p><h3>Vulnerabilidades</h3><p>Maças e martelos de guerra infligem +2 de Pavor contra Cavaleiros Felmog, que estão quase sempre vestidos em armaduras de placas completas.</p><h3>Social</h3><p>Cavaleiros Felmog Negociam se isso significar conseguir o que desejam, que frequentemente são itens, tesouros ou ganhos políticos. Mas eles não toleram indivíduos insolentes e imprudentes que acreditam ter mais influência do que realmente têm. Se um Cavaleiro Felmog achar uma negociação ou acordo desagradável ou risível, é provável que se afaste ou faça o infrator sofrer por seu desrespeito. No entanto, eles geralmente estão dispostos a aceitar itens <em>Mágicos</em> e <em>Relíquias</em> como tributo em vez de entrar em combate.</p><h3>Combate</h3><p>Cavaleiros Felmog empunham armas de duas mãos e são adornados com armaduras intimidantes. Eles priorizam atacar Cavaleiros Errantes ou qualquer um que demonstre proeza marcial. Quando montados, fazem Carga e tentam encurralar seus inimigos. Cavaleiros Felmog estão entre os combatentes mais inteligentes que existem, e raramente cometem erros estratégicos no campo de batalha. Se possível, eles emboscam, atacam de terreno elevado, flanqueiam seus oponentes e usam qualquer tipo de subterfúgio e truque para forçar o inimigo a posições precárias.</p><h3>Derrota</h3><p>Cavaleiros Felmog Derrotados fazem uma de duas coisas: reconhecem sua perda e concordam com termos, ou fazem uma tentativa desesperada de escapar ou trair. De qualquer forma, os PJs provavelmente ganharam rivais para o resto da vida no processo.</p><h3>Vitória</h3><p>Cavaleiros Felmog vitoriosos são implacáveis, no melhor dos casos deixando seus inimigos se lamentando na derrota. Eles adoram a ideia de criar rivais para desafiá-los no futuro. Cavaleiros Felmog fazem prisioneiros se sentirem que podem obter informações por meio de interrogatório.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Cavaleiro Felmog",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/cavaleiro-felmog.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 36
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Y3wYJUjUpAxkvrfc"
+}

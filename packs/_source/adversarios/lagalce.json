@@ -1,0 +1,82 @@
+{
+ "_id": "OM41pAOy4tS5f9EX",
+ "name": "Lagalce",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/lagalce.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 110</em></p><p>Répteis altos com chifres, cascos e escamas coloridas. Vagam em manadas famosas por seus chamados altos e distintos que afugentam predadores e convocam mais lagalces para chegar a fontes de comida. Lagalces habitam pântanos, florestas e encostas de montanhas, alimentando-se principalmente de frutas, mas sabe-se que também comem melecurchos, saparrões e corujazes.</p><p><strong>Nomes: </strong>Yogcha, Escamador, Berrão, Papada</p><h3>Habilidades</h3><p><strong class=\"ability\">Varrida de Chifres</strong> Uma vez por Combate, pode atacar 1d4 alvos em Curta distância.</p><p><strong class=\"ability\">Chamado Sônico</strong> Uma vez a cada 3 rodadas, um <em>Grupo</em> ou <em>Horda</em> de lagalces pode fazer um Ataque de Chamado Sônico contra todos os alvos em Curta, Média ou Longa distância. Em um Acerto 6+, o alvo deve fazer um Teste de Vitalidade ou ficar <strong>SURDO</strong> pelo resto do Conflito. Além disso, 1d4 Capangas lagalces se juntam ao Combate.</p><h3>Vulnerabilidades</h3><p>Lagalces têm um medo fundamentado de grandes predadores como weorgs ou lagartos-das-fragas. Uma manada inteira fugirá aterrorizada com seu cheiro.</p><h3>Combate</h3><p>Lagalces usam seu chamado ensurdecedor para desorientar inimigos. Isso também reúne os retardatários da manada para lutar e afastar atacantes. Eles usam seus fortes chifres e chutes poderosos para afastar inimigos de seu território, protegido ferozmente contra a maioria dos predadores.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Lagalce",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/lagalce.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 110
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!OM41pAOy4tS5f9EX"
+}

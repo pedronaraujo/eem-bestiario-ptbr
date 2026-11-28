@@ -1,0 +1,78 @@
+{
+ "_id": "iNwJidIanPMZ0YRu",
+ "name": "Pulga Sonífera",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pulga-sonifera.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 151</em></p><p>Pequenos insetos mordedores que saltam em grandes enxames e fazem suas vítimas infelizes ficarem letárgicas e tomadas pelo sono. O Condado Pulguento na verdade recebe esse nome por causa da Grande Migração de Pulgas na virada do século. A população trabalhadora, afligida por um flagelo interminável de picadas de pulgas, sofreu meses de fadiga excessiva que afundou a economia. Desde então, magnatas furiosos referem-se com deboche à região como Condado Pulguento.</p><h3>Habilidades</h3><p><strong class=\"ability\">Mordida Sonífera</strong> Se um alvo sofrer 10+ de Pavor de pulgas soníferas, ele fica <strong>LENTO</strong>. Um alvo Derrotado cai num sono sobrenatural por um dia inteiro e acorda <strong>CANSADO</strong>.</p><p><strong class=\"ability\">Infestar</strong> Há uma chance de 2 em 6 de que pulgas soníferas infestem qualquer um que as encontre, fazendo com que sofra <strong>PAVOR CONTÍNUO</strong> (uma vez por dia) e fique <strong>CANSADO</strong>. Isso dura até que um banho adequado seja tomado com água quente e sabão.</p><h3>Vulnerabilidades</h3><p>Pulgas soníferas morrem quando borrifadas com vinagre ou álcool.</p><h3>Manufatura</h3><p><strong>Suco Sonífero </strong>(Alquimia) Componentes: Fezes de Pulga Sonífera + <strong>MUSGO BRILHANTE</strong>. Efeito: Quem beber cai em um estado plácido e catatônico por uma hora.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pulga Sonífera",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pulga-sonifera.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 151
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!iNwJidIanPMZ0YRu"
+}

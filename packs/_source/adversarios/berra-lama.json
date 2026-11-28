@@ -1,0 +1,82 @@
+{
+ "_id": "GYbsiVmxQjpEoHyi",
+ "name": "Berra-lama",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/berra-lama.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 27</em></p><p>Insetoides quadrúpedes que vivem em manadas, habitando pântanos por toda Eem. Berra-lamas preferem carne, usando suas longas e afiadas probóscides para fisgar peixes, sanguessugas e insetos, embora frequentemente devorem lírios-d'água e musgos de rio para sustento. São identificáveis por um estrépito ensurdecedor e distinto, comparado a mil facas arranhando uma lousa gigante antes de serem jogadas numa fábrica de dinamite em chamas.</p><p><strong>Nomes:</strong> Dorsovibrante, Velho Berrante, Lança-torta, Chiador da Morte</p><h3>Habilidades</h3><p><strong class=\"ability\">Cacofonia Estrépita</strong> Uma vez a cada 2 rodadas, três ou mais berra-lamas podem emitir um guincho terrível contra alvos em Curta e Média distância (+1 de Ataque para cada berra-lama adicional acima de 3). Em um Acerto 6+, os alvos ficam <strong>SURDOS</strong> e <strong>ATORDOADOS</strong> (Teste de Vitalidade para resistir).</p><p><strong class=\"ability\">Bico do Berra</strong> Duas vezes por Combate, pode negar um Contra-ataque.</p><h3>Vulnerabilidades</h3><p>Berra-lamas têm asas vestigiais frágeis e muito sensíveis. Se forem danificadas, sofrem sobrecarga sensorial e fogem.</p><h3>Combate</h3><p>Berra-lamas não são particularmente ágeis, contando com seu estrépito ensurdecedor para desorientar a presa. Eles alternam essa Cacofonia Estrépita para que idealmente possa ser feita a cada rodada. E cercam seus inimigos numa tentativa de impedir que alguém fuja enquanto atacam com suas probóscides fibrosas.</p><h3>Manufatura</h3><p><strong>Lâmina do Berra </strong>(Manufaturar ) Componentes: Bico do Berra + 6 Materiais. Efeito: Cimitarra <em>Magnífica</em> #[aparar].</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Berra-lama",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/berra-lama.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 27
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!GYbsiVmxQjpEoHyi"
+}

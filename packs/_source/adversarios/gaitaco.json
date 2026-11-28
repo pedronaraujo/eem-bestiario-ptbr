@@ -1,0 +1,84 @@
+{
+ "_id": "q0UMpITtqprxej9h",
+ "name": "Gaitaço",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gaitaco.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 79</em></p><p>Povo hiena peludo com pelo manchado, conhecido por suas risadas infernais e hordas errantes chamadas gaitadas. Pertencentes a uma sociedade nômade de saque e comércio, gaitaços são alguns dos maiores bandidos do mundo. Eles juram seus “ossos e dentes” às bandeiras de líderes tribais poderosos, aqueles que prometem mais riquezas, comida e glória. Gaitaços frequentemente sobem nas fileiras entre grupos mistos de salteadores devido a uma dedicação quase religiosa à arte de saquear.</p><p><strong>Nomes:</strong> Mandíbula, Valka, Rowla, Kodar</p><h3>Habilidades</h3><p><strong class=\"ability\">Assaltante</strong> Testes de Iniciativa sofrem –1 contra gaitaços. Eles sempre agem primeiro durante a primeira rodada de Combate.</p><p><strong class=\"ability\">Saqueador</strong> Em um Acerto 9+, pode roubar um item aleatório do inventário de um alvo, até mesmo uma arma empunhada em sua mão.</p><h3>Social</h3><p>Lidar com gaitaços é confuso e complicado. Alguns são razoáveis, outros irracionais, alguns são completamente loucos. No entanto, uma regra os une: eles detestam traidores e dedos-duros. Apesar de suas táticas implacáveis e astutas, são muito leais e seguem um código de honra. Gaitaços também respondem positivamente a tesouros e subornos, e adoram descobrir novos lugares para saquear e pilhar.</p><h3>Combate</h3><p>Como tendem a vagar em grandes números, gaitaços são difíceis de se lidar em batalha. Eles roubam itens importantes de seus inimigos e até os usam em batalha. Gaitaços Campeões dão ordens para garantir que o grupo escolha alvos eficientemente e foque nos fracos. Se o líder do saque for Derrotado, gaitaços se tornam um pouco mais desordenados em sua estratégia de campo de batalha. Gaitaços frequentemente mantêm lagartos-das-fragas, touperíetes, eram-tigres e vívernas como capangas.</p><h3>Derrota</h3><p>Gaitaços se rendem ou se dispersam se seu líder de saque for Derrotado e seus números tiverem diminuído para menos da metade. No entanto, devido ao seu código de honra único, é difícil obter informações deles. Mesmo diante da morte, poucos gaitaços cedem sob táticas de intimidação.</p><h3>Vitória</h3><p>Gaitaços amam espólios de guerra e levam todos os itens que podem, deixando seus inimigos caídos para morrer, ou os dão de alimento para seus capangas.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Grupo/Horda",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Gaitaço",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gaitaco.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 79
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!q0UMpITtqprxej9h"
+}

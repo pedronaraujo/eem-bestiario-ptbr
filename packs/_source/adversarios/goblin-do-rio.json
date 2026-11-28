@@ -1,0 +1,82 @@
+{
+ "_id": "h7sIaMlW6RsWrxGl",
+ "name": "Goblin do Rio",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/goblin-do-rio.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 90</em></p><p>À espreita em pântanos e rios turvos, goblins do rio não têm relação com goblins verdadeiros apesar de seu nome coloquial. Entre sua própria espécie, eles se chamam de “kappa”, e além de suas orelhas pontudas de goblin, são mais parecidos com torugas. Mas enquanto torugas são geralmente pequenas e amigáveis, goblins do rio são fortes e fibrosos e às vezes extremamente rabugentos, acusados pelo povo comum de travessuras e ameaças. Uma das características mais reconhecíveis do goblin do rio é a reentrância em forma de tigela em sua cabeça, conhecida como cérebro-panela, que guarda seu suco cerebral.</p><p><strong>Nomes:</strong> Ketya, Shokjee, Sam Ensopado, Wataga</p><h3>Habilidades</h3><p><strong class=\"ability\">Golpes de Luta Livre</strong> Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> em um agarrão, sofrendo 1d6 de <strong>PAVOR CONTÍNUO</strong>. Apenas um alvo pode estar <strong>ENREDADO</strong> por vez.</p><p><strong class=\"ability\">Escudo de Carne</strong> Se um goblin do rio tiver alguém <strong>ENREDADO</strong>, Ataques contra o goblin do rio sofrem Desvantagem. Numa Falha Crítica, o atacante Atinge o alvo <strong>ENREDADO</strong> em vez disso.</p><p><strong class=\"ability\">Golpe de Casco</strong> Uma vez a cada 2 rodadas, pode atacar 1d4 alvos em Curta distância que não estejam <strong>ENREDADOS</strong>.</p><h3>Vulnerabilidades</h3><p>Se o suco cerebral derramar do cérebro-panela de um goblin do rio fora d'água, ele sofre uma forma de perda de memória de curto prazo, esquecendo imediatamente o que estava fazendo e se apresentando novamente. Por essa razão, é comum encontrar goblins do rio usando chapéus de metal para se proteger de tal inconveniência e constrangimento.</p><h3>Social</h3><p>Goblins do rio têm a reputação ruim de serem misantropos detestáveis, mas isso só se confirma às vezes. Muitos goblins do rio adoram a chance de interagir com o povo comum, mas frequentemente parecem exagerados ou assustadores. Presentes de peixe ou outros animais mortos, brincadeiras indesejadas e encaradas agressivamente estranhas são coisas a se esperar de um goblin do rio amigável. Mas se essas interações não forem tratadas com elegância, o goblin do rio pode se ofender, e um encontro amigável pode rapidamente se tornar hostil. Goblins do rio descontentes não são algo a se subestimar, pois são capazes de arrastar suas vítimas para lagoas fétidas para lutar e afogá-las debaixo d'água.</p><h3>Combate</h3><p>Goblins do rio são lutadores de luta livre naturalmente talentosos, sempre tentando prender seus inimigos em agarrões. Mesmo com os braços ocupados com um inimigo agarrado, são adeptos de enfrentar múltiplos inimigos, saltitando e golpeando com seus cascos. Normalmente vão atrás de qualquer um que os ofendeu ou do oponente de aparência mais forte. Se estiverem determinados a matar, puxam suas vítimas para a água.</p><h3>Derrota</h3><p>Goblins do rio variam de desgraçados a meramente incompreendidos, mas quase todos são maus perdedores. E se seu suco cerebral for ameaçado, fazem quase qualquer coisa para impedir que seja derramado.</p><h3>Vitória</h3><p>Um goblin do rio que não quer matar seus inimigos ou roubar tesouros pode levar os Derrotados de volta ao seu covil fedorento, forçando-os a se tornarem seus amigos. Nessas situações, goblins do rio oscilam entre serem excepcionalmente carentes e valentões.</p><h3>Manufatura</h3><p><strong>Água Sagaz </strong>(Alquimia) Componentes: Suco Cerebral + <strong>PÓ DE ESTUPEFA-CIENTE</strong>. Efeito: Concede +1 de Saber por 2 sessões.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Goblin do Rio",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/goblin-do-rio.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 90
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!h7sIaMlW6RsWrxGl"
+}

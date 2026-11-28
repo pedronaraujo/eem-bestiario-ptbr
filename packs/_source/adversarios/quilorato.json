@@ -1,0 +1,83 @@
+{
+ "_id": "uDaingLhAJVfrIyq",
+ "name": "Quilorato",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/quilorato.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 153</em></p><p>Dizem que os primeiros quiloratos emergiram de um galeão de Felmog que descobriu os restos de uma cidade amaldiçoada. Os marinheiros Felmog acabaram amaldiçoados eles mesmos e seu navio foi infestado com os ratos mutantes e pestilentos. Os roedores gigantes são agora uma praga sobre as Terras de Eem, habitando praticamente todo canto escuro do mundo.</p><p><strong>Nomes:</strong> Treme-Pé, Bafo de Morte, Dente-de-Osso, Sr. Bongo</p><h3>Habilidades</h3><p><strong class=\"ability\">Mordida Pestilenta</strong> Em um Acerto 6+, o alvo deve fazer um Teste de Vitalidade (–1 para cada vez que foi Atingido por quiloratos no Combate). Em um 2–, o alvo contrai a Peste dos Ratos e fica <strong>ENVENENA-DO</strong>. Se a Peste dos Ratos não for curada em um dia, a vítima fica coberta de furúnculos fedorentos e sofre –1 em todos os Testes Sociais.</p><h3>Vulnerabilidades</h3><p>Quiloratos são muito motivados por comida e aceitam de bom grado alimentos disponíveis em vez de lutar por eles em uma batalha sangrenta. Quiloratos <em>solitários</em> são assustadiços e podem ser facilmente espantados, mas em grandes números qualquer um que tente espantá-los sofre Desvantagem.</p><h3>Combate</h3><p>Quiloratos enxameiam seus inimigos, arranhando com suas garras nodosas e mordendo com seus dentes afiados e insalubres. Metade de um grupo fareja o inimigo menor e de aparência mais saborosa e ataca, enquanto o resto se dispersa entre os outros. Eles fogem e correm para suas tocas se a batalha não estiver a seu favor.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Qualquer Número"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Quilorato",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/quilorato.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 153
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!uDaingLhAJVfrIyq"
+}

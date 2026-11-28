@@ -1,0 +1,82 @@
+{
+ "_id": "Q0YcwA0WQPhCiFTM",
+ "name": "Fluviossauro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/fluviossauro.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 3,
+  "attack": 3,
+  "block": 1,
+  "class": "champion",
+  "courage": {
+   "max": 33,
+   "value": 33
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 75</em></p><p>Répteis aquáticos antigos que assombram os rios, lagos e cursos d'água por todas as Terras Cacas. Fluviossauros nunca param de crescer, e os mais velhos têm até doze metros de comprimento. Como tubarões, têm sentidos incríveis debaixo d'água, capazes de detectar movimento e cheiro de sangue a centenas de metros de distância.</p><p><strong>Nomes:</strong> Ravanax, Açoite de Sangue, Pescoção, Arga</p><h3>Habilidades</h3><p><strong class=\"ability\">Pele Oleosa</strong> Sofre metade do Pavor de armas à distância.</p><p><strong class=\"ability\">Mordidão</strong> Pode fazer um Ataque de Mordidão. Em um Acerto Crítico, o alvo fica <strong>ENREDADO</strong> na boca do fluviossauro e sofre 1d8 de <strong>PAVOR CONTÍNUO</strong>. Se for Derrotado, o alvo fica <strong>ENGOLFA-DO</strong>. Não pode usar Mordidão novamente enquanto um alvo estiver <strong>ENREDADO</strong>.</p><p><strong class=\"ability\">Alcance Grande</strong> O longo pescoço do fluviossauro permite que ele faça um Ataque de Mordidão em alvos em Curta e Média distância que estão fora d'água.</p><p><strong class=\"ability\">Agitação de Cauda</strong> Uma vez por rodada, pode fazer um Ataque de Agitação de Cauda contra 1d4 alvos em Curta e Média distância. Se um alvo sofrer 12+ de Pavor, ele fica <strong>ENGOLFADO</strong> debaixo d'água e começa a se afogar.</p><h3>Vulnerabilidades</h3><p>Lançar iscas nas águas com qualquer tipo de carne é suficiente para distrair um fluviossauro, embora não por muito tempo, e o sangue e a carne só aumentam o apetite dele.</p><h3>Combate</h3><p>Fluviossauros são mestres de seus domínios aquáticos. São excepcionalmente ágeis para seu tamanho e não têm dificuldade em girar na água para atacar o que for preciso. Fluviossauros tendem a morder o oponente mais forte, enquanto agitam a cauda contra outros inimigos na água para dificultar que os inimigos nadem.</p><h3>Manufatura</h3><p><strong>Gibão de Peles de Fluviossauro </strong>(Manufaturar ) Componentes: Pele de Fluviossauro + 15 Materiais. Efeito: Armadura Pesada que não causa penalidades a Testes de Movimento quando usada na água. Concede +1 de Bloqueio contra armas à distância.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Aquático"
+  ],
+  "level": 5,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Fluviossauro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/fluviossauro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 75
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Q0YcwA0WQPhCiFTM"
+}

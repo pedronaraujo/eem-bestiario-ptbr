@@ -1,0 +1,78 @@
+{
+ "_id": "G1lYxIE1ILiPJE2G",
+ "name": "Afundoca",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/afundoca.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 12</em></p><p>Pequenos vermes que vivem em supercolônias sob terra e lama, como areia movediça, esperando para devorar infelizes que pisam em falso. Afundocas nunca emergem diretamente na superfície, pois são alérgicos à luz solar, fugindo dela como pequenos vampiros. Em tempos antigos, pessoas perversas enterravam milhares de afundocas em fossos para defender seus castelos. Atacantes azarados afundavam e nunca escapavam do frenesi de vermes famintos sob o solo.</p><h3>Habilidades</h3><p><strong class=\"ability\">Terra Viva</strong> Pisar em afundocas cria um efeito de areia movediça. Todos os afetados fazem um Teste de Agilidade:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo fica <strong>ENGOLFADO</strong>.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo fica <strong>ENREDADO</strong>.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo fica <strong>LENTO</strong>.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo salta para fora do perigo.</td></tr><tr><td><strong>12+</strong></td><td>O alvo salta para fora do perigo e concede a um aliado +1 em seu Teste de Agilidade.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Afundocas são alérgicos à luz direta e brilhante e recuam diante dela.</p><h3>Manufatura</h3><p><strong>Pó de Solo Macio </strong>(Alquimia) Componentes: Afundocas + <strong>PÓ DE ARBUSTINHO</strong>. Efeito: Despeje na terra para criar condições incrivelmente fáceis de cavar por 1 hora.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Afundoca",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/afundoca.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 12
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!G1lYxIE1ILiPJE2G"
+}

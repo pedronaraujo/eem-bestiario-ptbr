@@ -1,0 +1,82 @@
+{
+ "_id": "SjjwcGvIiS8HmDPs",
+ "name": "Terroruga",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/terroruga.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 3,
+  "class": "bruiser",
+  "courage": {
+   "max": 7,
+   "value": 7
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 2–8 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 172</em></p><p>Nativas das costas, especialmente das águas perigosas perto da Ilha do Terror, terrorugas são grandes tartarugas agressivas que evoluíram para se defender contra criaturas como quimeras do mar, tubarões-ligre e enguidras. Armadas com cascos espinhosos e garras afiadas, são indigestíveis. Em terra ou no mar, lançam-se como balas de canhão, rompendo cascos de navios e aterrorizando viajantes desavisados.</p><p><strong>Nomes:</strong> Grande Snappa, Velho Espinhoso, Casco-de-ferro, Costas-de-espada</p><h3>Habilidades</h3><p><strong class=\"ability\">Defesa Espinhosa</strong> Atacantes corpo a corpo sofrem 1d4 de Pavor quando Atingem uma terroruga.</p><p><strong class=\"ability\">Lançamento de Casco</strong> Terrorugas podem derrubar portas, árvores e romper cascos de pequenos barcos. Uma vez a cada 2 rodadas, pode fazer uma investida e atacar um alvo em Média ou Longa distância, e qualquer um em Curta distância dele. Em um Acerto 6+, os alvos são derrubados <strong>PROSTRADOS</strong>.</p><h3>Vulnerabilidades</h3><p>Terrorugas não são nadadoras particularmente fortes em mar profundo, preferindo se deixar levar pelas correntes de superfície do oceano. Em terra, seu peso as impede de perseguir ou subir em inclinações.</p><h3>Combate</h3><p>Terrorugas são agressivas e territoriais. Na água, tentam estilhaçar e destruir embarcações. Em terra, investem e quicam como uma bola gigante, derrubando seus inimigos. Podem até derrubar árvores e colapsar cavernas.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo"
+  ],
+  "level": 2,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Terroruga",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/terroruga.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "2–8",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 172
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!SjjwcGvIiS8HmDPs"
+}

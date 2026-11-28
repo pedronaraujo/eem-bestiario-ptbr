@@ -1,0 +1,83 @@
+{
+ "_id": "iVgOYSkBqiAxejBa",
+ "name": "Espantajo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/espantajo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 62</em></p><p>Ficando muito maiores que abutres em alguns casos, esses corvídeos únicos se deliciam em assustar suas presas e são universalmente considerados um presságio terrível. Mas devido ao seu cheiro podre e aparência cruel, eles aperfeiçoaram suas vozes para atrair suas caças. Um espantajo pode na verdade imitar qualquer som orgânico, frequentemente fingindo ser viajantes perdidos pedindo ajuda. Se um caminhante azarado cair no embuste, espantajos enxameiam para o ataque.</p><p><strong>Nomes:</strong> Solto-parafuso, Penas-desdenhosas, Cawreek, Asa-sombra</p><h3>Habilidades</h3><p><strong class=\"ability\">Assustador</strong> Os olhos vermelhos brilhantes, os dentes afiados e o cheiro podre dos espantajos, sem falar em seu tamanho, são extremamente perturbadores. No início de um Conflito, todos os inimigos devem fazer um Teste de Brio ou ficarão <strong>APAVORA-DOS</strong> e sofrerão Pavor.</p><p><strong class=\"ability\">Mímica</strong> Pode imitar o som e a fala de qualquer povo. Testes de Percepção para discernir o truque sofrem Desvantagem.</p><p><strong class=\"ability\">Zombaria</strong> Pode lançar um insulto contra um alvo em Curta, Média ou Longa distância, causando Pavor (Teste de Brio para resistir).</p><h3>Vulnerabilidades</h3><p>Espantajos são repelidos por qualquer comida ou poção que cure Coragem. Habilidades que curam Coragem causam Pavor contra eles em vez disso.</p><h3>Social</h3><p>Espantajos se deliciam em provocar, enganar, insultar e assustar viajantes, o que traz quase tanta satisfação quanto se empanturrar de carne. Gostam de descobrir novos lugares para assombrar e adoram imaginar novas maneiras de assustar pessoas. Por outro lado, desprezam todas as coisas relacionadas a coragem, valentia e justiça. São sarcásticos incorrigíveis, rudes e maldosos.</p><h3>Combate</h3><p>Espantajos tentam assustar sua presa, e ou perseguem covardes, ou isolam inimigos corajosos. Atacam em enxames, arranhando e agarrando. Até imitam vozes durante uma luta, numa tentativa de enganar e confundir inimigos para que cometam erros.</p><h3>Derrota</h3><p>Espantajos que encontram um desafio à altura de repente não acham mais tudo tão engraçado. Se não conseguirem escapar, hesitam e vacilam e imploram por suas vidas lastimáveis.</p><h3>Vitória</h3><p>Bandos de espantajos são chamados de assassínios por uma razão. No entanto, se suas barrigas estiverem cheias, eles se deliciam em brincar com inimigos, fazendo-os correr por suas vidas enquanto os provocam e os perseguem.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande",
+   "Grupo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Espantajo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/espantajo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 62
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!iVgOYSkBqiAxejBa"
+}

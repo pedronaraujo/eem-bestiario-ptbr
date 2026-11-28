@@ -1,0 +1,84 @@
+{
+ "_id": "MKoZHHa5aeuF4op6",
+ "name": "Pixie",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pixie.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 150</em></p><p>Pisque e você vai perdê-las de vista, pixies são minúsculas insetoides do povo das fadas conhecidas por sua dedicação ao cultivo de ervas, plantas, fungos e árvores. Pixies também são muito organizadas, vivendo em grandes cidades ocultas no interior de troncos de árvores, similares a colmeias ou até adjacentes a elas. Na verdade, pixies e abelhas trabalham juntas, plantando, alimentando e polinizando com um tipo de eficiência que qualquer magnata invejaria.</p><p><strong>Nomes:</strong> Razza, Ziz, Peeti, Weezo</p><h3>Habilidades</h3><p><strong class=\"ability\">Reforços</strong> No início de cada rodada de Combate, 1d4 pixies se juntam ao Conflito.</p><p><strong class=\"ability\">Formação de Esquadrão</strong> Pixies atacam alvos em esquadrões. Três ou mais pixies podem combinar suas Ações para fazer um único Ataque (+1 de Ataque para cada pixie adicional acima de 3).</p><h3>Vulnerabilidades</h3><p>Pixies são repelidas por canela, evitando o cheiro picante que desorienta seus sentidos.</p><h3>Social</h3><p>Pixies são pequenas pestinhas travessas que podem ser bastante curiosas e até amigáveis. Elas gostam de pegadinhas e jogos, e se deliciam com fofocas. Apesar disso, a maioria é muito dedicada e passa grande parte do tempo ajudando a polinizar flores e mantendo a ordem na natureza. Elas não gostam de pessoas arrogantes que se metem onde não devem, nem de viajantes descuidados que pisoteiam flores, fazem xixi nos arbustos e sujam a natureza com lixo. Quando irritadas, são conhecidas por se tornarem belicosas e organizadas, reunindo grandes números contra seus inimigos com fervor e tenacidade semelhantes aos de abelhas.</p><h3>Combate</h3><p>Toda luta de pixies é abordada como se fosse uma guerra total contra uma nação inimiga. Começa com dezenas de pixies, mas não demora para haver centenas, e ao anoitecer, milhares. Linhas de suprimento, postos de comando e outras operações massivas surgem imediatamente. Pixies podem, no entanto, ser distraídas por desordem ou dano ao meio ambiente, preferindo adiar o esforço de guerra para limpar uma bagunça ou cuidar de plantas danificadas.</p><h3>Derrota</h3><p>Pixies coordenam seus recuos para colônias ocultas, ou em casos extremos, iniciam uma migração para outra área para manter seu povo seguro. Se sua rainha for ameaçada, elas negociam com extrema seriedade para mantê-la longe do perigo.</p><h3>Vitória</h3><p>Pixies exigem termos de rendição, que geralmente soam como éditos e ordens de um governante. Ignorar esses termos pode despertar sua ira. Pixies perseguem e caçam transgressores em seu território.</p><h3>Manufatura</h3><p><strong>Pó Esvoaçante </strong>(Alquimia) Componentes: Pó de Pixie + <strong>POÇÃO DE VOO</strong>. Efeito: Imbui um objeto inanimado com a habilidade permanente de pairar.</p><p><strong class=\"ability\">PÓ DE PIXIE</strong> Polvilhe sobre alguém para conceder a capacidade de voar por #[Nível] minutos.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo",
+   "Horda",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pixie",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pixie.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 150
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!MKoZHHa5aeuF4op6"
+}

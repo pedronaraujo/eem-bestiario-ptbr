@@ -1,0 +1,81 @@
+{
+ "_id": "ikXuu5W9NHtBgK47",
+ "name": "Crepita-Fera",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/crepita-fera.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 43</em></p><p>Engenhocas de corda feitas com tecnologia Muçara de crepita. Modeladas à semelhança de animais, são usadas principalmente como montarias e bestas de carga que não precisam ser alimentadas. Criadas quase inteiramente por engenheiros muçaros, não é incomum que crepita-feras escapem de oficinas ou fábricas, às vezes enlouquecendo na natureza até que a corda acabe.</p><p><strong>Nomes:</strong> Dona Lata, Bolacha de Aço, Vento de Bronze, Velha Confiável</p><h3>Habilidades</h3><p><strong class=\"ability\">Modelo e Fabricação</strong> Role 1d4 ou escolha o modelo da crepita-fera:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Crepitavalo.</strong> Move-se para Remota distância em 1 rodada.</td></tr><tr><td><strong>2</strong></td><td><strong>Crepitaranha. </strong>Escala paredes e tetos. Pode disparar uma teia de corda: Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> e num 8–, a teia se retrai para disparar novamente.</td></tr><tr><td><strong>3</strong></td><td><strong>Crepitacão. </strong>Detecta ameaças e itens valiosos. O primeiro Ataque contra eles em uma rodada sofre Desvantagem.</td></tr><tr><td><strong>4</strong></td><td><strong>Crepita-touro. </strong>Pode atacar 1d4 alvos em Curta distância.</td></tr></tbody></table><p><strong class=\"ability\">Sobrecarga de Corda</strong> Uma vez por Combate, pode ter 3 Ações.</p><h3>Vulnerabilidades</h3><p>Crepita-feras encontradas na natureza estão geralmente em algum estado de mau funcionamento e podem quebrar se danificadas da maneira certa. Talvez uma engrenagem solta, uma mola entortada ou a boa e velha chave-inglesa nas engrenagens.</p><h3>Combate</h3><p>Crepita-feras atacam aleatoriamente, sem estratégia. São como cavalos selvagens empinando, um perigo para qualquer um nas proximidades.</p><h3>Manufatura</h3><p><strong>Mini Crepita-Robô </strong>(Manufaturar ) Componentes: Núcleo de Crepitação + 15 Materiais + <strong>LIGA DE GOBLIN</strong>. Efeito: Um autômato parecido com um pequeno boblin que pode explorar e espiar, reportando com observações rudimentares.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Crepita-Fera",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/crepita-fera.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "B"
+   ],
+   "page": 43
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!ikXuu5W9NHtBgK47"
+}

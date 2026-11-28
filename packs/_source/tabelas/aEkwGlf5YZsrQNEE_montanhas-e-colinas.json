@@ -1,0 +1,1514 @@
+{
+ "_id": "kTrALYgkcZXOxIyK",
+ "name": "Terreno: Montanhas e colinas",
+ "img": "systems/land-of-eem-rpg/assets/tokens/roll.webp",
+ "description": "<p>Adversários encontrados neste terreno (Bestiário Vol. 1).</p>",
+ "results": [
+  {
+   "_id": "RTvmf3ykQapeuFPr",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.RTvmf3ykQapeuFPr",
+   "type": "document",
+   "name": "Abutroz",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.laR6x80fm2ppd2gM",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/abutroz.webp"
+  },
+  {
+   "_id": "DXla1YrCyxV2UpNM",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.DXla1YrCyxV2UpNM",
+   "type": "document",
+   "name": "Anomo",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.O7RwcRZ1OEufaxxc",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/anomo.webp"
+  },
+  {
+   "_id": "RmQEMd5cWxG2h8pS",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.RmQEMd5cWxG2h8pS",
+   "type": "document",
+   "name": "Anorque",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.SR0kcXfkQScD366N",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/anorque.webp"
+  },
+  {
+   "_id": "NyuXZcBbzjxc5U9m",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.NyuXZcBbzjxc5U9m",
+   "type": "document",
+   "name": "Arácneo",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.ekdEIiw7fewYoI8c",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/aracneo.webp"
+  },
+  {
+   "_id": "Xw9iMHcpPHwZbkab",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.Xw9iMHcpPHwZbkab",
+   "type": "document",
+   "name": "Aranha Tinteira",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.hM4X63ZqqkPCdST9",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/aranha-tinteira.webp"
+  },
+  {
+   "_id": "mbycARIrceCbBpjz",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.mbycARIrceCbBpjz",
+   "type": "document",
+   "name": "Aranha Tinteira Gigante",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.tJQaScD8cZdjB4di",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/aranha-tinteira-gigante.webp"
+  },
+  {
+   "_id": "YrUl9sqN3FJdB0hh",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.YrUl9sqN3FJdB0hh",
+   "type": "document",
+   "name": "Bandido",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.ciCHJ6CQSOtptfHs",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/bandido.webp"
+  },
+  {
+   "_id": "xSd6pMra03g0zroa",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.xSd6pMra03g0zroa",
+   "type": "document",
+   "name": "Blêmio",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.w2D7cKvCBfts3hKi",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/blemio.webp"
+  },
+  {
+   "_id": "2oQdOMHgz1rT6QA5",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.2oQdOMHgz1rT6QA5",
+   "type": "document",
+   "name": "Bruxa",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.TIjZymkY2AqljKb7",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/bruxa.webp"
+  },
+  {
+   "_id": "DmjubWUwirZ5rZl1",
+   "weight": 1,
+   "range": [
+    18,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.DmjubWUwirZ5rZl1",
+   "type": "document",
+   "name": "Carrapato-Cálice",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.iDGOGcfdrsaaphSq",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/carrapato-calice.webp"
+  },
+  {
+   "_id": "fdUVh0aS9vxbc4mk",
+   "weight": 1,
+   "range": [
+    20,
+    21
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.fdUVh0aS9vxbc4mk",
+   "type": "document",
+   "name": "Centauro",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.ycmpXoHaVLZjoeQ0",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/centauro.webp"
+  },
+  {
+   "_id": "eyGwSeSjNmqpcD3e",
+   "weight": 1,
+   "range": [
+    22,
+    23
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.eyGwSeSjNmqpcD3e",
+   "type": "document",
+   "name": "Chifre-trovão",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.wm5KzpoheyQWqd7F",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/chifre-trovao.webp"
+  },
+  {
+   "_id": "zX2yOCiAJ887iXHE",
+   "weight": 1,
+   "range": [
+    24,
+    25
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.zX2yOCiAJ887iXHE",
+   "type": "document",
+   "name": "Cromadito",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.yOUBRbxzHsNBKmDR",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/cromadito.webp"
+  },
+  {
+   "_id": "voHvGBQm2SL69zgu",
+   "weight": 1,
+   "range": [
+    26,
+    27
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.voHvGBQm2SL69zgu",
+   "type": "document",
+   "name": "Dracão",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.e4ec7X8XgSBslosE",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/dracao.webp"
+  },
+  {
+   "_id": "8XEOGVDI8L7gmORp",
+   "weight": 1,
+   "range": [
+    28,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.8XEOGVDI8L7gmORp",
+   "type": "document",
+   "name": "Dragão",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.Gwqn29pw7jkdfOSy",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/dragao.webp"
+  },
+  {
+   "_id": "aXjRfGEy0dEQUNBm",
+   "weight": 1,
+   "range": [
+    29,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.aXjRfGEy0dEQUNBm",
+   "type": "document",
+   "name": "Dragonete",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.vTcJsWcP0bx9d8jF",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/dragonete.webp"
+  },
+  {
+   "_id": "tL4epWiRYgy0iMVd",
+   "weight": 1,
+   "range": [
+    31,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.tL4epWiRYgy0iMVd",
+   "type": "document",
+   "name": "Dratche",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.RjZua9yoIVH05iSU",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/dratche.webp"
+  },
+  {
+   "_id": "NH0j772hmSu7gZbi",
+   "weight": 1,
+   "range": [
+    33,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.NH0j772hmSu7gZbi",
+   "type": "document",
+   "name": "Enroscador",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.Wc2dnN5pRPyAc67n",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/enroscador.webp"
+  },
+  {
+   "_id": "ojKLgFhflq7JjD9Y",
+   "weight": 1,
+   "range": [
+    35,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.ojKLgFhflq7JjD9Y",
+   "type": "document",
+   "name": "Esfarrapado",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.2m74SjqdOPaavmwm",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/esfarrapado.webp"
+  },
+  {
+   "_id": "WwTbwMLWz1eI9Uht",
+   "weight": 1,
+   "range": [
+    37,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.WwTbwMLWz1eI9Uht",
+   "type": "document",
+   "name": "Espantajo",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.iVgOYSkBqiAxejBa",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/espantajo.webp"
+  },
+  {
+   "_id": "sNJesxNEYmBylee7",
+   "weight": 1,
+   "range": [
+    39,
+    39
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.sNJesxNEYmBylee7",
+   "type": "document",
+   "name": "Esqueleto",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.0vgzkiSJutAXSP27",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/esqueleto.webp"
+  },
+  {
+   "_id": "1iKn4CUN1cs14fL4",
+   "weight": 1,
+   "range": [
+    40,
+    41
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.1iKn4CUN1cs14fL4",
+   "type": "document",
+   "name": "Ettin",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.cVqZ2RoCT0ePdJEz",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/ettin.webp"
+  },
+  {
+   "_id": "GyKChDhKj0ECLu64",
+   "weight": 1,
+   "range": [
+    42,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.GyKChDhKj0ECLu64",
+   "type": "document",
+   "name": "Gaitaço",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.q0UMpITtqprxej9h",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/gaitaco.webp"
+  },
+  {
+   "_id": "Uw5WNfvAt96dmfDN",
+   "weight": 1,
+   "range": [
+    43,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.Uw5WNfvAt96dmfDN",
+   "type": "document",
+   "name": "Gavião-espinho",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.TQLe0edeRuTec9Da",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/gaviao-espinho.webp"
+  },
+  {
+   "_id": "0fuFdmAPcMAGy8Hb",
+   "weight": 1,
+   "range": [
+    45,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.0fuFdmAPcMAGy8Hb",
+   "type": "document",
+   "name": "Giganso",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.8NigVcmKfvsdaX8n",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/giganso.webp"
+  },
+  {
+   "_id": "WPOmPnIUrw7cHsEp",
+   "weight": 1,
+   "range": [
+    47,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.WPOmPnIUrw7cHsEp",
+   "type": "document",
+   "name": "Gigante",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.F5yIexPaRXmtQwVF",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/gigante.webp"
+  },
+  {
+   "_id": "tNEUUX7aHWQByRAM",
+   "weight": 1,
+   "range": [
+    49,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.tNEUUX7aHWQByRAM",
+   "type": "document",
+   "name": "Guerreiro",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.limdEcafFLJ6c05g",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/guerreiro.webp"
+  },
+  {
+   "_id": "ivFtvHfnGudPbs4n",
+   "weight": 1,
+   "range": [
+    51,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.ivFtvHfnGudPbs4n",
+   "type": "document",
+   "name": "Harpia",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.07zPB1vkWS45t05f",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/harpia.webp"
+  },
+  {
+   "_id": "ocDcNS9K61ZxdB1Y",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.ocDcNS9K61ZxdB1Y",
+   "type": "document",
+   "name": "Hipopotalco",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.5VrnIpzmNoutKgJw",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/hipopotalco.webp"
+  },
+  {
+   "_id": "lRMdW76goPiGh2XQ",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.lRMdW76goPiGh2XQ",
+   "type": "document",
+   "name": "Lagarto-das-fragas",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.VVu1smSq4NiF6bGV",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/lagarto-das-fragas.webp"
+  },
+  {
+   "_id": "3v6xs96MchNm8dQc",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.3v6xs96MchNm8dQc",
+   "type": "document",
+   "name": "Lince-das-sombras",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.hTzjSLYz3HQOuACi",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/lince-das-sombras.webp"
+  },
+  {
+   "_id": "bw3zjjzKiQsPbzFG",
+   "weight": 1,
+   "range": [
+    59,
+    59
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.bw3zjjzKiQsPbzFG",
+   "type": "document",
+   "name": "Lobisomem",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.WOkrsJPrtLeAm4Xg",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/lobisomem.webp"
+  },
+  {
+   "_id": "Mc3zyGHNEcCuc51f",
+   "weight": 1,
+   "range": [
+    60,
+    61
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.Mc3zyGHNEcCuc51f",
+   "type": "document",
+   "name": "Mantícora",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.mxP9cfLOXGk25Yi0",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/manticora.webp"
+  },
+  {
+   "_id": "RsYPeUZ1kx6Cctca",
+   "weight": 1,
+   "range": [
+    62,
+    63
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.RsYPeUZ1kx6Cctca",
+   "type": "document",
+   "name": "Masmorreiro Rival",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.IbquhQb3bO3rU5LV",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/masmorreiro-rival.webp"
+  },
+  {
+   "_id": "hsnuuS0ONmt2lpJF",
+   "weight": 1,
+   "range": [
+    64,
+    65
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.hsnuuS0ONmt2lpJF",
+   "type": "document",
+   "name": "Mercenário",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.laSAgkRjIVWrZXYP",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/mercenario.webp"
+  },
+  {
+   "_id": "TBsOYXzkAouLGtuP",
+   "weight": 1,
+   "range": [
+    66,
+    67
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.TBsOYXzkAouLGtuP",
+   "type": "document",
+   "name": "Montez",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.DPfADSubXJjwvNRf",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/montez.webp"
+  },
+  {
+   "_id": "BJQ5bO8QYYzkcbPr",
+   "weight": 1,
+   "range": [
+    68,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.BJQ5bO8QYYzkcbPr",
+   "type": "document",
+   "name": "Ogro",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.yKZruwlY8oJBg4UL",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/ogro.webp"
+  },
+  {
+   "_id": "5v8SFdjOQL2tVSAN",
+   "weight": 1,
+   "range": [
+    69,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.5v8SFdjOQL2tVSAN",
+   "type": "document",
+   "name": "Orque",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.0bKYR6ZzHRoDtItT",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/orque.webp"
+  },
+  {
+   "_id": "xE9XbcZpoZ2yTCVy",
+   "weight": 1,
+   "range": [
+    71,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.xE9XbcZpoZ2yTCVy",
+   "type": "document",
+   "name": "Pantegra",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.iaH8ASOqqvPdWHII",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/pantegra.webp"
+  },
+  {
+   "_id": "0KV8hOT1ikk0GkPM",
+   "weight": 1,
+   "range": [
+    73,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.0KV8hOT1ikk0GkPM",
+   "type": "document",
+   "name": "Pardal-sprite",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.hoqqMncON97kGyNN",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/pardal-sprite.webp"
+  },
+  {
+   "_id": "eeScJWzNHe9kVEUE",
+   "weight": 1,
+   "range": [
+    75,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.eeScJWzNHe9kVEUE",
+   "type": "document",
+   "name": "Quimera",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.TT0F07RajAptBWym",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/quimera.webp"
+  },
+  {
+   "_id": "SIvDprpefBhy6mG2",
+   "weight": 1,
+   "range": [
+    77,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.SIvDprpefBhy6mG2",
+   "type": "document",
+   "name": "Rato-espinho",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.MKrKtGhwJWu3jcD0",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/rato-espinho.webp"
+  },
+  {
+   "_id": "8d6R4SRRyBsRPz5z",
+   "weight": 1,
+   "range": [
+    79,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.8d6R4SRRyBsRPz5z",
+   "type": "document",
+   "name": "Rola-rocha",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.rbNcn2zdkcfCPezT",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/rola-rocha.webp"
+  },
+  {
+   "_id": "VQt85HIwTlW4jEYo",
+   "weight": 1,
+   "range": [
+    81,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.VQt85HIwTlW4jEYo",
+   "type": "document",
+   "name": "Sarvang",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.2l8CYFRE8bQSJ1gs",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/sarvang.webp"
+  },
+  {
+   "_id": "Qb7gVCvPXIZuzYep",
+   "weight": 1,
+   "range": [
+    83,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.Qb7gVCvPXIZuzYep",
+   "type": "document",
+   "name": "Serpentrava",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.B5svoXhiB6ZfMVd2",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/serpentrava.webp"
+  },
+  {
+   "_id": "dhhQVDmNxcw7gFpf",
+   "weight": 1,
+   "range": [
+    85,
+    85
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.dhhQVDmNxcw7gFpf",
+   "type": "document",
+   "name": "Skraruda",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.HJ37f7uZEs00HQ8G",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/skraruda.webp"
+  },
+  {
+   "_id": "rh7wvyoiPrbyNzdG",
+   "weight": 1,
+   "range": [
+    86,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.rh7wvyoiPrbyNzdG",
+   "type": "document",
+   "name": "Terrossauro",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.drbsxx8mbu5h79Ea",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/terrossauro.webp"
+  },
+  {
+   "_id": "84xojyUVbTdoXMmn",
+   "weight": 1,
+   "range": [
+    87,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.84xojyUVbTdoXMmn",
+   "type": "document",
+   "name": "Touperíete",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.vX23fgdfsF0Z2ueO",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/touperiete.webp"
+  },
+  {
+   "_id": "FiKtqeYjvXOONPtm",
+   "weight": 1,
+   "range": [
+    89,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.FiKtqeYjvXOONPtm",
+   "type": "document",
+   "name": "Trogo",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.XhMVZJvseVAvZoqw",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/trogo.webp"
+  },
+  {
+   "_id": "P1sbuwttNidUbg3D",
+   "weight": 1,
+   "range": [
+    91,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.P1sbuwttNidUbg3D",
+   "type": "document",
+   "name": "Troll",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.MlRyGSaLaKdT0mdn",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/troll.webp"
+  },
+  {
+   "_id": "xMMfl5tKMEUEjeV1",
+   "weight": 1,
+   "range": [
+    93,
+    93
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.xMMfl5tKMEUEjeV1",
+   "type": "document",
+   "name": "Vampiro",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.u1ACmNfMsTvUsdtE",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/vampiro.webp"
+  },
+  {
+   "_id": "4V5XVLMyWO0Husay",
+   "weight": 1,
+   "range": [
+    94,
+    95
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.4V5XVLMyWO0Husay",
+   "type": "document",
+   "name": "Vespão",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.i4oVB17zhA2jeOWM",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/vespao.webp"
+  },
+  {
+   "_id": "8NheSfJUlqjtnb4J",
+   "weight": 1,
+   "range": [
+    96,
+    97
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.8NheSfJUlqjtnb4J",
+   "type": "document",
+   "name": "Víverna",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.frN6Lch2MXnyn67w",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/viverna.webp"
+  },
+  {
+   "_id": "TmpjrCCdOAggzZ86",
+   "weight": 1,
+   "range": [
+    98,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.TmpjrCCdOAggzZ86",
+   "type": "document",
+   "name": "Vulcanoide",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.KZqKNGfLUlGiU6rl",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/vulcanoide.webp"
+  },
+  {
+   "_id": "kGoo1retb86fP0Fo",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!kTrALYgkcZXOxIyK.kGoo1retb86fP0Fo",
+   "type": "document",
+   "name": "Weorg",
+   "description": "",
+   "documentUuid": "Compendium.eem-bestiario-ptbr.adversarios.Actor.hcoHZdd6BpEso2eb",
+   "img": "modules/eem-bestiario-ptbr/assets/tokens/weorg.webp"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": "wxu7h5j1ONrmpncu",
+ "sort": 8000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!kTrALYgkcZXOxIyK"
+}

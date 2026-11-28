@@ -1,0 +1,81 @@
+{
+ "_id": "Wc2dnN5pRPyAc67n",
+ "name": "Enroscador",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/enroscador.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "goon",
+  "courage": {
+   "max": 1,
+   "value": 1
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–3 · <strong>Classes</strong> Cp</p><p><em>Bestiário Vol. 1, pág. 59</em></p><p>Esses invertebrados com cara de cachorro e corpos de macarrão vivem principalmente em regiões montanhosas, usando sua fisiologia única para suportar os picos ventosos e congelantes, enroscando-se em fendas e rachaduras. Enroscadores latem como cães e vivem em grandes matilhas. Esse latido é chamado de “enroscamento”. Seus enroscamentos podem ser ouvidos por quilômetros, e são tão fortes que causam avalanches ou surdez.</p><p><strong>Nomes:</strong> Wurgle, Brabblebee, Dente-Broca, Enroladinho</p><h3>Habilidades</h3><p><strong class=\"ability\">Enrosca Enrosca!</strong> Pode latir como um Ataque à distância. Em um Acerto 9+, role 1d4 para determinar o efeito:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td>O alvo sofre +1 de Defesa pelo restante do Combate.</td></tr><tr><td><strong>2</strong></td><td>O alvo sofre –1 de Percepção pela sessão.</td></tr><tr><td><strong>3</strong></td><td>O alvo fica <strong>SURDO</strong>.</td></tr><tr><td><strong>4</strong></td><td>O alvo é forçado a uma posição desvantajosa.</td></tr></tbody></table><p><strong class=\"ability\">Uivo Rochoso</strong> Uma vez por Combate, uma <em>Horda</em> de enroscadores pode causar uma avalanche ou deslizamento de rochas (se possível). Todos em Curta e Média distância devem fazer um Teste de Agilidade ou sofrerão 4d4 de Pavor e ficarão <strong>SURDOS</strong>e <strong>ENRE-DADOS</strong> pelas rochas.</p><h3>Vulnerabilidades</h3><p>Enroscadores são bichos defensivos, mas respondem favoravelmente a comida saborosa, assim como cães domesticados.</p><h3>Combate</h3><p>Enroscadores atacam em grupos coordenados, conduzindo suas presas para cantos ou perto de possíveis deslizamentos de rochas. Enquanto isso, enroscam incessantemente. Quando mordem, enroscadores atacam primeiro alvos menores. Tendem a evitar completamente inimigos <em>Grandes</em>, esperando que sejam esmagados por deslizamentos em vez disso.</p><h3>Manufatura</h3><p><strong>Enroladinhos de Enroscador </strong>(Culinária ) Componentes: Carne de Enroscador. Efeito: Rações Gourmet.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": -2
+  }
+ },
+ "prototypeToken": {
+  "name": "Enroscador",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/enroscador.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–3",
+   "classes": [
+    "Cp"
+   ],
+   "page": 59
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Wc2dnN5pRPyAc67n"
+}

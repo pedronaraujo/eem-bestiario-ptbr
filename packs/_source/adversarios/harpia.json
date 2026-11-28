@@ -1,0 +1,84 @@
+{
+ "_id": "07zPB1vkWS45t05f",
+ "name": "Harpia",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/harpia.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 97</em></p><p>A maioria das harpias adere a uma prática terrível e sombria de bruxaria, adorando uma feitiçaria poderosa que são incapazes de recriar por si mesmas. Emplumadas e coriáceas, com garras afiadas, costas curvadas e rostos como os de uma bruxa, harpias são vaidosas apesar de sua relativa feiura. Frequentemente se ungem com óleos perfumados, maquiagem e joias extravagantes que tilintam audivelmente enquanto voam em bando e planam de forma ameaçadora.</p><p><strong>Nomes: </strong>Leecha, Harrot, Mawreen, Jyss</p><h3>Habilidades</h3><p><strong class=\"ability\">Bolha, Bolha</strong> Possui um item de Alquimia aleatório (veja Receitas de Alquimia no <em>Livro Básico</em>).</p><p><strong class=\"ability\">Ataque Planado</strong> Uma vez a cada 3 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância, antes de voar de volta para Longa distância. Apenas armas à distância podem Contra-atacar um Ataque Planado.</p><p><strong class=\"ability\">Queda do Céu</strong> Harpias gostam de levantar sua caça no ar alto o suficiente para deixá-la cair para a morte. Num Acerto Crítico, o alvo sofre +1d6 de Pavor ao ser derrubado no chão.</p><h3>Vulnerabilidades</h3><p>Harpias têm um medo mortal de maçãs, que são venenosas para elas — só de ver uma entram em pânico. Armas de [aço frio] causam +1 de Pavor contra elas.</p><h3>Social</h3><p>Harpias falam em vozes estridentes e cantantes, e frequentemente rimam e completam as frases umas das outras. Estão abertas a fazer acordos e são extremamente vaidosas. Oferecer algo de valor, como reagentes e ingredientes para seus rituais sombrios ou apelar para sua vaidade certamente melhora sua disposição. Harpias vivem em coventículos muito unidos, mas embora sejam geralmente leais umas às outras, os membros de um coventículo estão frequentemente brigando e competindo. Cada uma quer sair por cima da outra.</p><h3>Combate</h3><p>Harpias geralmente usam Ataque Planado o máximo possível. Elas arranham e atacam qualquer um que seja convencionalmente atraente, por inveja. Ou miram em personagens <em>Pe</em><em>quenos</em> para carregar em suas garras. Contra inimigos maiores, gostam de agarrar armas e itens para desarmá-los ou roubá-los.</p><h3>Derrota</h3><p>Harpias não ficam por perto. Se metade delas for Derrotada, as outras tentam levar as aliadas feridas embora. Harpias nunca ameaçam o mesmo lugar duas vezes; deixam uma área se forem Derrotadas ou convencidas a partir.</p><h3>Vitória</h3><p>Se um PJ for Derrotado por harpias, o grupo inteiro tenta fugir com o PJ para seu ninho para alimentar o coventículo.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Harpia",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/harpia.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 97
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!07zPB1vkWS45t05f"
+}

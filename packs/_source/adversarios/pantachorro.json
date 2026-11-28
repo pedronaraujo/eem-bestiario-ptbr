@@ -1,0 +1,81 @@
+{
+ "_id": "rHeiYUOb0DFuJ5Ir",
+ "name": "Pantachorro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pantachorro.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 140</em></p><p>Caçadores anfíbios que evoluíram ao lado do povo pantaneiro para se tornar companheiros leais. Na natureza, esses bichos vagam em matilhas, fuçando na lama para se alimentar de mucilascos, afundocas e larvas de sanguessuguinhas. O latido deles é quase sempre pior que a mordida, mas pantachorros bravos podem ser bastante intimidantes com suas bocas imensas e babosas e mandíbulas poderosas. Poucos malandros da cidade mantêm pantachorros como animais de estimação hoje em dia, pois são bagunceiros para se manter dentro de casa, mas quase toda família dos povos do pântano e dos rios tem um pantachorro que oferece proteção e auxilia em expedições de caça.</p><p><strong>Nomes: </strong>Garrancho, Latidor, Gronk, Lulu</p><h3>Habilidades</h3><p><strong class=\"ability\">Latido Feroz</strong> No início de um Conflito, todos os alvos em Curta e Média distância devem fazer um Teste de Brio. Em um 5–, ficam <strong>APAVORADOS</strong>.</p><p><strong class=\"ability\">Mordida Enroscada</strong> Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> pela mordida do pantachorro e sofre 1d6 de <strong>PAVOR CONTÍNUO</strong> até escapar.</p><h3>Vulnerabilidades</h3><p>Pantachorros são motivados por comida e cafuné na barriga. Eles adoram especialmente Dogão do Nackamula e param de ser maus garotos imediatamente se ganharem um pouco.</p><h3>Combate</h3><p>Pantachorros protegem agressivamente seus donos e matilhas. Eles tentam intimidar primeiro, em vez de partir direto para o Combate, a menos que recebam ordem do dono. Na natureza, uma matilha de pantachorros selvagens tenta arrastar a presa para a lama escorregadia.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pantachorro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pantachorro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "B"
+   ],
+   "page": 140
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!rHeiYUOb0DFuJ5Ir"
+}

@@ -1,0 +1,82 @@
+{
+ "_id": "mhhb3gan7hbc3GXc",
+ "name": "Arbustinho",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/arbustinho.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 21</em></p><p>Criaturas pacíficas que nutrem seus habitats com cultivos geradores de vida, arbustinhos nascem com uma variedade maravilhosa de folhas, galhos, fungos e líquen colorido, eventualmente assumindo formas vagamente humanoides com grandes olhos piscantes. Mantêm-se completamente fora de vista, a menos que seu ambiente natural seja perturbado pelo descuido e arrogância de forasteiros.</p><p><strong>Nomes:</strong> Tangle, Rutz, Leafa, Brynch</p><h3>Habilidades</h3><p><strong class=\"ability\">Raízes Emaranhantes</strong> Pode fazer um Ataque de Raízes Emaranhantes contra um alvo em Curta ou Média distância. Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong>, envolto em raízes crescentes.</p><p><strong class=\"ability\">Explosão de Esporos</strong> A cada 3 rodadas, pode fazer um Ataque de Explosão de Esporos, explodindo uma pluma de esporos em todos os alvos em Curta e Média distância, que devem fazer um Teste de Vitalidade. Em um 5–, o alvo fica <strong>ATORDOADO</strong> e <strong>LENTO</strong>.</p><h3>Social</h3><p>Arbustinhos são extremamente protetores do ambiente natural e se incomodam com qualquer um que polua ou degrade a natureza. Têm pouco conhecimento dos povos e seus costumes e geralmente não se interessam em saber, exceto por alguns raros curiosos. Arbustinhos às vezes confundem viajantes e exploradores com profanadores industrialistas e são rápidos para atacar. No entanto, uma pessoa sincera pode persuadir arbustinhos a deixar o grupo passar sem incidentes se demonstrar reverência genuína pela natureza.</p><h3>Combate</h3><p>Arbustinhos armam emboscada se possível, emergindo da vegetação circundante. Alguns carregam armas esculpidas em madeira, enquanto outros simplesmente atacam com seus apêndices cheios de raízes. Alternam Explosão de Esporos para que uma ocorra a cada rodada. Arbustinhos usam principalmente suas Raízes Emaranhantes para manter inimigos à distância e se satisfazem ao deixar inimigos recuarem.</p><h3>Derrota</h3><p>Diante da derrota, arbustinhos correm e se dispersam de volta à natureza para se esconder. No entanto, um espião arbustinho continua seguindo os vencedores por algum tempo, rastreando suas atividades e movimentos. Se fizerem qualquer coisa para perturbar o ambiente, os arbustinhos podem retornar para atacar novamente.</p><h3>Vitória</h3><p>Arbustinhos se contentam em ver seus inimigos fugirem de seus territórios e não pretendem matar nenhuma criatura.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Arbustinho",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/arbustinho.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 21
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!mhhb3gan7hbc3GXc"
+}

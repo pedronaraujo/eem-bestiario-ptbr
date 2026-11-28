@@ -1,0 +1,83 @@
+{
+ "_id": "u1ACmNfMsTvUsdtE",
+ "name": "Vampiro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/vampiro.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 181</em></p><p>Criaturas notórias da noite que assombraram as Terras de Eem por eras incontáveis. No entanto, a cultura vampírica mudou nas últimas centenas de anos, enquanto vampiros tentam se assimilar à era moderna. Hoje em dia, nem todos os vampiros bebem sangue. Poucos sabem que vampiros não <em>precisam</em> beber sangue para viver. Bebê-lo apenas os torna muito fortes, rápidos e selvagens. Sem sangue, tornam-se uma sombra de seu potencial. Se o sangue tocar os lábios de um vampiro “civilizado”, provoca um forte desejo de devorar mortais que, por gerações, permaneceu principalmente adormecido.</p><p><strong>Nomes:</strong> Orfeo, Rafella, Nemrik, Ofelia</p><h3>Habilidades</h3><p><strong class=\"ability\">Imortal</strong> Não sofre Pavor de armas <em>Mundanas</em> e sofre metade do Pavor de armas <em>Magníficas</em>.</p><p><strong class=\"ability\">Bebedor de Sangue</strong> Vampiros bebedores de sangue são mais rápidos, mais fortes e mais mortais. Ganham <em>Rápido</em>, <em>Voador</em>, Vantagem em todos os Ataques e rolagens de Pavor. Têm Defesa: –2, Pavor: 1d12, Ações: 3.</p><p><strong class=\"ability\">Reflexos Rápidos</strong> Uma vez por rodada, um Ataque contra o vampiro sofre Desvantagem.</p><p><strong class=\"ability\">Escravo</strong> Um alvo Derrotado por um vampiro bebedor de sangue pode se tornar um escravo vampírico. Teste de Brio: Em um 2–, o alvo se torna um PNJ servo do vampiro, compelido a fazer suas vontades até que o vampiro seja Derrotado.</p><h3>Vulnerabilidades</h3><p>Vampiros sofrem o dobro de Pavor da luz solar e de estacas esculpidas em <strong>MADEIRA-DE-POR-TALVO</strong>. Armas de #[aço frio] causam +2 de Pavor contra eles.</p><h3>Social</h3><p>Vampiros civilizados vêm de uma cultura aristocrática. São chiques, corretos e costumam passar seu tempo buscando entretenimento, pois são imortais frequentemente entediados. Isso pode levar a buscas por emoção bastante estranhas e extravagantes. Vampiros que escolhem beber sangue, por outro lado, são criaturas cruéis que retêm toda a sua astúcia cultivada por muito tempo sem inibições contra abraçar violência e morte. Alguns podem esconder isso bem, manipulando aqueles ao seu redor e até vivendo entre vampiros aristocratas, enquanto outros se tornam bestas solitárias da noite.</p><h3>Combate</h3><p>Vampiros são combatentes inteligentes e calculistas, percebendo facilmente quem representa a maior ameaça. Não se seguram em seus golpes nem atacam outro alvo se um já estiver perto da derrota. Vampiros civilizados frequentemente carregam espadas e sabres, usando apenas suas garras naturais se desesperados. Bebedores de sangue são uma força a ser reconhecida, rivalizando com a proeza de batalha dos lobisomens.</p><h3>Derrota</h3><p>Vampiros tendem a ser excessivamente confiantes e raramente fogem da batalha. Mas, se confrontados com oponentes preparados, vampiros recuam da morte se acreditarem que ela é certa. Um vampiro, mesmo o mais primal, deseja continuar sua longa vida.</p><h3>Vitória</h3><p>Vampiros podem ser bastante implacáveis, especialmente bebedores de sangue, que sem dúvida se alimentam de suas vítimas. Vampiros que não bebem tendem a se gabar e, para piorar a situação, às vezes fazem prisioneiros ou servos.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo",
+   "Lacaios"
+  ],
+  "level": 5,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Vampiro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/vampiro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 181
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!u1ACmNfMsTvUsdtE"
+}

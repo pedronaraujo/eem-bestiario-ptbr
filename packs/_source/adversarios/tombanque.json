@@ -1,0 +1,83 @@
+{
+ "_id": "3MQyf7vUL65KBqJ1",
+ "name": "Tombanque",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/tombanque.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "champion",
+  "courage": {
+   "max": 7,
+   "value": 7
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 173</em></p><p>Criaturas pálidas e enrugadas com barbas sujas e peludas que causam travessuras em locais subterrâneos. Tombanques são conhecidos por causar desmoronamentos ou deixar ídolos amaldiçoados em mochilas, entre outras artimanhas sórdidas. Temidas e odiadas, essas criaturas são frequentemente consideradas espíritos malignos, mas habitantes experientes das Subterras sabem que são seres feéricos que desprezam invasores. Alguns até supõem que tombanques sejam primos distantes dos gnomos.</p><p><strong>Nomes:</strong> Bill Torto, Misty Torcida, Jack Mentiroso, Vicky Malvada</p><h3>Habilidades</h3><p><strong class=\"ability\">Tombar</strong> Ao tocar um objeto ou estrutura, pode causar um pequeno terremoto que racha paredes e arquitetura, colapsa cavernas e minas, ou abre sumidouros. Tais ocorrências causam quantidades variáveis de Pavor a qualquer um na área e exigem Testes de Agilidade para evitá-las.</p><p><strong class=\"ability\">Quinquilharia</strong> Uma vez por Conflito, pode secretamente colocar um objeto <strong>AMALDIÇOADO</strong> aleatório no inventário de um alvo. Uma <strong>MALDIÇÃO</strong> aleatória é ativada ao toque (pág. 190).</p><h3>Vulnerabilidades</h3><p>Tombanques são surpreendidos por extrema bondade e gratidão, o que os faz questionar suas vidas por um momento.</p><h3>Social</h3><p>Tombanques são eremitas e raramente falam além de monossílabos. As pessoas presumem que são telepatas de alguma forma e não podem conversar com forasteiros, mas não é o caso. Eles simplesmente não desejam nada mais do que serem deixados em paz e desprezam aventureiros, masmorreiros e mineradores que perturbam seus lares.</p><h3>Combate</h3><p>Tombanques são trapaceiros, preferindo que suas maldições e caos lutem por eles. Seus inimigos raramente os veem se aproximar, embora se estiverem em uma briga, tombanques podem ser astutos e cruéis, empunhando facas tortas e picaretas. Às vezes comandam morcegos-das-terras-cacas, cupitites, rola--rochas e outros bichos e rastejantes das cavernas para fazer suas vontades.</p><h3>Derrota</h3><p>Tombanques são supersticiosos sobre aqueles que os superam, frequentemente acreditando que qualquer um capaz de desafiar uma quinquilharia amaldiçoada ou sobreviver a um desmoronamento é digno de (relutante) respeito.</p><h3>Vitória</h3><p>Se estiverem satisfeitos com a derrota de seus inimigos, tombanques recuam para seus lugares ocultos, deixando-os para se virarem sozinhos, amaldiçoados ou esmagados por detritos caídos.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo",
+   "Lacaios",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Tombanque",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/tombanque.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cm"
+   ],
+   "page": 173
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!3MQyf7vUL65KBqJ1"
+}

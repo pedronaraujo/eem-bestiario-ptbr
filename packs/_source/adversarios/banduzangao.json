@@ -1,0 +1,78 @@
+{
+ "_id": "L8Fxq9bpzSetJmxg",
+ "name": "Banduzangão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/banduzangao.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 24</em></p><p>Besouros hostis e com chifres, indesejados em quase todas as culturas, reinos e continentes do mundo conhecido, com uma pequena exceção: boblins da floresta usam banduzangões como montarias, animais de carga e cães de guarda. Banduzangões são pragas persistentes, com a tenacidade de vespas e a resistência de baratas. E ganham esse nome devido a uma estranha propensão a morder os traseiros de qualquer criatura de sangue quente.</p><h3>Habilidades</h3><p><strong class=\"ability\">Mordida Zangante</strong> Em um Acerto 9+, banduzangões se agarram ao alvo (geralmente no bumbum). O alvo sofre Desvantagem em todos os Testes até que o banduzangão seja removido com um Teste de Potência ou um alicate forte.</p><h3>Vulnerabilidades</h3><p>Banduzangões são atraídos por cheiros ruins e ambientes úmidos.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Banduzangão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/banduzangao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 24
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!L8Fxq9bpzSetJmxg"
+}

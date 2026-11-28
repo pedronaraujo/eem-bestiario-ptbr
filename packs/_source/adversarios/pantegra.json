@@ -1,0 +1,82 @@
+{
+ "_id": "iaH8ASOqqvPdWHII",
+ "name": "Pantegra",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pantegra.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 141</em></p><p>Felinos esguios com patas traseiras fortes e membros dianteiros longos e exagerados que os ajudam a capturar presas. Caçam sempre em um bando coordenado, esgueirando-se na grama alta. Pantegras são capazes de explosões espetaculares de velocidade, ultrapassando chifres-trovão, montezes, pôneis e pássaros zozo.</p><p><strong>Nomes:</strong> Esgueira, Correbaixo, Salta-Arapuca, Dançarina das Sombras</p><h3>Habilidades</h3><p><strong class=\"ability\">Perseguição da Pantegra</strong> É impossível fugir de um Conflito com um bando de pantegras, a menos que um corpo d'água esteja por perto.</p><p><strong class=\"ability\">Golpe de Garra</strong> Uma vez por Combate, pode atacar 1d4 alvos em Curta distância.</p><h3>Vulnerabilidades</h3><p>Pantegras, como muitos felinos predadores, têm aversão à água e não perseguem um inimigo para dentro de um rio ou lago.</p><h3>Combate</h3><p>Pantegras caçam em bandos, espalhando-se e atacando alvos diferentes até que um esteja enfraquecido. Então cercam e atacam o inimigo enfraquecido implacavelmente. Quando derrubam um alvo, algumas das pantegras arrastam a vítima para suas tocas rochosas, enquanto as outras enfrentam quaisquer inimigos restantes. Mas não lutam até a morte e sairão correndo se forem superadas.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Grupo",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pantegra",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pantegra.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "B"
+   ],
+   "page": 141
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!iaH8ASOqqvPdWHII"
+}

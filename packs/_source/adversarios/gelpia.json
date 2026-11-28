@@ -1,0 +1,82 @@
+{
+ "_id": "6Pnz4rgwqCf3X9Ob",
+ "name": "Gelpia",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gelpia.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "champion",
+  "courage": {
+   "max": 7,
+   "value": 7
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 84</em></p><p>Olhando das águas turvas de rios remotos, elas aguardam viajantes que perderam seu caminho. Mas não apenas perdidos geograficamente. Não, gelpias aguardam viajantes que perderam seu propósito, o sentido da própria vida, ou que não têm entes queridos. Gelpias são criaturas solitárias e miseráveis, esperando atrair caminhantes para perto o suficiente e oferecer riquezas e promessas em troca de amizades dedicadas. Mas se alguém aceitar a amizade de uma gelpia, fica amaldiçoado a ser um amigo atencioso e dedicado para sempre. Rejeite a oferta, e a gelpia provavelmente ataca com raiva.</p><p><strong>Nomes:</strong> Tia Uckly, Wuzzy, Ringlemuck, Papai Dando</p><h3>Habilidades</h3><p><strong class=\"ability\">Presentes Mágicos</strong> Tem três itens <em>Mágicos</em> aleatórios para atrair alvos. Se o alvo aceitar, fica <strong>ENFEITIÇADO</strong> e sob uma <strong>MALDI-ÇÃO</strong> de gelpia, que o compele a nunca sair do lado da gelpia. A maldição só pode ser quebrada se a gelpia for Derrotada. Se os itens <em>Mágicos</em> forem recusados, a gelpia pode usá-los em Combate.</p><h3>Vulnerabilidades</h3><p>O mero cheiro de uma arma de #[aço frio] faz uma gelpia suar profusamente e ter urticária, o suficiente para fugir e se esconder.</p><h3>Social</h3><p>Gelpias vivem vidas solitárias e provavelmente não falam com uma alma viva há anos. São comunicadoras desajeitadas, e sua ideia de amizade é distorcida e doentia — mais parecida com manter um animal de estimação ou um prisioneiro. No entanto, ficam facilmente sobrecarregadas por atenção. Uma gelpia, sendo tão solitária, pode recuar diante de muita estimulação social ou se ver tão sobrecarregada que fica agitada e esquece suas maquinações sombrias.</p><h3>Combate</h3><p>Gelpias são bastante magras e fracas, mas são astutas. Possuem múltiplos itens <em>Mágicos</em> colhidos de antigos mortos, e os usam ao máximo, na esperança de que suas vítimas sejam persuadidas a se tornarem amigas. Elas ficam na água como última linha de defesa, e algumas até têm capangas como sanguessuguinhas ou vermichupetas.</p><h3>Derrota</h3><p>Gelpias entram em pânico facilmente se perderem a vantagem, e mergulham na água para se salvarem. Mas não desistem tão facilmente. Gelpias são conhecidas por perseguir seus potenciais amigos por quilômetros a fio. Se mortas, derretem, seus cabelos emaranhados e enlameados se enrolam em vermes que se dispersam na lama.</p><h3>Vitória</h3><p>Gelpias preferem não matar, em vez disso fazem prisioneiros para trancar em algum buraco escuro e enlameado para serem amigos para sempre.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Gelpia",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gelpia.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cm"
+   ],
+   "page": 84
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!6Pnz4rgwqCf3X9Ob"
+}

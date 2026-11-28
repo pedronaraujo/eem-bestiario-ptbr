@@ -1,0 +1,1329 @@
+{
+ "_id": "ZuUeHhlnAgKzDIdf",
+ "name": "Maldições",
+ "img": "systems/land-of-eem-rpg/assets/tokens/roll.webp",
+ "description": "",
+ "results": [
+  {
+   "_id": "rHBO1qIAqdof7vWL",
+   "weight": 1,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.rHBO1qIAqdof7vWL",
+   "type": "text",
+   "name": "Ossos de Vidro",
+   "description": "Seus ossos quebram com tanta facilidade que um único golpe causa um <strong>FERIMENTO</strong>.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "T2bQAERLdYSM197l",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.T2bQAERLdYSM197l",
+   "type": "text",
+   "name": "Pés de Ferro",
+   "description": "Você não pode correr ou saltar.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Si2LoBDGETje1zD2",
+   "weight": 1,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.Si2LoBDGETje1zD2",
+   "type": "text",
+   "name": "Berro da Besta",
+   "description": "Você tem cabeça de bode e só fala “bodês”.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "nyRRowGRs7eD7UoP",
+   "weight": 1,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.nyRRowGRs7eD7UoP",
+   "type": "text",
+   "name": "Colar do Mentiroso",
+   "description": "Você não pode mentir.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "zAJ2KocY9ieiGi5B",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.zAJ2KocY9ieiGi5B",
+   "type": "text",
+   "name": "Loucura do Povo Honesto",
+   "description": "Você não pode contar a verdade.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "s8lCR87idfhnGSHv",
+   "weight": 1,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.s8lCR87idfhnGSHv",
+   "type": "text",
+   "name": "Ouro em Pó",
+   "description": "O dinheiro que você não gasta vira pó ao final do dia.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "rzMQGoIuesroLf9P",
+   "weight": 1,
+   "range": [
+    13,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.rzMQGoIuesroLf9P",
+   "type": "text",
+   "name": "Corcunda",
+   "description": "Sofra –1 em Charme e Inspirar.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "0yXGo6gfEXra5hso",
+   "weight": 1,
+   "range": [
+    15,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.0yXGo6gfEXra5hso",
+   "type": "text",
+   "name": "Sangue Ácido",
+   "description": "Quando <strong>SANGRANDO</strong>, seu sangue machuca você e os outros, causando 1d6 de Pavor.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "66RRkn0VCIHHco2J",
+   "weight": 1,
+   "range": [
+    17,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.66RRkn0VCIHHco2J",
+   "type": "text",
+   "name": "Rato",
+   "description": "Você se transforma em um rato falante.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "iRmWbnjt01BdWBv2",
+   "weight": 1,
+   "range": [
+    19,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.iRmWbnjt01BdWBv2",
+   "type": "text",
+   "name": "Gogomelo",
+   "description": "Você está lentamente se transformando em uma criatura fúngica. Em 3 sessões, você será um gogomelo.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "YLEyDFPogPlPzOkg",
+   "weight": 1,
+   "range": [
+    21,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.YLEyDFPogPlPzOkg",
+   "type": "text",
+   "name": "Licantropia",
+   "description": "Você se torna um lobisomem.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Q271n3jV0COyJNyB",
+   "weight": 1,
+   "range": [
+    23,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.Q271n3jV0COyJNyB",
+   "type": "text",
+   "name": "Cuspe Fervente",
+   "description": "Sua saliva é fervente (–1 em Negociar).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "bLkmP2uQoUtYM8cD",
+   "weight": 1,
+   "range": [
+    25,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.bLkmP2uQoUtYM8cD",
+   "type": "text",
+   "name": "Covardia",
+   "description": "Você tem medo do escuro e sofre –3 em Coragem.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "iZNpb8zo0xYUUkun",
+   "weight": 1,
+   "range": [
+    27,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.iZNpb8zo0xYUUkun",
+   "type": "text",
+   "name": "Alvorada Ardente",
+   "description": "Sua pele queima na luz do sol (1d6 de Pavor por minuto).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "2UtZauTf2zpi66BB",
+   "weight": 1,
+   "range": [
+    29,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.2UtZauTf2zpi66BB",
+   "type": "text",
+   "name": "Fedor Miserável",
+   "description": "Você fede terrivelmente e todos os Testes sociais sofrem Desvantagem.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "xAUzdc7vmwUn10gD",
+   "weight": 1,
+   "range": [
+    31,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.xAUzdc7vmwUn10gD",
+   "type": "text",
+   "name": "Translucência",
+   "description": "Sua pele é translúcida, revelando músculos, nervos e tecidos (–1 em Charme e Inspirar).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "qIZAwm7KAd5PcYGH",
+   "weight": 1,
+   "range": [
+    33,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.qIZAwm7KAd5PcYGH",
+   "type": "text",
+   "name": "Polimorfia",
+   "description": "Você se transforma em uma espécie de povo aleatória.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "lJZ2sOscfpeuDaGQ",
+   "weight": 1,
+   "range": [
+    35,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.lJZ2sOscfpeuDaGQ",
+   "type": "text",
+   "name": "Sem Morte",
+   "description": "Você é um fantasma. Não pode interagir com objetos físicos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "FIYrDmUc9Ud86a3l",
+   "weight": 1,
+   "range": [
+    37,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.FIYrDmUc9Ud86a3l",
+   "type": "text",
+   "name": "Vegetal",
+   "description": "Você se transforma em um nabo falante.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "dMKHCI47ve2jIiUN",
+   "weight": 1,
+   "range": [
+    39,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.dMKHCI47ve2jIiUN",
+   "type": "text",
+   "name": "Má Sorte",
+   "description": "Você não pode usar Pontos de Missão para aumentar o resultado de um Teste.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "PvHhmmKBIVjZsAPi",
+   "weight": 1,
+   "range": [
+    41,
+    42
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.PvHhmmKBIVjZsAPi",
+   "type": "text",
+   "name": "Mão de Alface",
+   "description": "Você derruba coisas nos piores momentos e não consegue pegar nada que seja jogado para você.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "paoHQTyQXS8EeSOR",
+   "weight": 1,
+   "range": [
+    43,
+    44
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.paoHQTyQXS8EeSOR",
+   "type": "text",
+   "name": "Maldição do Guerreiro",
+   "description": "Você só pode usar armas <strong>AMALDIÇOADAS</strong>.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "9rXX7cAFJ1pecSGS",
+   "weight": 1,
+   "range": [
+    45,
+    46
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.9rXX7cAFJ1pecSGS",
+   "type": "text",
+   "name": "Petrificado",
+   "description": "Você está lentamente virando pedra. Em 3 sessões, você se tornará um golem de pedra sem inteligência.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "iwOhkKFBUfm091fc",
+   "weight": 1,
+   "range": [
+    47,
+    48
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.iwOhkKFBUfm091fc",
+   "type": "text",
+   "name": "Escravo da Bruxa",
+   "description": "Você deve completar uma Missão para a bruxa mais próxima antes de qualquer outra coisa.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "zy6rSb64iSyLuxgK",
+   "weight": 1,
+   "range": [
+    49,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.zy6rSb64iSyLuxgK",
+   "type": "text",
+   "name": "Bobo da Corte",
+   "description": "Você é ridiculamente desajeitado. Todos os Testes têm uma Reviravolta.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "zDw3O3z4L6Lwq4Zr",
+   "weight": 1,
+   "range": [
+    51,
+    52
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.zDw3O3z4L6Lwq4Zr",
+   "type": "text",
+   "name": "Coração de Carvão",
+   "description": "Agora você é sem graça e desinteressante (–1 em Tino).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "OH8TbGTDdEX0Mwah",
+   "weight": 1,
+   "range": [
+    53,
+    54
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.OH8TbGTDdEX0Mwah",
+   "type": "text",
+   "name": "Saco Sem Fundo",
+   "description": "Você precisa de 2 Rações por dia para ter o mesmo efeito.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "hhergJS4Wehryigd",
+   "weight": 1,
+   "range": [
+    55,
+    56
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.hhergJS4Wehryigd",
+   "type": "text",
+   "name": "Coração Sombrio",
+   "description": "Você tem um forte desejo de mentir, enganar e roubar.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Zct0SFHoHoqiThKZ",
+   "weight": 1,
+   "range": [
+    57,
+    58
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.Zct0SFHoHoqiThKZ",
+   "type": "text",
+   "name": "Hospedeiro de Verme",
+   "description": "Em 3 sessões, um verme de pilha plyxiano irrompe do seu corpo e causa caos ao redor. Você deve Desafiar a Morte.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "xerrAjWFptpqZuDT",
+   "weight": 1,
+   "range": [
+    59,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.xerrAjWFptpqZuDT",
+   "type": "text",
+   "name": "Miséria de Caca",
+   "description": "Lama escorre da sua pele. Em 3 sessões, você se transformará em um homem-caca sem inteligência.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "YlsvL0GwCHt9sR5Q",
+   "weight": 1,
+   "range": [
+    61,
+    62
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.YlsvL0GwCHt9sR5Q",
+   "type": "text",
+   "name": "Dedos Mofados",
+   "description": "Você não pode ser curado, exceto com descanso. Todos que você encontra devem fazer um Teste de Vitalidade 6+ ou sofrerão a mesma infecção.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "MnJrmOxQl0mA0BkI",
+   "weight": 1,
+   "range": [
+    63,
+    64
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.MnJrmOxQl0mA0BkI",
+   "type": "text",
+   "name": "Dedos de Chumbo",
+   "description": "Suas mãos estão congeladas no lugar e seus dedos não podem se mover ou agarrar objetos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ptioMmErAySxCjHg",
+   "weight": 1,
+   "range": [
+    65,
+    66
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.ptioMmErAySxCjHg",
+   "type": "text",
+   "name": "Cheiro de Presa",
+   "description": "Você cheira deliciosamente para bestas predadoras.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "L9m3d3plVc6etUgi",
+   "weight": 1,
+   "range": [
+    67,
+    68
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.L9m3d3plVc6etUgi",
+   "type": "text",
+   "name": "Terrível",
+   "description": "Você não pode ferir criaturas malignas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "D0HhrXDE23bkfK6g",
+   "weight": 1,
+   "range": [
+    69,
+    70
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.D0HhrXDE23bkfK6g",
+   "type": "text",
+   "name": "Torção Cerebral",
+   "description": "Seu Vigor e Saber (e todas as Perícias associadas) trocam de lugar.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "EaK65YeshefOLCh7",
+   "weight": 1,
+   "range": [
+    71,
+    72
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.EaK65YeshefOLCh7",
+   "type": "text",
+   "name": "Desgraça do Bosque",
+   "description": "Você está se transformando em uma árvore e, em 3 sessões, criará raízes para sempre onde estiver.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "D06gv44tvvJnOUdt",
+   "weight": 1,
+   "range": [
+    73,
+    74
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.D06gv44tvvJnOUdt",
+   "type": "text",
+   "name": "Inestimável",
+   "description": "Bandidos, caçadores de recompensas, mafiosos e ladrões acreditam que você vale uma fortuna.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Xl8kajC5VT6weAiE",
+   "weight": 1,
+   "range": [
+    75,
+    76
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.Xl8kajC5VT6weAiE",
+   "type": "text",
+   "name": "Cabeça de Ouro",
+   "description": "Sua cabeça é feita de ouro puro, atraindo ladrões e bandidos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "FznbNB62QF1JRtoz",
+   "weight": 1,
+   "range": [
+    77,
+    78
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.FznbNB62QF1JRtoz",
+   "type": "text",
+   "name": "Escamas e Presas",
+   "description": "Você se transforma em uma cobra falante.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ZoJMue4JDImXgDIo",
+   "weight": 1,
+   "range": [
+    79,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.ZoJMue4JDImXgDIo",
+   "type": "text",
+   "name": "Mutação",
+   "description": "Você se transforma em uma criatura baseada no último animal que você tocou.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "rE56Q2tAKpNqiiDp",
+   "weight": 1,
+   "range": [
+    81,
+    82
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.rE56Q2tAKpNqiiDp",
+   "type": "text",
+   "name": "Insone",
+   "description": "Você não consegue dormir. Após 9 dias sem sono, você adormece e nunca mais acorda.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "gf7w9eqcDZPxGFWw",
+   "weight": 1,
+   "range": [
+    83,
+    84
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.gf7w9eqcDZPxGFWw",
+   "type": "text",
+   "name": "Guelras de Peixe",
+   "description": "Se você não respirar debaixo d’água por uma hora a cada dia, você perde todos os seus Pontos de Missão.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "GdgvjeEcgMWy1NAI",
+   "weight": 1,
+   "range": [
+    85,
+    86
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.GdgvjeEcgMWy1NAI",
+   "type": "text",
+   "name": "Frágil",
+   "description": "Reduza seus Espaços de Inventário pela metade.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "2m8528XepMlME29d",
+   "weight": 1,
+   "range": [
+    87,
+    88
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.2m8528XepMlME29d",
+   "type": "text",
+   "name": "Decrepificar",
+   "description": "Você envelhece 3d10 anos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "H0SfDdnERz3IWnV1",
+   "weight": 1,
+   "range": [
+    89,
+    90
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.H0SfDdnERz3IWnV1",
+   "type": "text",
+   "name": "Magnetismo",
+   "description": "Você é magnético. Os metais são atraídos por você, e você é atraído por eles.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "LNfWOTrXoQtt49KH",
+   "weight": 1,
+   "range": [
+    91,
+    92
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.LNfWOTrXoQtt49KH",
+   "type": "text",
+   "name": "Jovem Novamente",
+   "description": "Você se transforma em uma criança de onze anos (–1 de Vigor).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "jkmTH6JXJozxbh4K",
+   "weight": 1,
+   "range": [
+    93,
+    94
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.jkmTH6JXJozxbh4K",
+   "type": "text",
+   "name": "Aperto Mortal",
+   "description": "Você não pode largar a última coisa que tocou.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "hvc3hFoRYgo5sAS4",
+   "weight": 1,
+   "range": [
+    95,
+    96
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.hvc3hFoRYgo5sAS4",
+   "type": "text",
+   "name": "Tinir",
+   "description": "Todo movimento que você faz emite um som de guizo. É impossível usar Furtividade.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "ULOn41NqZPECjqEY",
+   "weight": 1,
+   "range": [
+    97,
+    98
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.ULOn41NqZPECjqEY",
+   "type": "text",
+   "name": "Decomposição",
+   "description": "Você está caindo aos pedaços. Em 3 sessões, você se tornará um esqueleto sem inteligência.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "nNOcvGWtJa7fCewa",
+   "weight": 1,
+   "range": [
+    99,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!ZuUeHhlnAgKzDIdf.nNOcvGWtJa7fCewa",
+   "type": "text",
+   "name": "Olhar do Rei Miasma",
+   "description": "À meia-noite, você se tornará um lich — um escravo do Rei Miasma e um vilão principal da campanha.",
+   "img": "icons/svg/d20-black.svg"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!ZuUeHhlnAgKzDIdf"
+}

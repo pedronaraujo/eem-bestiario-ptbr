@@ -1,0 +1,82 @@
+{
+ "_id": "i63ieOXqqL0jxYdb",
+ "name": "Sapão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/sapao.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": 2,
+  "description": "<p><strong>Nível</strong> 3–8 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 162</em></p><p>Sapos gigantes falantes que vivem nas densas florestas e pântanos de Eem, sapões escondem seus corpos massivos e verrugosos nas águas mais profundas do pântano. Têm línguas longas e grotescas e olhos que nunca piscam, que dizem ser tão aguçados que podem ver espíritos. Bugbears e mandras os consideram criaturas mágicas, capazes de fornecer sabedoria e orientação, mas a um preço. Sapões são de fato sábios, muitos vivendo até duzentos anos.</p><p><strong>Nomes:</strong> Burblemoot, Woldwor, Moorbelly, Wogpolla</p><h3>Habilidades</h3><p><strong class=\"ability\">Língua Pegajosa</strong> Uma vez por rodada, pode fazer um Ataque de Língua Pegajosa contra um alvo em Curta ou Média distância:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–5</strong></td><td>Errou!</td></tr><tr><td><strong>6–8</strong></td><td>A arma do alvo é engolida.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo fica <strong>ENREDADO</strong>. Após 3 rodadas consecutivas, ele é automaticamente <strong>ENGOLFADO</strong>.</td></tr><tr><td><strong>12+</strong></td><td>O alvo fica <strong>ENGOLFADO</strong>.</td></tr></tbody></table><p><strong class=\"ability\">Barrigada</strong> Uma vez a cada 2 rodadas, pode fazer um Ataque de Barrigada contra 1d4 alvos em Curta distância. Em um Acerto 9+, os alvos ficam <strong>ENREDADOS</strong>, sob a gordura do sapão, sofrendo 1d6 de <strong>PAVOR CONTÍNUO</strong>.</p><h3>Social</h3><p>Sapões são frequentemente procurados por seus sábios conselhos. Isso fez alguns sapões se tornarem arrogantes e soberbos. Por outro lado, sapões ficam tão entediados em fornecer sabedoria espiritual que não amam nada mais do que ouvir as fofocas mais mundanas e mesquinhas possíveis. Outros ainda se cansaram completamente de lidar com aventureiros imprudentes e são rabugentos e hostis com viajantes. Dito isso, qualquer sapão que se preze só fornece sabedoria em troca de tributo abundante.</p><h3>Combate</h3><p>Sapões são lentos e desajeitados, confiando em grandes demonstrações de poder para se defender. Estalam suas línguas pegajosas enormes, desarmando seus oponentes ou engolindo-os inteiros. Se isso não for suficiente para espantar os inimigos restantes, eles jogam seu grande peso como uma pedra, esmagando qualquer um no caminho.</p><h3>Derrota</h3><p>Se Derrotados, sapões oferecem verdades aparentemente impossíveis sobre eventos ou possibilidades futuras, muito além de compartilhar simples ditados ou parábolas.</p><h3>Vitória</h3><p>Sapões são conhecidos por tomar servos. Eles oferecem a inimigos dignos a chance de completar alguma tarefa complicada ou perecer.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo"
+  ],
+  "level": 3,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Sapão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/sapao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–8",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 162
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!i63ieOXqqL0jxYdb"
+}

@@ -1,0 +1,84 @@
+{
+ "_id": "frN6Lch2MXnyn67w",
+ "name": "Víverna",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/viverna.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 186</em></p><p>Pequenos lagartos do tamanho de galinhas que quase parecem minúsculos dragões. Têm asas que lhes permitem esvoaçar por curtas distâncias, mas tentativas de planar no ar como um pássaro são quase ridículas. Embora possam parecer inofensivos, ou até fofos, vívernas são perigosas devido às suas caudas farpadas e venenosas. Seu veneno pode matar com uma única picada, e em grupos, vívernas podem até derrubar as mais resistentes das bestas, como hipogrofos, sapões e lagartos--das-fragas.</p><p><strong>Nomes:</strong> O Dardo, Corredor-de-mancha, Dente-verde, Mata-homem</p><h3>Habilidades</h3><p><strong class=\"ability\">Ferrão Venenoso</strong> O veneno de uma víverna difere com base em sua Classe de Adversário. <strong>Capanga:</strong> Uma vez por Combate, pode fazer um Ataque de Ferrão Venenoso. Em um Acerto 9+, o alvo fica <strong>ENVENENADO</strong> (Teste de Vitalidade para resistir). <strong>Bruto: </strong>Duas vezes por Combate, pode fazer um Ataque de Ferrão Venenoso. Em um Acerto 6+, o alvo fica <strong>ENVENE-NADO</strong> (Teste de Vitalidade para resistir). A cada dia que o veneno não for curado, o alvo deve Desafiar a Morte. <strong>Campeão: </strong>Uma vez a cada 2 rodadas, pode fazer um Ataque de Ferrão Venenoso. Em um Acerto 6+, o alvo deve Desafiar a Morte. Se bem-sucedido, ainda fica <strong>EN-VENENADO</strong> (Teste de Vitalidade para resistir). A cada dia que o veneno não for curado, o alvo deve Desafiar a Morte.</p><h3>Vulnerabilidades</h3><p>Vívernas temem mantícoras, seus principais predadores e naturalmente imunes a veneno. Frequentemente fogem ao som do rugido de uma mantícora, ou qualquer coisa que soe parecido, como Eram-tigres e outros grandes felinos.</p><h3>Combate</h3><p>Vívernas das Classes Capanga e Bruto tendem a caçar em grupos, enquanto as da Classe Campeão caçam sozinhas. Em todos os casos, vívernas focam nos maiores inimigos, esperando derrubá-los com seu veneno. Quando não estão picando, correm pelo campo de batalha, mordendo como cães ferozes. Se uma batalha não parece estar indo a seu favor, vívernas se dispersam em direções aleatórias para confundir perseguidores.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo/Grupo",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Víverna",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/viverna.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 186
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!frN6Lch2MXnyn67w"
+}

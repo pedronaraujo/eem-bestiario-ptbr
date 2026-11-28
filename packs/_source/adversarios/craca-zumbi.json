@@ -1,0 +1,79 @@
+{
+ "_id": "RIOB0vf979xjByeX",
+ "name": "Craca Zumbi",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/craca-zumbi.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 42</em></p><p>Cracas encorpadas que se fixam na cabeça de um hospedeiro e sequestram completamente sua mente. Criaturas e bichos afetados por cracas zumbi se tornam altamente agressivos, tanto que atacam qualquer coisa à vista para alimentar a craca. Tubarões-ligre são alvos comuns porque são naturalmente máquinas de alimentação implacáveis.</p><h3>Habilidades</h3><p><strong class=\"ability\">Zumbificar</strong> Em um Acerto 9+, uma craca zumbi se fixa na cabeça do alvo. O alvo deve fazer um Teste de Brio ou ficará <strong>ENFEITI-ÇADO</strong> até que a craca seja removida. Cracas zumbi sempre compelem seus hospedeiros a procurar e devorar comida; e quando não há nada comestível, o hospedeiro deve atacar pessoas próximas.</p><h3>Vulnerabilidades</h3><p>Cracas zumbi são estranhamente suscetíveis ao ouro, que as faz explodir se as cracas se fixarem nele. Por essa razão, alguns mergulhadores experientes de mar profundo usam trajes de mergulho banhados a ouro.</p><h3>Manufatura</h3><p><strong>Pó Zumbi </strong>(Alquimia) Componentes: Gosma de Craca Zumbi + <strong>FOLHA SUSSURRAN-TE</strong>. Efeito: O alvo seguirá uma sugestão simples (mas nunca para se machucar).</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Aquático"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Craca Zumbi",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/craca-zumbi.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 42
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!RIOB0vf979xjByeX"
+}

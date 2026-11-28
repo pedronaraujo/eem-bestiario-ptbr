@@ -1,0 +1,81 @@
+{
+ "_id": "RBuEAKYDQ17Kwrbo",
+ "name": "Chacoelho",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/chacoelho.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 38</em></p><p>Coelhos de dentes afiados que caçam pequenas presas em planícies, prados e colinas. Raramente são perigosos individualmente, mas vários chacoelhos podem ser demais para lidar, pois batem os pés e se lançam pelo ar. Sabe-se que gnomos, kobolds e até esfarrapados usam chacoelhos como montarias.</p><p><strong>Nomes:</strong> Dente-torto, Pés-mordedores, Saltador-tagarela, Saltador-de-presas</p><h3>Habilidades</h3><p><strong class=\"ability\">Lançamento Mola</strong> Pode investir e atacar um alvo em Média ou Longa distância (ganha +1 de Ataque se estiver <strong>PROSTRADO</strong>). Em um Acerto 9+, o alvo fica <strong>ATORDOADO</strong>.</p><p><strong class=\"ability\">Bateria de Pés</strong> Uma vez a cada 2 rodadas, três ou mais chacoelhos podem combinar suas Ações para fazer um único Ataque. Num Acerto 6+, todos os alvos em Curta e Média distância são derrubados, ficando <strong>PROSTRADOS</strong> (Teste de Potência para resistir, mas –1 no teste para cada chacoelho adicional acima de 3).</p><h3>Vulnerabilidades</h3><p>Chacoelhos têm medo particular de quaisquer criaturas ou bichos voadores, sendo presas naturais de skrarudas, abutrozes e gaviões-espinho.</p><h3>Combate</h3><p>Chacoelhos batem os pés no chão com tanta força que desequilibram seus inimigos. A partir daí, lançam-se com os pés primeiro contra seus inimigos e mordem com incisivos afiados. Se for vantajoso, tentam desequilibrar seus inimigos repetidamente, preparando os ataques de outros chacoelhos.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Chacoelho",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/chacoelho.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "B"
+   ],
+   "page": 38
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!RBuEAKYDQ17Kwrbo"
+}

@@ -1,0 +1,81 @@
+{
+ "_id": "jE5JVD0gpmIw5tdi",
+ "name": "Gargabesta",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gargabesta.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 3,
+  "attack": 3,
+  "block": 3,
+  "class": "champion",
+  "courage": {
+   "max": 52,
+   "value": 52
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 8–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 81</em></p><p>Poucos foram os aventureiros que vislumbraram uma gargabesta na natureza e sobreviveram. Esses gigantescos seres de destruição, de dentes serrados e múltiplos olhos, são considerados lendas e algumas das criaturas mais perigosas de Eem. Pouquíssimas já emergiram para a superfície das Terras Cacas, sendo a grande maioria dos encontros nas Subterras durante escavações, ou na vasta e inexplorada Selva Fungal.</p><p><strong>Nomes: </strong>Pé-trovejante, Abalador, A Mãe do Vácuo, Guardião do Abismo</p><h3>Habilidades</h3><p><strong class=\"ability\">Oito Olhos</strong> Ataques nunca ganham Vantagem contra uma gargabesta.</p><p><strong class=\"ability\">Trator</strong> Imune a armas contundentes. Pode usar até 3 Ações (1 por faixa de distância) para passar como um trator por uma área inteira, fazendo um ataque contra todos os alvos em Curta, Média e Longa distância. A gargabesta destrói completamente estruturas e objetos em seu caminho, incluindo árvores, edifícios e rochas.</p><p><strong class=\"ability\">Devorar</strong> Em um Acerto Crítico, um alvo fica <strong>ENGOLFADO</strong> em sua boca e sofre 1d6 de <strong>PAVOR CONTÍNUO</strong> até escapar.</p><h3>Vulnerabilidades</h3><p>Armas de #[feitura estelar] causam +3 de Pavor contra gargabestas. Os bichos são extremamente agressivos, o que pode ser usado contra eles nas circunstâncias certas.</p><h3>Combate</h3><p>Gargabestas são bestas hostis e destemidas que tentam destruir qualquer um que encontrem. Protegidas por resistentes armaduras de placas, elas passam como um trator pela paisagem, derrubando árvores, esmagando rochas e devorando tudo o que é vivo. São como um touro selvagem, atacando qualquer um à vista.</p><h3>Manufatura</h3><p><strong>Armadura de Placas de Gargabesta </strong>(Manufaturar ) Componentes: Placas de Armadura de Gargabesta + 15 Materiais. Efeito: Armadura Pesada que concede +3 de Bloqueio; uma vez por sessão, ganhe Vantagem em um Teste de Intimidação.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo"
+  ],
+  "level": 8,
+  "parley": "1 (D)",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Gargabesta",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gargabesta.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "8–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 81
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!jE5JVD0gpmIw5tdi"
+}

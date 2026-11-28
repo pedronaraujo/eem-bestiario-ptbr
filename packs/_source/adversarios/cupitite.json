@@ -1,0 +1,82 @@
+{
+ "_id": "fhhL95PccaC1yxa5",
+ "name": "Cupitite",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/cupitite.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 47</em></p><p>Insetoides pontiagudos, escondendo-se à vista como estalagmites e estalactites comuns. Cupitites ficam à espreita antes de saltar para pegar presas desavisadas de surpresa. Eles se parecem tanto com formações rochosas que orques das cavernas e outros habitantes das Subterras frequentemente constroem capacetes de suas carapaças para se camuflar.</p><p><strong>Nomes:</strong> Dente-pinça, Inseto-lança, Craggle, Espigão</p><h3>Habilidades</h3><p><strong class=\"ability\">Emboscada Pontiaguda</strong> Cupitites só são descobertos com um Teste de Busca. A primeira fase de um Conflito com cupitites é Combate, seguido de Domar, Improvisar e Fugir. Cupitites Atacam primeiro com Vantagem na primeira rodada.</p><p><strong class=\"ability\">Empalar</strong> Em um Acerto Crítico, o Pavor ignora Bloqueio e o alvo fica <strong>SANGRANDO</strong>.</p><h3>Vulnerabilidades</h3><p>Cupitites sofrem o dobro de Pavor de armas contundentes e explosivos.</p><h3>Combate</h3><p>Cupitites são predadores de emboscada que saltam sobre a presa de baixo e de cima. Seu primeiro ataque é frequentemente o mais devastador, mas eles continuam a se lançar de forma imprudente em qualquer um à sua frente. Cupitites só se importam em saciar sua fome e nunca fogem para salvar suas vidas.</p><h3>Manufatura</h3><p><strong>Capacete de Cupitite </strong>(Manufaturar ) Componentes: Carapaça de Cupitite + 10 Materiais. Efeito: Ganha Vantagem em Testes de Furtividade em terreno rochoso.</p><p><img src=\"modules/eem-bestiario-ptbr/assets/art/cupitite-2.webp\" /></p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Cupitite",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/cupitite.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 47
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!fhhL95PccaC1yxa5"
+}

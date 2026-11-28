@@ -1,0 +1,82 @@
+{
+ "_id": "laR6x80fm2ppd2gM",
+ "name": "Abutroz",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/abutroz.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 3–8 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 11</em></p><p>Abutres predadores enormes de duas cabeças que circulam terras áridas como a morte alada. São conhecidos por seu potente ácido projetado, que vomitam sobre a presa para iniciar o processo de digestão precocemente. Os pescoços emborrachados de abutrozes são tão flexíveis e seus olhos tão afiados que podem avistar presas a quilômetros de distância, nunca sendo pegos desprevenidos.</p><p><strong>Nomes:</strong> Duagar, Splintra, Hork e Harro, Os Gêmeos da Peste</p><h3>Habilidades</h3><p><strong class=\"ability\">Quatro Olhos Afiados</strong> Personagens não podem se esgueirar ou se esconder de abutrozes.</p><p><strong class=\"ability\">Encrenca em Dobro</strong> Abutrozes podem usar uma Ação para fazer dois Ataques.</p><p><strong class=\"ability\">Bile Vil</strong> Uma vez por rodada, pode fazer um Ataque à distância ou corpo a corpo de Bile Vil. Em um Acerto 9+, um dos itens <em>Mundanos</em> ou <em>Magníficos</em> do alvo é destruído.</p><h3>Vulnerabilidades</h3><p>Bicarbonato de sódio deixa abutrozes <strong>ATORDOADOS</strong>. As duas cabeças de um abutroz podem ser enganadas para se mover em direções diferentes se uma for atraída por algo tentador, como carne saborosa.</p><h3>Combate</h3><p>Abutrozes avistam suas presas de distâncias extremas e lançam jatos de vômito ácido. Preferem permanecer no ar se puderem, pois em duas patas são desajeitados e lentos. Como necrófagos naturais, atacam primeiro personagens feridos ou <em>Pequenos</em>.</p><h3>Manufatura</h3><p><strong>Ultra-Ácido </strong>(Alquimia) Componentes: Vesícula Biliar de Abutroz + <strong>TREPADEIRA PODRE</strong>. Efeito: Destrói qualquer item ou objeto (exceto uma <em>Relíquia</em>) em 1d6 rodadas.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo",
+   "Voador"
+  ],
+  "level": 3,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Abutroz",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/abutroz.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–8",
+   "classes": [
+    "B"
+   ],
+   "page": 11
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!laR6x80fm2ppd2gM"
+}

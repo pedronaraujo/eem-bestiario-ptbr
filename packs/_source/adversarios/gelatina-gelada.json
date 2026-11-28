@@ -1,0 +1,79 @@
+{
+ "_id": "Lb1k5USclbvfE8EI",
+ "name": "Gelatina Gelada",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gelatina-gelada.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 83</em></p><p>Rastejantes de água salgada que se congregam em grandes números, alterando a temperatura da água ao redor com tanta intensidade que suas presas ficam rígidas de hipotermia. Nesse ponto, as gelatinas entram em frenesi de fome, ficando tão agitadas que às vezes devoram umas às outras.</p><h3>Habilidades</h3><p><strong class=\"ability\">Enxame Glacial</strong> Gelatinas geladas reduzem a temperatura das águas a níveis congelantes. A cada rodada, alvos em Curta e Média distância devem fazer um Teste de Vitalidade. Na primeira Falha, ficam <strong>LENTOS</strong>; na segunda Falha, ficam <strong>ENFRAQUECIDOS</strong>; na terceira Falha, ficam <strong>PARALISADOS</strong>.</p><h3>Vulnerabilidades</h3><p>Gelatinas geladas temem água quente e calor intenso, e encolhem em pequenas bolas inertes para se proteger.</p><h3>Manufatura</h3><p><strong>Donuts de Gelatina Gelada </strong>(Culinária ) Componentes: Gelatina de Gelatina Gelada. Efeito: Suporta frio extremo por um dia e ganha +5 de Bloqueio contra Pavor de frio por 1 hora.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio",
+   "Aquático"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Gelatina Gelada",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gelatina-gelada.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 83
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Lb1k5USclbvfE8EI"
+}

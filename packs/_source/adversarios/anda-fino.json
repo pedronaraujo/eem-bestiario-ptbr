@@ -1,0 +1,81 @@
+{
+ "_id": "qyuB8oCJWkGuOW1w",
+ "name": "Anda-fino",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/anda-fino.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 14</em></p><p>Gnomos os chamam de “árvores sorridentes” devido a seus rostos calorosos e expressivos e sua estatura alta e esbelta. Essas criaturas errantes da floresta são raras, mas deixam pistas de seu paradeiro ao deixar cair bolotas especiais de suas cabeças com chifres. Um viajante teria sorte em encontrar uma trilha de bolotas de anda-fino que leva a uma reunião das criaturas, onde contam contos de fadas e novidades das florestas, em meio a um coro de risos cantantes.</p><p><strong>Nomes:</strong> Andarilho-longe, Árvore-tilintante, Raio-veloz, Narigudo</p><h3>Habilidades</h3><p><strong class=\"ability\">Bolotas Mágicas</strong> Anda-finos cultivam bolotas especiais em seus chifres ramificados, que usam para arremessar em alvos. Role 1d4 para o efeito:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Petrificar. </strong>Em um Acerto 9+, o alvo se transforma em pedra, ficando <strong>PARALISADO</strong> por 1d4 rodadas.</td></tr><tr><td><strong>2</strong></td><td><strong>Nuvem de Pólen. </strong>Em um Acerto 6+, o alvo e qualquer um em Curta distância dele ficam <strong>LENTOS</strong> em uma nuvem de pólen verde.</td></tr><tr><td><strong>3</strong></td><td><strong>Clarão. </strong>Em um Acerto 9+, o alvo e qualquer um em Curta distância dele ficam <strong>CEGOS</strong>.</td></tr><tr><td><strong>4</strong></td><td><strong>Trovão.</strong> Num Acerto 6+, o alvo e qualquer um em Curta distância a ele são Atingidos também e derrubados, ficando <strong>PROSTRADOS</strong>.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Anda-finos têm corpos finos e são desajeitados em uma luta. Machados e fogo causam o dobro de Pavor contra eles.</p><h3>Social</h3><p>Anda-finos são criaturas alegres e pacíficas. Não gostam de nada mais do que subir em copas de árvores e conversar com pássaros e esquilos, andar pelas florestas em longas caminhadas sinuosas e, claro, reunir-se com seus semelhantes para contar histórias. São cheios de histórias e rumores e ficam felizes em Negociar. No entanto, como muitas outras criaturas nas Terras Cacas, anda-finos se cansaram da Era das Masmorras e podem atacar exploradores por ofensas percebidas.</p><h3>Combate</h3><p>Anda-finos gostam de permanecer à distância, nos galhos das árvores, onde arremessam suas bolotas mágicas contra inimigos. Fazem qualquer coisa para importunar ou incapacitar seus oponentes, em vez de matar.</p><h3>Derrota</h3><p>Se cercados, anda-finos se rendem. Trocam informações para poupar suas vidas; mas como criaturas bondosas, prefeririam morrer a ajudar caprichos nefastos.</p><h3>Vitória</h3><p>Anda-finos não tomam prisioneiros nem desejam saques. Expulsam desordeiros e os repreendem alegremente por fazerem o mal. Esteja avisado, anda-finos espalharão a palavra da má reputação de seus inimigos por toda a floresta.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Anda-fino",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/anda-fino.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "B"
+   ],
+   "page": 14
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!qyuB8oCJWkGuOW1w"
+}

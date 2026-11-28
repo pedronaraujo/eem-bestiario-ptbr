@@ -1,0 +1,82 @@
+{
+ "_id": "POzTMQn6tMnWhcwd",
+ "name": "Anelfo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/anelfo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "champion",
+  "courage": {
+   "max": 33,
+   "value": 33
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 15</em></p><p>A lenda conta que uma estrela cadente atingiu as Terras de Eem há muito tempo, estilhaçando-se em um milhão de milhões de feixes de luz cintilante. Dessa estrela caída, os feixes de luz carregaram os misteriosos Estelares como carruagens, e dos Estelares veio a magia. Os anelfos foram os primeiros a herdar essa magia, e diz-se que presentearam o povo de Eem com a feitiçaria. Mas isso teve um grande custo, e pouco mais se sabe sobre essa história, exceto pelos mais sábios mestres do saber. Hoje, anelfos vagam aqui e ali — como criaturas das Subterras, pálidas e de olhos soturnos, desconhecidas por quase todos os povos. O tempo roubou o conhecimento de seu passado da maioria deles, e eles não suportam vislumbrar a luz do dia. Embora pareçam frágeis e esbeltos, anelfos são seres poderosos, gentis, mas terríveis se contrariados.</p><p><strong>Nomes: </strong>Bim, Wysh, Eeza, Pathwan</p><h3>Habilidades</h3><p><strong class=\"ability\">Magia Antiga</strong> Escolha ou role três feitiços da tabela de Feitiços (pág. 192). No entanto, lançar um feitiço causa 1d4 de Pavor ao anelfo.</p><h3>Vulnerabilidades</h3><p>Anelfos não suportam o sol e têm –1 em todas as Estatísticas durante o dia.</p><h3>Social</h3><p>Anelfos são criaturas raras e sábias, apesar de quase nunca interagirem com outros. Falam em enigmas e têm uma cadência espaçada e etérea em suas conversas. Esmagadoramente, suas palavras são tingidas por uma tristeza melancólica que não conseguem explicar, e frequentemente entram em filosofias existenciais. São geralmente pacíficos, mas desconfiam do poder mágico utilizado por aqueles que são imprudentes ou malignos.</p><h3>Combate</h3><p>Anelfos são muito hábeis em sortilégios. No entanto, o tempo desbotou seus dons, que raramente usam, pois isso os drena de vida. Eles também são incapazes de aproveitar tal poder a menos que confrontados com uma situação terrível. Anelfos lutam principalmente atrapalhando e importunando seus inimigos para que possam escapar, em vez de causar dano direto a eles. Mas se confrontados com perigo mortal, eles liberam grande poder.</p><h3>Derrota</h3><p>Se Derrotados, ficam desanimados, não querendo nada além de se esgueirar para a escuridão com seus pensamentos. Se mortos, anelfos desaparecem no ar. Alguns dizem que sua essência mágica retorna às estrelas, ou que simplesmente deixam de existir após persistirem como eram por tempo demais.</p><h3>Vitória</h3><p>Se possível, anelfos tentam fazer um inimigo ver os próprios erros através de um sermão obscuro. Lendas dizem que anelfos, se assim escolherem, podem mandar criaturas particularmente teimosas para fora da existência, ou bani-las para um local a cerca de 150 quilômetros de distância.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo",
+   "Sortilegista"
+  ],
+  "level": 5,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Anelfo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/anelfo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 15
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!POzTMQn6tMnWhcwd"
+}

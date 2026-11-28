@@ -1,0 +1,82 @@
+{
+ "_id": "aPWH4Up6ifXXwQdC",
+ "name": "Guarda",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/guarda.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 95</em></p><p>Uma visão comum em cidades e vilas, guardas são contratados pela autoridade local para manter a ordem e proteger o povo de feras e bandidos — sem falar em lidar com a malandragem local. Os guardas são recrutados entre os próprios moradores da cidade e não costumam ser guerreiros profissionais, a menos que estejam em um assentamento maior ou área metropolitana como o Condado Pulguento.</p><p><strong>Nomes: </strong>João, Eugênio, Peçanha, Márcio</p><h3>Habilidades</h3><p><strong class=\"ability\">Prender</strong> Pode prender um alvo em Curta distância amarrando-o com algemas (Teste de Potência para resistir às algemas com –1 de penalidade para cada guarda adicional ajudando na prisão). Em um 5–, o alvo fica algemado e detido.</p><p><strong class=\"ability\">Soar o Alarme</strong> Quando guardas determinam que as coisas não estão saindo a seu favor, eles chamam reforços. Uma vez por Combate, há uma chance de 3 em 6 de que 1d6 Capangas Guardas cheguem em 2 rodadas.</p><h3>Social</h3><p>Guardas são moradores comuns e vizinhos, e geralmente têm familiaridade com os moradores de sua jurisdição e os tratam pelo primeiro nome (quer queiram, quer não). Como em qualquer posição de poder, alguns guardas são nobres e justos, enquanto outros são corruptos, cruéis e suscetíveis a suborno. Em qualquer caso, a maioria dos guardas depende de força e intimidação por padrão, e geralmente trabalha em pares ou grupos se houver um grande evento ou autoridade envolvida.</p><h3>Combate</h3><p>Guardas são de natureza defensiva, provavelmente armados com lanças e escudos ou clavas curtas. Raramente usam armaduras, com exceção de tabardos que marcam sua afiliação e talvez um elmo. Eles trabalham juntos para subjugar inimigos e levá-los para interrogatório e julgamento. Se estiverem em apuros, tentarão soprar um apito ou soar um alarme para chamar reforços. Guardas adoram uma boa perseguição e saem atrás de ladrões e malandros até ficarem ofegantes.</p><h3>Derrota</h3><p>A maioria dos guardas não é bem paga e não vai arriscar o pescoço a menos que haja um motivo muito bom. Guardas se rendem ou buscam ajuda soando um alarme quando Derrotados, se possível. Agredir guardas tem repercussões, como recompensas, rancores ou mandados de prisão, dependendo das circunstâncias.</p><h3>Vitória</h3><p>Guardas prendem seus inimigos Derrotados e os arrastam para a cadeia ou similar. Uma vez capturados, prisioneiros aguardam a decisão de seu empregador. Para infrações menores, talvez uma multa seja aplicada — caso contrário, é hora de planejar uma fuga da prisão!</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Guarda",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/guarda.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 95
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!aPWH4Up6ifXXwQdC"
+}
