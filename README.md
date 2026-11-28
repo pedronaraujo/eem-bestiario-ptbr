@@ -41,3 +41,6 @@ Os dados editáveis estão em `packs/_source/` (JSON). Depois de editar:
 cd tools && npm install && npm run packs
 ```
 `tools/extracao/` tem os scripts que leram o PDF (PyMuPDF) e geraram os JSON e as artes; eles precisam do PDF localmente, que **não** fica no repositório.
+
+### Alternativa: compêndios de mundo pelo navegador
+`tools/instalar-no-mundo.cjs` (Playwright) entra no mundo como GM, envia as artes para `Data/eem-bestiario-ptbr/` e cria os compêndios de mundo `world.bestiario-adversarios` e `world.bestiario-tabelas`. Foi assim que o bestiário foi instalado no mundo `land-of-eem` em 2026-11-28. Nesse modo a API do módulo não existe; use os compêndios diretamente.
