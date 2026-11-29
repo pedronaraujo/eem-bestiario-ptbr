@@ -1,0 +1,82 @@
+{
+ "_id": "HmQZFYLxDzrwQuOm",
+ "name": "Era-Tigre",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/era-tigre.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 3–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 60</em></p><p>A maioria acredita que esses raros felinos predadores foram extintos nas Terras de Eem. Na época anterior à Era das Masmorras, antes dos magnatas derrubarem as florestas de Brisbee, Huxweald e a Mata do Sabiá, essas nobres bestas eram chamadas de Tigres da Mata do Sabiá e eram os inimigos naturais dos terríveis weorgs da região. Mas agora há poucos tigres dispersos, e os weorgs correm soltos na Já Foiresta. Ao longo de muitos anos, os tigres se adaptaram à nova paisagem árida, rondando furtivamente em fragas rochosas e em minas antigas e cavernas sob sua terra ancestral.</p><p><strong>Nomes:</strong> Arranhão, Garra-ira, Sombra, Rastreador-veloz</p><h3>Habilidades</h3><p><strong class=\"ability\">Velocidade Inigualável</strong> Sempre ataca primeiro em uma rodada de Combate.</p><p><strong class=\"ability\">Bote</strong> Pode investir e atacar um alvo em Média ou Longa distância com Vantagem. Em um Acerto 9+, o alvo é derrubado, ficando <strong>PROSTRADO</strong>. Em um Acerto Crítico, o alvo fica <strong>FERIDO</strong>.</p><p><strong class=\"ability\">Golpe de Garra</strong> Uma vez por Combate, pode atacar 1d4 alvos em Curta distância.</p><h3>Vulnerabilidades</h3><p>Eram-tigres esqueceram suas raízes florestais e se sua presa correr para uma área arborizada, vão embora. Eram-tigres também temem muito a maquinaria de industrialistas de masmorra com suas perfuratrizes e serras automáticas.</p><h3>Combate</h3><p>Eram-tigres são predadores de emboscada, terríveis e astutos. Saltam sobre presas desavisadas e agem mais rápido que qualquer outra criatura. Tendem a mirar em goblins, pantaneiros, boblins, pantalões e muçaros em detrimento de outros, devido à sua associação com a Era das Masmorras. Eram-tigres fogem se reduzidos a um terço de sua Coragem, mas são conhecidos por perseguir silenciosamente a presa mesmo após um encontro inicial fracassado.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo"
+  ],
+  "level": 3,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Era-Tigre",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/era-tigre.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 60
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!HmQZFYLxDzrwQuOm"
+}

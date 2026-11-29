@@ -1,0 +1,82 @@
+{
+ "_id": "AXlOkdpUXZGX2cA0",
+ "name": "Hipogrofo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/hipogrofo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 1,
+  "class": "champion",
+  "courage": {
+   "max": 7,
+   "value": 7
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 99</em></p><p>Onívoros brutais que protegem ferozmente seus territórios: rios e lagos. Eles ostentam pelagens lanudas e grandes presas quadradas. Minúsculas asinhas emplumadas que brotam de suas costas permitem que voem em rajadas muito curtas e atinjam velocidades impressionantes, essencialmente fazendo de um hipogrofo um aríete vivo e veloz.</p><p><strong>Nomes: </strong>Rumtog, Woshta, Rusk, Grumbell</p><h3>Habilidades</h3><p><strong class=\"ability\">Irrefreável</strong> Pode investir e atacar um alvo em Média distância. Em um Acerto 6+, o alvo fica <strong>ATORDOADO</strong> e <strong>PROSTRADO</strong>. Veículos e barcos pequenos Atingidos por um hipogrofo viram.</p><p><strong class=\"ability\">Esmagar</strong> Uma vez por Combate, pode voar verticalmente e deixar seu peso cair sobre um alvo. Em um Acerto 6+, o alvo fica <strong>ENRE-DADO</strong> e sofre 1d6 de <strong>PAVOR CONTÍNUO</strong>.</p><h3>Vulnerabilidades</h3><p>Se um inimigo se acovardar numa clara demonstração de rendição ou derrota, hipogrofos param de atacar e aguardam o inimigo sair lentamente de seu território.</p><h3>Combate</h3><p>Hipogrofos investem e pisoteiam tudo em seu caminho, estilhaçando barcos fluviais como brinquedos e vagões como palitos de dente. Fazem tudo em seu poder para proteger seu território e manada e nunca recuam até o inimigo se retirar. Contra inimigos que consideram extremamente perigosos, usam suas asas para largar todo seu peso esmagador.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Hipogrofo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/hipogrofo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cm"
+   ],
+   "page": 99
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!AXlOkdpUXZGX2cA0"
+}

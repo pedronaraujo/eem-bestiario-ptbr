@@ -1,0 +1,83 @@
+{
+ "_id": "RjZua9yoIVH05iSU",
+ "name": "Dratche",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/dratche.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 54</em></p><p>Nômades reptilianos do deserto de Muçara que vivem em grupos chamados “manadas”. São seres grandes e musculosos, com peles resistentes e caudas poderosas, que valorizam astúcia, coragem e a emoção da caça. Na verdade, suas manadas são compostas de caçadores guerreiros cujo propósito na vida é desafiar a si mesmos e adquirir grandes troféus. Entre os caçadores guerreiros há uma seita chamada Draad, que adere a um código mortal que leva suas habilidades de caça ao extremo. Membros da Draad viajam pelos reinos sozinhos, competindo para encontrar e matar as presas mais perigosas e levar troféus, ou perecer tentando.</p><p><strong>Nomes: </strong>Grull, Zeenah, Axel, Lurza</p><h3>Habilidades</h3><p><strong class=\"ability\">Alvo Marcado</strong> Uma vez a cada Combate, pode escolher um alvo. Pelo resto do Combate, o dratche ganha Vantagem em Ataques contra o alvo.</p><p><strong class=\"ability\">Couro Resistente</strong> Uma vez a cada 2 rodadas, pode sofrer metade do Pavor de um ataque.</p><h3>Social</h3><p>Muitos dratches são seres sérios e severos que respeitam força e astúcia igualmente. Eles detestam criaturas fracas que não são autossuficientes, e são conhecidos por zombar e intimidar abertamente camponeses e trabalhadores assalariados por “labutar sem sentido”. Eles prezam por perseverança e sobrevivência, então quando não vivem em manadas, viajam sozinhos ou em pequenos grupos de caça compostos por aliados de longa data e confiança. Dratches são extremamente competitivos e raramente recusam uma chance de apostar ou jogar. Mas cuidado — a maioria é de maus perdedores.</p><h3>Combate</h3><p>Dratches usam uma variedade de armamentos adequados para caça: machados, lanças, redes, arcos, bestas e até as ocasionais boleadeiras giratórias para fazer suas presas ou inimigos tropeçarem. Preferem emboscar e atacar primeiro, marcando seu alvo — frequentemente Cavaleiros Errantes e Gnomos — e atacando implacavelmente até subjugar sua caça.</p><h3>Derrota</h3><p>Dratches são razoáveis, aceitando a derrota quando respeitam seus inimigos. Mas os mais orgulhosos se recusam a ser capturados, acreditando que a morte é um desfecho honroso. Isso, no entanto, é praticado apenas pelos mais devotos de sua cultura. Dratches carregam 1d6 Componentes Animais aleatórios consigo.</p><h3>Vitória</h3><p>Dratches levam troféus de todos os tipos. Talvez uma herança de família ou a espada de um oponente digno. Eles raramente matam a menos que mortalmente ameaçados, preferindo em vez disso incutir um ódio profundo em seus inimigos que levará a confrontos futuros.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Dratche",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/dratche.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 54
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!RjZua9yoIVH05iSU"
+}

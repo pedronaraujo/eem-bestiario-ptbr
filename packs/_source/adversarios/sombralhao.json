@@ -1,0 +1,78 @@
+{
+ "_id": "kh8s4DZNJqY6hlDy",
+ "name": "Sombralhão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/sombralhao.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 168</em></p><p>Coisas dignas de pesadelos, contadas em histórias para crianças pantaneiras em noites tempestuosas. Sombralhões são rastejantes traiçoeiros que assombram os passos de viajantes desafortunados, esperando o momento oportuno para roubar suas sombras. Vítimas descobrem que, sem sombras, suas vidas se encurtam fora do normal e sua sorte desaparece. Acredita--se que sejam seres feéricos malignos das escuras Subterras, que só vêm à superfície para causar caos e infortúnio. Também há rumores de que sombralhões servem a lordes nefastos das Subterras como espiões. Afinal, quem suspeitaria de uma sombra?</p><h3>Habilidades</h3><p><strong class=\"ability\">Sugar Sombra</strong> Em um Acerto 9+, o alvo perde um Ponto de Missão.</p><p><strong class=\"ability\">Roubar Sombra</strong> Em um Acerto Crítico, o alvo deve fazer um Teste de Brio. Em um 5–, fica <strong>AMALDIÇOADO</strong> a perder sua sombra, sofrendo –1 de Tino. E há uma chance de 1 em 6 de o alvo sofrer Desvantagem em qualquer Teste.</p><h3>Vulnerabilidades</h3><p>Sombralhões têm medo de luz. Se sua sombra desaparecer na luz, eles perecem. Por essa razão, nunca se revelam em plena luz do dia sem cobertura, preferindo ambientes urbanos sombrios.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Sombralhão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/sombralhao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 168
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!kh8s4DZNJqY6hlDy"
+}

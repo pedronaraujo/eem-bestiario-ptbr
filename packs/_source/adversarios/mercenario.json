@@ -1,0 +1,83 @@
+{
+ "_id": "laSAgkRjIVWrZXYP",
+ "name": "Mercenário",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/mercenario.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 126</em></p><p>Combatentes durões de habilidade variada, vendendo suas espadas para senhores da guerra, chefões do crime, magnatas e governos locais, geralmente para proteger ou destruir ativos e pessoas importantes. Mercenários vêm de todos os lugares, e são frequentemente ex-soldados ou guerreiros solitários procurando ganhar dinheiro com sua proeza marcial.</p><p><strong>Nomes:</strong> Karn, Rikerd, Heleth, Dorla</p><h3>Habilidades</h3><p><strong class=\"ability\">Golpe Oportuno</strong> Uma vez por Combate, pode Atacar com Vantagem.</p><p><strong class=\"ability\">Calejado (B, Cm)</strong> Uma vez a cada 2 rodadas, pode sofrer metade do Pavor de um ataque.</p><p><strong class=\"ability\">Golpe Varredor (Cm)</strong> Uma vez por Combate, pode atacar 1d4+1 alvos em Curta distância.</p><h3>Vulnerabilidades</h3><p>Mercenários Capangas e Brutos geralmente não são pagos o suficiente para lutar até a morte e sofrem Desvantagem em Testes de Brio.</p><h3>Social</h3><p>Mercenários são indivíduos durões e cansados do mundo que já viram de tudo. Lutam pelo maior pagador, e assim frequentemente trabalham para mafiosos, barões dos rios e magnatas, mas qualquer um com dinheiro suficiente pode garantir seus serviços. Os menos escrupulosos são conhecidos por trocar de lado se receberem uma contraoferta maior. Outros consideram contratos um juramento de honra.</p><h3>Combate</h3><p>Mercenários usam todos os tipos de armas, corpo a corpo e à distância. Como guerreiros profissionais, são hábeis em identificar a maior ameaça e focar sua atenção para eliminá-la. Mas grupos de mercenários nem sempre estão acostumados a trabalhar em equipe, especialmente se são mal pagos. Isso pode resultar em falta de eficiência no campo de batalha, conflito entre mercenários e até dispersão ao primeiro sinal de derrota.</p><h3>Derrota</h3><p>Mercenários não estão dispostos a jogar fora suas vidas. Mas quanto maior o pagamento, maiores os riscos que assumirão.</p><h3>Vitória</h3><p>Seja qual for a missão do mercenário, ele a executa e segue em frente. Um mercenário pode receber ordens para fazer prisioneiros ou não deixar testemunhas. Como sempre, uma contraoferta generosa pode ajudar muito a evitar um fim rápido.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Qualquer Número"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Mercenário",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/mercenario.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 126
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!laSAgkRjIVWrZXYP"
+}

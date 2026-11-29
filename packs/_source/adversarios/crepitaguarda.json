@@ -1,0 +1,83 @@
+{
+ "_id": "Nsl9huHdUo8sI8Kx",
+ "name": "Crepitaguarda",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/crepitaguarda.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 44</em></p><p>Um avanço na tecnologia de crepita de Muçara, crepitaguardas são guerreiros mecânicos programados e construídos para defender locais importantes por toda Eem. Por serem caros e complexos, poucos fora das grandes corporações, magnatas industrialistas e dos próprios muçaros podem manter um crepitaguarda. Armados com uma variedade de armas e defesas, crepitaguardas são a segurança perfeita.</p><p><strong>Nomes:</strong> Unidade 6, SG-40, Arcano-5000, Robô 99</p><h3>Habilidades</h3><p><strong class=\"ability\">Armamentos</strong> Modelos Capanga e Bruto padrão rolam 2d8, enquanto Campeões rolam 3d8.</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Autoescudo.</strong> Duas vezes por Combate, pode Bloquear 1d6 de Pavor.</td></tr><tr><td><strong>2</strong></td><td><strong>Lança-Chamas. </strong>Uma vez por rodada, pode atacar todos os alvos em Curta ou Média distância. Em um Acerto 6+, o alvo fica <strong>QUEIMANDO</strong>.</td></tr><tr><td><strong>3</strong></td><td><strong>Serra Circular. </strong>Em um Acerto Crítico, a armadura ou arma do alvo quebra.</td></tr><tr><td><strong>4</strong></td><td><strong>Machado Magnífico. </strong>Empunha um machado <em>Magnífico</em> #[aparar].</td></tr><tr><td><strong>5</strong></td><td><strong>Chassi Reforçado.</strong> Ganha +2 em Bloqueio.</td></tr><tr><td><strong>6</strong></td><td><strong>Lançador de Rede. </strong>Duas vezes por Combate, pode fazer um Ataque de Lançador de Rede. Em um Acerto 6+, o alvo fica <strong>ENREDADO</strong>.</td></tr><tr><td><strong>7</strong></td><td><strong>Bacamarte. </strong>Uma vez por rodada, pode fazer um Ataque de Bacamarte. Em um Acerto Crítico, o alvo fica <strong>FERIDO</strong>.</td></tr><tr><td><strong>8</strong></td><td><strong>Juntas de Mola.</strong> 3 Ações a cada rodada.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Como qualquer outro dispositivo, com a oportunidade certa e conhecimento, o Rolo de Ordens de um crepitaguarda pode ser reescrito.</p><h3>Social</h3><p>A maioria dos crepitaguardas carece de muita personalidade fora do que foi programado em seus cérebros de engrenagem. Frequentemente falham em entender humor e levam tudo extremamente ao pé da letra. Eles têm, no entanto, um compartimento trancado em seus torsos que contém seu Rolo de Ordens — uma fita perfurada de comandos e algoritmos que detalham suas ordens, deveres e nível de letalidade. Quase nunca vacilam em seguir sua programação, mas isso não quer dizer que não possam ser enganados. Há casos extremamente raros em que um crepitaguarda se torna rebelde, desenvolvendo uma personalidade fora de sua programação.</p><h3>Combate</h3><p>Crepitaguardas, dependendo do modelo e fabricação, têm uma variedade de armamentos para se defender e eliminar o perigo. Equipes de crepitaguardas são programadas para trabalhar em unidades coordenadas, marchando para frente e se movendo em uníssono como soldados bem treinados. Priorizam a defesa contra qualquer um que tenha violado a segurança.</p><h3>Derrota</h3><p>Crepitaguardas não se rendem. Uma vez Derrotados, eles zumbem e se despedaçam, deixando para trás uma pilha de maquinaria de corda triturada.</p><h3>Vitória</h3><p>Crepitaguardas fazem prisioneiros, alertam as autoridades e eliminam os intrusos, conforme sua programação dita.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Crepitaguarda",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/crepitaguarda.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 44
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Nsl9huHdUo8sI8Kx"
+}

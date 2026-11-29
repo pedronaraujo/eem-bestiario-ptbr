@@ -1,0 +1,83 @@
+{
+ "_id": "QCZt2GsILiVaAWaL",
+ "name": "Tubarão-ligre",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/tubarao-ligre.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 178</em></p><p>Um predador corpulento e listrado que vive no oceano, caçando nos mares profundos e ao longo de costas rochosas. Suas mandíbulas poderosas estão repletas de dentes afiados, e uma única mordida pode facilmente esmagar a armadura de placas mais resistente. Piratas e marinheiros detestam tubarões-ligre, conhecidos por seguir pequenos navios e depois virá-los para fazer um banquete fácil. Níades dos recifes, por outro lado, frequentemente adotam tubarões-ligre como animais de estimação e guarda.</p><p><strong>Nomes:</strong> Rasga-barco, Olho-branco, Pescador da Morte, O Capitão Envelhecido</p><h3>Habilidades</h3><p><strong class=\"ability\">Mandíbula de Ferro</strong> Pavor sempre ignora o Bloqueio. Em um Acerto 9+, a armadura, escudo ou arma do alvo quebra.</p><p><strong class=\"ability\">Perdição Circular</strong> Um <em>Grupo</em> de tubarões-ligre circula seus inimigos, impedindo personagens de fugir.</p><h3>Vulnerabilidades</h3><p>Tubarões-ligre têm olfato extremamente sensível. Um Ataque forte e direto (com Desvantagem) ao focinho de um tubarão-ligre o deixa <strong>PARALISADO</strong>.</p><h3>Combate</h3><p>Tubarões-ligre têm tendência a morder alvos brilhantes ou os que entram em pânico e se debatem. Quando caçam em grupos, circulam a presa, impedindo qualquer um de escapar. Uma vez que sentem cheiro de sangue na água, ficam frenéticos e implacáveis, nunca fugindo da batalha.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo",
+   "Aquático"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Tubarão-ligre",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/tubarao-ligre.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 178
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!QCZt2GsILiVaAWaL"
+}

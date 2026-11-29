@@ -1,0 +1,84 @@
+{
+ "_id": "zjYXN2ZoVzzyPfX7",
+ "name": "Fogo-fátuo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/fogo-fatuo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 77</em></p><p>Temidos como horrores assombrosos e reverenciados como divindades da natureza pelo povo do brejo de Eem, esses raros seres luminosos e brilhantes assombram pântanos e cursos d'água. Alguns dizem que são os espectros inquietos de pessoas afogadas, enquanto outros insistem que são espíritos da própria natureza. De qualquer forma, fogos-fátuos têm reputação de presságios estranhos: levar viajantes para fora do caminho, hipnotizá-los com luzes e, na pior das hipóteses, fazê-los se afogar.</p><p><strong>Nomes:</strong> Oona, Obar, Wys, Voon</p><h3>Habilidades</h3><p><strong class=\"ability\">Perdidos</strong> Personagens ficam Perdidos automaticamente ao encontrar um Fogo-Fátuo (veja as regras de Viagem no <em>Livro Básico</em>).</p><p><strong class=\"ability\">Fantasma</strong> Fogos-fátuos causam Pavor não físico que não pode ser Bloqueado por armadura. Eles sofrem metade do Pavor de armas não <em>Mágicas</em>.</p><p><strong class=\"ability\">Hipnotizar</strong> Uma vez por rodada, num Acerto 9+, o alvo fica <strong>ENFEITIÇADO</strong>. O fogo-fátuo quase sempre enfeitiça o alvo para entrar na água e se afogar (<strong>ENGOLFADO</strong>).</p><h3>Social</h3><p>Fogos-fátuos desejam causar caos e inspirar medo em quem entra em seu território. São conhecidos por vocalizar sussurros arrepiantes em sua própria língua. Em casos raros, um fogo--fátuo realmente fala com viajantes na Língua do Povo, mas suas palavras são enigmáticas e suas mentalidades completamente estranhas para o povo comum. Alguns acreditam que fogos-fátuos desejam vingança por seus destinos infelizes como pessoas afogadas ou contra pessoas que arruinaram o mundo natural.</p><h3>Combate</h3><p>Um fogo-fátuo não ataca fisicamente, mas em vez disso causa Pavor ao fazer definhar a esperança de suas vítimas. Tende a permanecer em um lugar, atraindo seus inimigos para posições comprometedoras, como no meio de um lago ou poça de lama.</p><h3>Derrota</h3><p>Se ameaçados com o extermínio, fogos-fátuos tentam fugir e são extremamente difíceis de capturar. Em casos muito raros, fogos-fátuos podem sentir culpa e remorso por importunar viajantes, oferecendo-se para levá-los de volta à estrada.</p><h3>Vitória</h3><p>Fogos-fátuos adoram o caos que criam, permanecendo para aguardar qualquer um que possa vir procurar as vítimas perdidas, então assombram o potencial salvador de bom grado.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo/Grupo",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Fogo-fátuo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/fogo-fatuo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 77
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!zjYXN2ZoVzzyPfX7"
+}

@@ -1,0 +1,81 @@
+{
+ "_id": "tJQaScD8cZdjB4di",
+ "name": "Aranha Tinteira Gigante",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/aranha-tinteira-gigante.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 4,
+  "attack": 2,
+  "block": 3,
+  "class": "champion",
+  "courage": {
+   "max": 33,
+   "value": 33
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 20</em></p><p>A aranha tinteira gigante (uma parente mais temível da espécie menor) nunca para de crescer conforme envelhece. Esses aracnídeos reclusos e temperamentais são ferozmente territoriais e detestam com toda a sua força masmorreiros e gentes da superfície que invadem seus lares cheios de teias.</p><p><strong>Nomes: </strong>Ilgath, Rookash, Thalnak, Vorkan</p><h3>Habilidades</h3><p><strong class=\"ability\">Armadilha de Teia</strong> O covil de uma aranha tinteira gigante é crivado de teias negras altamente pegajosas. Testes relacionados a movimento sofrem Desvantagem. Se um alvo rolar uma Falha Total em qualquer Teste ou Ataque, ele fica <strong>EN-REDADO</strong> na teia.</p><p><strong class=\"ability\">Mordida Paralisante</strong> Uma vez por rodada, pode fazer um Ataque de Mordida Paralisante. Em um Acerto 9+, o alvo fica <strong>ENVENENADO</strong> e <strong>PARALISADO</strong> e a aranha cura 1d6 de Coragem.</p><p><strong class=\"ability\">Jato de Teia</strong> Uma vez a cada 2 rodadas, pode fazer um Ataque de Jato de Teia, jorrando teias negras pegajosas de sua traseira. Em um Acerto 6+, todos os personagens em Curta e Média distância ficam <strong>ENREDADOS</strong>.</p><h3>Vulnerabilidades</h3><p>Armas de #[feitura estelar] causam +3 de Pavor contra aranhas tinteiras gigantes.</p><h3>Social</h3><p>Aranhas tinteiras gigantes não gostam de intrusos e têm vantagem em seus covis. Elas devem ser persuadidas ou enganadas para deixar aventureiros passarem por seu domínio. Em troca de um favor, frequentemente desejam que uma operação de masmorra vizinha, grupo intrometido ou rival seja sabotado ou destruído.</p><h3>Combate</h3><p>Aranhas tinteiras gigantes usam seu Jato de Teia para imobilizar seus inimigos. Qualquer um que sobra é atingido pelas múltiplas patas da criatura e sua mortal Mordida Paralisante. Mover-se pelo covil da aranha é perigoso por si só, mas a aranha não tem problemas. São surpreendentemente ágeis para seu tamanho e podem se espremer em espaços relativamente apertados.</p><h3>Derrota</h3><p>Aranhas tinteiras gigantes lutam até serem reduzidas a 10– de Coragem, ponto em que recuam e recolhem seu corpo massivo para dentro de uma fresta muito apertada além da extensão principal de sua estrutura de teias. Esse recuo pode durar meses, enquanto a aranha vive com medo, vergonha e raiva.</p><h3>Vitória</h3><p>Se tiverem conseguido capturar presas, aranhas tinteiras gigantes se contentam em deixar os retardatários fugirem. Elas envolvem suas vítimas em teias, suspendendo-as em uma grande teia onde ficam penduradas por dias enquanto as aranhas se alimentam à vontade.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo"
+  ],
+  "level": 5,
+  "parley": "2 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Aranha Tinteira Gigante",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/aranha-tinteira-gigante.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!tJQaScD8cZdjB4di"
+}

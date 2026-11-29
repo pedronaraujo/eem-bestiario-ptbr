@@ -1,0 +1,81 @@
+{
+ "_id": "b9cjiaezRet9hJ5C",
+ "name": "Corujaz",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/corujaz.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "goon",
+  "courage": {
+   "max": 1,
+   "value": 1
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1 · <strong>Classes</strong> Cp</p><p><em>Bestiário Vol. 1, pág. 42</em></p><p>Pequenas aves de rapina sem capacidade de voo e com bicos--navalha. À noite, se alimentam e coletam ossos, que usam para construir elaborados sistemas de túneis subterrâneos para proteger seus bandos. Corujazes são considerados de mau agouro por bogrílios e torugas por causa de sua obsessão por ossos. Kobolds, por outro lado, frequentemente desalojam corujazes de seus túneis para construir ali seus lares.</p><p><strong>Nomes:</strong> Bico-navalha, Bico-mau, Subasa, Bicada-de-lama</p><h3>Habilidades</h3><p><strong class=\"ability\">Arrastar</strong> Se um alvo for Atingido por 3 ou mais corujazes em uma rodada, ele deve fazer um Teste de Potência ou será arrastado para dentro do túnel dos corujazes e ficará <strong>ENGOLFADO</strong>.</p><p><strong class=\"ability\">Bando Aterrador</strong> Uma vez por Conflito, uma <em>Horda</em> de corujazes pode gritar para convocar mais 2d6 corujazes.</p><h3>Vulnerabilidades</h3><p>Corujazes têm aversão à luz e sofrem Desvantagem quando luz forte incide sobre eles.</p><h3>Combate</h3><p>Corujazes preferem atacar criaturas <em>Pequenas</em> para poder puxá-las mais facilmente para seus túneis. Eles enxameiam presas maiores, mas apenas se forem numerosos o bastante. Corujazes nunca lutam até a morte e fogem quando sua horda é reduzida à metade.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "0",
+  "type": "critter",
+  "skills": {
+   "mettle": -2
+  }
+ },
+ "prototypeToken": {
+  "name": "Corujaz",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/corujaz.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1",
+   "classes": [
+    "Cp"
+   ],
+   "page": 42
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!b9cjiaezRet9hJ5C"
+}

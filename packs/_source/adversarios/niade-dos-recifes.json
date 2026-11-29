@@ -1,0 +1,84 @@
+{
+ "_id": "U4Vqx6Ff4H6hS0cj",
+ "name": "Níade dos Recifes",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/niade-dos-recifes.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 136</em></p><p>Criaturas anfíbias que vivem principalmente em recifes de coral, assumem as várias cores de seu ambiente, frequentemente rosas, laranjas, amarelos, vermelhos e pretos. Historicamente, gente da terra vê níades dos recifes como saqueadoras e bandidas, embora certamente não seja sempre o caso; elas geralmente só vão ao litoral em busca de animais para caçar. Sua reputação vem dos clãs guerreiros do Recife de Sangue e do Recife de Ébano, que aterrorizam as costas.</p><p><strong>Nomes:</strong> Edra’Va, Geeza, Shama’Ko, Palo</p><h3>Habilidades</h3><p><strong class=\"ability\">Rede de Emaranhar</strong> Uma vez a cada 2 rodadas, pode fazer um Ataque à distância de Rede de Emaranhar. Num Acerto 6+, o alvo deve fazer um Teste de Agilidade:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–5</strong></td><td>O alvo fica <strong>ENREDADO</strong>.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo sofre Desvantagem na sua próxima Ação.</td></tr><tr><td><strong>9+</strong></td><td>O alvo desvia da rede.</td></tr></tbody></table><p><strong class=\"ability\">Arpão Impeditivo</strong> Uma vez por Combate, pode arremessar um arpão (pode reutilizar se o arpão for recuperado). Em um Acerto 9+, o alvo fica <strong>LENTO</strong> até que o arpão seja removido. Quando removido, o alvo deve fazer um Teste de Vitalidade ou fica <strong>SANGRANDO</strong>.</p><h3>Social</h3><p>Apenas os clãs mais hostis atacam à vista, mas há muitos clãs hostis. Níades dos recifes são frequentemente secas e mal-humoradas com gente da terra, mas algumas estão dispostas a fazer barganhas se isso as beneficiar. Geralmente desejam bugigangas e tesouros que não podem ser adquiridos no oceano, ou acesso a lugares aos quais são impedidas de ir.</p><h3>Combate</h3><p>Níades dos recifes arremessam arpões e redes à distância, e então se aproximam para cercar seus inimigos. Em Curta distância, atacam com espadas de coral e tridentes, enquanto outras carregam cativos enredados. Algumas níades de recife mantêm tubarões-ligre, enguias-relâmpago e caranguejos conquistadores treinados como capangas.</p><h3>Derrota</h3><p>Níades dos recifes não ficam por perto para sofrer derrota total, usando suas velocidades rápidas de nado para escapar facilmente de nadadores terrestres. Em terra, correm para a água. Níades que estão à mercê de outros barganham por suas vidas.</p><h3>Vitória</h3><p>Se estiverem no oceano, deixam os Derrotados se afogarem ou virarem comida de tubarão. Mas, se seus inimigos prometerem realizar algo para elas em terra (que elas não poderiam fazer sozinhas), níades podem aceitar o risco de serem enganadas.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Grupo/Horda",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Níade dos Recifes",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/niade-dos-recifes.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 136
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!U4Vqx6Ff4H6hS0cj"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "dfLBBvYsSJaSGT3c",
+ "name": "Unicórnio",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/unicornio.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 3,
+  "block": 0,
+  "class": "champion",
+  "courage": {
+   "max": 33,
+   "value": 33
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 180</em></p><p>Dizem que todos os unicórnios são originários da lendária Terra de Thalatos, que os jovens unicórnios deixam para embarcar em missões nobres por todas as Terras de Eem. Apenas unicórnios anciãos que se provaram através de feitos heroicos se consagram como guardiões de Eem. Orgulhosos, poderosos e justos, unicórnios são protetores firmes da natureza. Frequentemente agraciadas com títulos como Guardião, Vigia ou Buscador, essas criaturas majestosas inspiram esperança naqueles que amam a natureza e causam medo a todos que a prejudicariam.</p><p><strong>Nomes:</strong> Xorgana, Paldar, Randorn, Valoria</p><h3>Habilidades</h3><p><strong class=\"ability\">Coração Corajoso</strong> Unicórnios ganham +3 de Coragem por Nível. Por onde quer que vaguem, deixam rastros de flores em suas pegadas. Descansar perto das flores cura +2d6 de Coragem.</p><p><strong class=\"ability\">Olhar de Discernimento</strong> Unicórnios detectam todas as mentiras e meias-verdades. Uma vez por Conflito (ou fora de Conflito), pode forçar um alvo a dizer a verdade sem alterações.</p><p><strong class=\"ability\">Coice</strong> Pode fazer um Ataque de Coice. Em um Acerto 9+, o alvo é derrubado, ficando <strong>PROSTRADO</strong> e <strong>ATORDOADO</strong>.</p><p><strong class=\"ability\">Chifre de Luz Brilhante</strong> Uma vez a cada 2 rodadas, pode fazer um Ataque à distância contra um alvo em Curta, Média, Longa ou Remota distância. Este raio de relâmpago prismático causa 2d10 de Pavor.</p><h3>Social</h3><p>Unicórnios vagam pela terra como guardiões solitários. Raramente se mostram ou fazem contato com qualquer um que não sejam animais, plantas ou os mais nobres dos gnomos. Embora não sejam hostis, são conhecidos por serem firmes e estoicos, tendo pouca paciência para mesquinharia e engano. Desprezam industrialização, máquinas e mortos-vivos. No entanto, apenas os mais exagerados de sua espécie se recusam a Negociar ou afastar desafiadores.</p><h3>Combate</h3><p>Unicórnios defendem seu território com zelo heroico, explodindo os adversários mais perversos com seu poderoso chifre. Também atacam com seus cascos, chutando e dando coices com a força de um aríete. Embora tentem não mutilar os inimigos, unicórnios têm dificuldade em segurar golpes e controlar seu imenso poder.</p><h3>Derrota</h3><p>Unicórnios não encaram a derrota levianamente. Se a disputa foi justa e honesta, cedem ao vencedor com honra, mas lutam até o fim contra enganadores malignos e maliciosos.</p><h3>Vitória</h3><p>Unicórnios expulsam seus inimigos de suas terras, para que a palavra se espalhe como aviso a outros demônios.</p><h3>Manufatura</h3><p><strong>Poção de Vigilância </strong>(Alquimia) Componentes: Caspa de Unicórnio + <strong>PÓ DE MARIPOVO</strong>. Efeito: Concede imunidade à próxima ocorrência de sono não natural ou paralisia, e Vantagem em Testes de Percepção por 1 dia.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo",
+   "Rápido",
+   "Sortilegista"
+  ],
+  "level": 5,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Unicórnio",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/unicornio.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 180
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!dfLBBvYsSJaSGT3c"
+}

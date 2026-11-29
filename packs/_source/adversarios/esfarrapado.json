@@ -1,0 +1,82 @@
+{
+ "_id": "2m74SjqdOPaavmwm",
+ "name": "Esfarrapado",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/esfarrapado.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "goon",
+  "courage": {
+   "max": 1,
+   "value": 1
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1 · <strong>Classes</strong> Cp</p><p><em>Bestiário Vol. 1, pág. 61</em></p><p>Embora similares em estatura aos boblins, esses bichos peludos e esfarrapados que habitam montanhas não compartilham o dom para a comunicação complexa. Sua principal tática de sobrevivência é roubar ovos de skraruda, um dos feitos mais ousados de Eem. Um único ovo alimenta uma toca de esfarrapados por meses, um testemunho de sua incrível engenhosidade e cooperação. Esfarrapados trabalham juntos subindo uns sobre os outros e se ligando para formar estruturas vivas sofisticadas, como escadas, torres e até esfarrapados gigantes ambulantes. Se não estiver na época dos ovos de skraruda, sabe-se que esfarrapados atacam viajantes que passam para roubar sua comida.</p><p><strong>Nomes:</strong> Rgg, Fzzwk, Grx, Pfft</p><h3>Habilidades</h3><p><strong class=\"ability\">Esfarrapados Unidos</strong> Esfarrapados podem se ligar em formas maiores que a soma de suas partes para criar escadas, pontes e objetos para realizar uma tarefa.</p><p><strong class=\"ability\">Esfarrapado Gigante</strong> Uma <em>Horda</em> pode formar um esfarrapado <em>Enorme</em> que causa 1d10 de Pavor e tem Coragem igual ao número de esfarrapados. O gigante esfarrapado perde esfarrapados individuais conforme sofre Pavor, e o gigante colapsa com 5– de Coragem.</p><p><strong class=\"ability\">Mãos Gananciosas</strong> Num Acerto 9+, pode roubar comida do inventário de um alvo.</p><h3>Vulnerabilidades</h3><p>Esfarrapados são extremamente sensíveis a cócegas. E apesar de serem ladrões de ovos de skraruda contumazes, temem skrarudas e outras grandes aves predatórias. Eles se dispersam ao primeiro som do guincho de uma skraruda, e sombras grandes no céu os deixam nervosos.</p><h3>Combate</h3><p>Esfarrapados coordenam-se para formar pontes, torres, escadas, escudos e gigantes para lutar contra seus inimigos. Usam seus arredores montanhosos estrategicamente para ganhar terreno alto e alterar o campo de batalha derrubando árvores e pedras. Se só estiverem com fome, contentam-se em roubar comida e fugir de volta para sua toca.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Horda",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": -2
+  }
+ },
+ "prototypeToken": {
+  "name": "Esfarrapado",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/esfarrapado.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1",
+   "classes": [
+    "Cp"
+   ],
+   "page": 61
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!2m74SjqdOPaavmwm"
+}

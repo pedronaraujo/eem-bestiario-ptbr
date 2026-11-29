@@ -1,0 +1,83 @@
+{
+ "_id": "oe4NcjvNhTkkY0XR",
+ "name": "Espinholusco",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/espinholusco.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 64</em></p><p>Um tipo de molusco que vive na terra ou, melhor dizendo, sob ela. Tem uma concha espinhosa e exibe vários tentáculos longos, pegajosos e rosados que se contorcem através da terra para agarrar presas, puxando-as para dentro de sua boca horrível e faminta.</p><p><strong>Nomes: </strong>Agarrador Poeirento, Estragador de Solo, Domador de Gosma, Palma-tapa</p><h3>Habilidades</h3><p><strong class=\"ability\">Tentáculos Pegajosos</strong> Em um Acerto 9+, o alvo fica <strong>ENREDADO </strong>em tentáculos pegajosos. Após 3 rodadas consecutivas, ele é <strong>ENGOLFADO</strong>.</p><h3>Vulnerabilidades</h3><p>Espinholuscos ficam mortalmente doentes se comerem tomates. Se exposto a um sol escaldante, um espinholusco entra em pânico e cava para um local seguro ou então seca rapidamente e murcha.</p><h3>Combate</h3><p>Espinholuscos são predadores de emboscada que enredam e agarram suas vítimas com longos tentáculos que brotam do chão. Frequentemente o primeiro ataque não é letal, mas faz a presa tropeçar para que possam puxá-la para dentro de suas bocas, bem abaixo do solo.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Espinholusco",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/espinholusco.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 64
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!oe4NcjvNhTkkY0XR"
+}

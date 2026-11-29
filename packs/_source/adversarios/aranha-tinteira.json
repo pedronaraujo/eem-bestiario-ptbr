@@ -1,0 +1,83 @@
+{
+ "_id": "hM4X63ZqqkPCdST9",
+ "name": "Aranha Tinteira",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/aranha-tinteira.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 19</em></p><p>Uma das predadoras mais temidas das Subterras, conhecida por suas teias negras como tinta, quase impossíveis de ver em pouca luz. Embora tenha conquistado uma reputação ao longo de milhares de anos de predação silenciosa e implacável, essa reputação começou a mudar nos últimos anos. Muitas aranhas tinteiras entraram no mercado de trabalho, contratadas por equipes de masmorreiros para atuar como segurança e até mesmo em cargos de gerência intermediária (para desgosto das aranhas tinteiras gigantes, suas primas mais monstruosas). Hoje em dia, é tão provável que você tome um café com uma aranha tinteira quanto que tropece em uma de suas armadilhas mortais pegajosas.</p><p><strong>Nomes:</strong> Ilgath, Sr. Presas, Charron, Isk</p><h3>Habilidades</h3><p><strong class=\"ability\">Armadilha de Teia</strong> O covil de uma aranha tinteira é crivado de teias negras muito pegajosas. Testes relacionados a movimento sofrem Desvantagem. Se um alvo rolar uma Falha Total em qualquer Teste ou Ataque, ele fica <strong>ENREDADO</strong> na teia.</p><p><strong class=\"ability\">Jato de Teia</strong> Uma vez a cada 3 rodadas, pode jorrar teias negras e pegajosas de sua traseira em um alvo em Curta ou Média distância. Em um Acerto 6+, o alvo fica <strong>ENREDADO</strong>.</p><h3>Vulnerabilidades</h3><p>Armas de #[feitura estelar] causam +2 de Pavor contra aranhas tinteiras.</p><h3>Social</h3><p>Na natureza, aranhas tinteiras são frequentemente vistas como predadoras do topo da cadeia alimentar que caçam criaturas azaradas das Subterras, especialmente masmorreiros atrapalhados sem a luz de uma tocha. Mas aranhas tinteiras não são apenas monstros sanguinários motivados pela fome. Algumas são intensamente curiosas sobre o que se passa com masmorreiros e habitantes das Sobreterras; tanto que uma aranha tinteira pode se juntar a aventureiros por um tempo se for devidamente compensada.</p><h3>Combate</h3><p>Aranhas tinteiras esperam que a presa seja capturada em suas teias e então atacam as vítimas comprometidas. Se outros inimigos conseguirem não ficar enredados, elas primeiro os atingem com Jato de Teia. Aranhas tinteiras também usam a estratégia de atacar e recuar para Média distância a fim de fazer seus inimigos se moverem por seus covis de teia.</p><h3>Derrota</h3><p>Aranhas tinteiras geralmente tentam recuar para suas tocas antes de serem totalmente Derrotadas. Se forçadas a se render, oferecem uma parte de seu tesouro ou revelam alguma informação secreta sobre criaturas locais das Subterras para escapar das consequências. Como predadoras, elas aceitam que às vezes presas escapam, mas sempre haverá outras.</p><h3>Vitória</h3><p>É provável que se alimentem, a menos que tenham uma razão muito convincente para não comer a vítima. Ai da alma infeliz que a aranha escolher comer primeiro, pois o resto é enrolado em teia e pendurado para ser consumido mais tarde.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Aranha Tinteira",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/aranha-tinteira.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 19
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!hM4X63ZqqkPCdST9"
+}

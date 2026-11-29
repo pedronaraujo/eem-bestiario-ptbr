@@ -1,0 +1,84 @@
+{
+ "_id": "0vgzkiSJutAXSP27",
+ "name": "Esqueleto",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/esqueleto.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 67</em></p><p>Os restos mortais sem mente e ressuscitados dos mortos, trazidos à não vida por uma maldição necromântica. A grande maioria dos esqueletos nas Terras de Eem é remanescente do exército do Rei Miasma, que devastou o mundo muitos séculos atrás. Quaisquer esqueletos levantados após essa era são criados por feiticeiros e bruxas usando apenas um fraco eco da magia do Rei Miasma.</p><h3>Habilidades</h3><p><strong class=\"ability\">Sem Carne</strong> Esqueletos ganham +1 de Bloqueio contra armas de Lâmina.</p><p><strong class=\"ability\">Chocalho da Não Morte (Cm)</strong> Quando Derrotado, pode fazer um ataque final contra um alvo em Curta distância.</p><h3>Social</h3><p>Esqueletos são geralmente indiferentes, a menos que pessoas interfiram com suas ordens, sejam lá quais forem. Nesse caso, os esqueletos respondem com violência. Apenas PJs esqueletos têm alguma chance de Negociar com esqueletos comuns sem inteligência. Embora os esqueletos não possam responder, eles podem obedecer a comandos simples.</p><h3>Combate</h3><p>Esqueletos não são inteligentes em suas táticas, mas enxameiam e são implacáveis. Tendem a simplesmente atacar quem os atacou por último. Dessa forma, podem ser facilmente ludibriados. No entanto, se estiverem na presença de um lich ou outro mestre, eles seguem ordens exatamente.</p><h3>Derrota</h3><p>Esqueletos derrotados geralmente significam esqueletos desmontados. Eles lutam até serem destruídos.</p><h3>Vitória</h3><p>A menos que ordenados especificamente por seu mestre a fazer prisioneiros, esqueletos hostis matam seus inimigos ou os abandonam como se estivessem mortos depois de neutralizá-los.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Qualquer Número",
+   "Morto-vivo"
+  ],
+  "level": 1,
+  "parley": "0",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Esqueleto",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/esqueleto.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 67
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!0vgzkiSJutAXSP27"
+}

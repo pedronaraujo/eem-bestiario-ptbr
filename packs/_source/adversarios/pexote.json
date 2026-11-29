@@ -1,0 +1,79 @@
+{
+ "_id": "RLX7f2jekfVESCNm",
+ "name": "Pexote",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pexote.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 148</em></p><p>Há um velho ditado gnômico: “Não faça um desejo a um pexote”, que significa que não se deve confiar apenas na sorte. O ditado vem do fato de que pexotes voam sem asas. Em vez disso, essas criaturinhas peludas e redondas flutuam no ar como balões devido a uma bexiga única cheia de gás. Pexotes até usam esse tipo de flatulência para incapacitar invasores que se aventuram em seu território, frequentemente se congregando perto de estalactites ou teias de aranha tinteira para que quaisquer inimigos em potencial flutuem para a perdição.</p><h3>Habilidades</h3><p><strong class=\"ability\">Flatulência Flutuante</strong> Uma vez a cada rodada, pexotes flatulam, fazendo com que alvos em Curta e Média distância flutuem sem controle para cima, geralmente em direção a estalactites ou teias de aranha tinteira (Teste de Vitalidade para resistir).</p><h3>Vulnerabilidades</h3><p>Pexotes podem ser soprados para longe por um vento forte. Também são sensíveis a certos cheiros desagradáveis, como a flatulência de trolls, pantalões, goblins, pantaneiros e boblins.</p><h3>Manufatura</h3><p><strong>Balão de Elevação Pessoal </strong>(Manufaturar ) Componentes: Bexiga de Pexote + <strong>SÍLEX DE PENA</strong> + 15 Materiais. Efeito: Um dispositivo volumoso (6 Espaços) com guidões que eleva o usuário até 15 metros no ar (Teste de Gambiarra para operar). Altamente suscetível a correntes de vento.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pexote",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pexote.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 148
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!RLX7f2jekfVESCNm"
+}

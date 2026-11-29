@@ -1,0 +1,83 @@
+{
+ "_id": "NqOw2Gi4KrM7H3Ta",
+ "name": "Maripovo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/maripovo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 123</em></p><p>Mariposídeos de dois metros de altura, com seis membros e dois grandes olhos de lanterna capazes de ver em qualquer nível de escuridão. Suas asas lindamente padronizadas, em tons de branco pulverulento, cinza ou azul, podem facilmente levantar seus corpos esbeltos e fibrosos até os topos das mais antigas árvores de madeira-de-portalvo. O pó pulverulento que cobre seus corpos é tão potente que inalá-lo demais em proximidade põe uma pessoa crescida para dormir por horas e horas.</p><p><strong>Nomes: </strong>Thwin, Shooma, Weeth, Fwina</p><h3>Habilidades</h3><p><strong class=\"ability\">Multimembros</strong> Podem usar uma Ação para fazer dois Ataques.</p><p><strong class=\"ability\">Pó de Maripovo</strong> Uma vez por Combate, podem bater suas asas para liberar pó sonífero. Todos os alvos em Curta e Média distância devem fazer um Teste de Vitalidade:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo fica <strong>INCONSCIENTE</strong> até o fim do Conflito e fica <strong>CANSADO</strong> quando acorda.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo fica <strong>INCONSCIENTE</strong> por 1d4 rodadas e fica <strong>CANSADO</strong> quando acorda.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo fica <strong>CANSADO</strong>.</td></tr><tr><td><strong>9+</strong></td><td>O alvo fica imune ao Pó de Maripovo pela sessão.</td></tr></tbody></table><p><strong class=\"ability\">Ataque Planado</strong> Uma vez a cada 3 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância, antes de voar de volta para Longa distância. Apenas armas à distância podem Contra-atacar um Ataque Planado.</p><h3>Vulnerabilidades</h3><p>Maripovos são estranhamente fascinados por chamas, ficando quase hipnotizados por elas (Teste de Brio para resistir).</p><h3>Social</h3><p>Maripovos são criaturas distantes que raramente se envolvem com outras culturas. Eles não são nem um pouco sociáveis, vendo como insulto agir com tanta familiaridade com estranhos. É preciso muito para ganhar a confiança de um maripovo, e poucos tiveram a sorte de visitar suas aldeias nas copas das árvores. Por outro lado, eles respeitam mistérios e segredos, e honram qualquer um que esteja em uma missão furtiva, talvez até ajudando-os.</p><h3>Combate</h3><p>Maripovos primeiro tentam colocar o maior número possível de inimigos para dormir com seu pó. Se isso falhar, eles planam para perto e para longe do combate corpo a corpo. Como criaturas com múltiplos membros e ambidestras, podem ser combatentes ferozes, empunhando lâminas forjadas de folhas afiadas como navalhas.</p><h3>Derrota</h3><p>Maripovos geralmente aceitam a derrota graciosamente e recuam ou cumprem exigências voluntariamente. Eles conhecem muitos segredos sussurrados pelo vento e podem compartilhar um se necessário.</p><h3>Vitória</h3><p>Maripovos geralmente não veem utilidade em estranhos em seu meio. Em vez de matar ou manter prisioneiros, eles colocam seus inimigos Derrotados em um sono profundo e os abandonam em algum lugar na natureza, longe de suas aldeias nas copas das árvores.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Maripovo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/maripovo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 123
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!NqOw2Gi4KrM7H3Ta"
+}

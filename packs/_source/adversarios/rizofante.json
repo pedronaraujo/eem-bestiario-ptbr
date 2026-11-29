@@ -1,0 +1,82 @@
+{
+ "_id": "r3EKz61Yir0rCEqI",
+ "name": "Rizofante",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/rizofante.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 3–8 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 159</em></p><p>Habitantes etéreos de fundo de água doce com largas nadadeiras de batoide e braços preênseis esguios. Portando longas presas translúcidas, esses predadores antigos produzem um veneno espectral único que torna suas presas também etéreas. Não se sabe se rizofantes são espíritos fantasmagóricos, ou se meramente habitam o espaço entre os dois mundos.</p><p><strong>Nomes:</strong> Espectro do Fundo, Fantasma do Rio, Gancho Raso, Pegada Escura</p><h3>Habilidades</h3><p><strong class=\"ability\">Agarrão Mortal</strong> Pode fazer um Ataque de Agarrão Mortal. Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong>.</p><p><strong class=\"ability\">Mordida Espectral</strong> Pode fazer um Ataque de Mordida Espectral. Em um Acerto 9+, o alvo deve fazer um Teste de Brio ou se tornar um fantasma etéreo, incapaz de interagir com o mundo físico exceto com o rizofante por 1d4 rodadas. Rizofantes causam o dobro de Pavor a alvos fantasmagóricos.</p><h3>Vulnerabilidades</h3><p>Rizofantes não podem deixar suas moradas de água doce, pois são extremamente avessos a sal. Pescadores frequentemente carregam um saco de sal para sacudir sobre a água onde acreditam que um rizofante possa estar.</p><h3>Combate</h3><p>Rizofantes agarram suas presas e as puxam para a água, onde não só mandíbulas escancaradas aguardam, mas a ameaça de afogamento. Quando tornam um alvo etéreo, suas presas se tornam mais potentes, e os rizofantes passam a concentrar toda a atenção nessa vítima.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo",
+   "Aquático"
+  ],
+  "level": 3,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Rizofante",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/rizofante.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–8",
+   "classes": [
+    "B"
+   ],
+   "page": 159
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!r3EKz61Yir0rCEqI"
+}

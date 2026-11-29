@@ -1,0 +1,81 @@
+{
+ "_id": "TvVf2QbMQR8hScPN",
+ "name": "Gaturana",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gaturana.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–4 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 82</em></p><p>Gaturanas são bichos felinos, felpudos e feéricos com seis patas. São predadores astutos — ainda que de escalão inferior — que habitam principalmente florestas. Com a habilidade de se teletransportar a alguns metros de distância, são muito temidas pelos boblins da floresta, fadas e outras criaturas minúsculas. No entanto, são frequentemente domesticadas pelas próprias criaturas como animais de estimação e montarias. Gnomos, bruxas e bruxos também têm afinidade com familiares gaturanas, cujas antenas são especialmente sintonizadas para perceber a aproximação furtiva de ameaças.</p><p><strong>Nomes: </strong>Saltador, Lília Sombria, Sr. Rosnado, Wuzzel</p><h3>Habilidades</h3><p><strong class=\"ability\">Antenas Feéricas</strong> As antenas de uma gaturana possuem uma espécie de sentido de perigo, capazes de detectar a presença de outras criaturas. Todos os Testes de Furtividade em sua presença sofrem Desvantagem.</p><p><strong class=\"ability\">Num Piscar de Olhos</strong> Ataques contra gaturanas sofrem Desvantagem porque elas podem teletransportar-se para qualquer lugar em Média distância à vontade. Isso torna impossível <strong>ENREDÁ</strong>-las a menos que estejam com 1 ou menos de Coragem, ponto em que perdem a habilidade Num Piscar de Olhos.</p><h3>Vulnerabilidades</h3><p>Gaturanas distraem-se facilmente com pequenos brinquedos, insetos e outras presas <em>Pequenas</em> e <em>Minúsculas</em>.</p><h3>Combate</h3><p>A menos que sejam o familiar de uma bruxa ou o animal de estimação de alguém perigoso, gaturanas nunca atacam humanoides <em>Grandes </em>na natureza. No entanto, gaturanas famintas adoram caçar boblins, torugas e outras criaturas <em>Pequenas</em> (elas sabem que não devem atacar gnomos). Usam Num Piscar de Olhos para golpear com garras e evitar ataques. Mas gaturanas não são de lutar corpo a corpo em uma batalha desgastante, e teletransportam para cima de uma árvore se forem superadas.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Gaturana",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gaturana.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–4",
+   "classes": [
+    "B"
+   ],
+   "page": 82
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!TvVf2QbMQR8hScPN"
+}

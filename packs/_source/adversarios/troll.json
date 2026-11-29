@@ -1,0 +1,82 @@
+{
+ "_id": "MlRyGSaLaKdT0mdn",
+ "name": "Troll",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/troll.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 176</em></p><p>Criaturas altas, corpulentas e peludas com chifres de todas as formas e tamanhos. A cor da pelagem de um troll varia de pretos e marrons escuros a verdes e laranjas vibrantes. Há trolls de montanha, trolls de musgo, trolls de pântano, trolls de rio e trolls de pedra que vivem nas Subterras. Trolls são conhecidos por se estabelecerem sob pontes, exigindo pedágio de viajantes. Eles tomam muito cuidado ao escolher suas pontes para que os viajantes achem a perspectiva de contornar a ponte inconveniente e em vez disso paguem o pedágio. Consequentemente, as pontes de trolls tendem a estar em bom estado e meticulosamente cuidadas.</p><p><strong>Nomes:</strong> Mumpworth, Dennis, Elga, Haroomph</p><h3>Habilidades</h3><p><strong class=\"ability\">Pele Grossa</strong> Trolls sofrem metade do Pavor de armas de Lâmina. O primeiro Ataque contra eles a cada rodada sofre Desvantagem.</p><p><strong class=\"ability\">Zombar</strong> Uma vez por rodada, como uma Ação livre, o troll pode atrapalhar a Ação de um alvo zombando dele (antes de ser rolada). O alvo faz um Teste de Brio:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo falha automaticamente na Ação.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo sofre Desvantagem no Teste.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo sofre –1 no Teste.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo não é afetado.</td></tr><tr><td><strong>12+</strong></td><td>O alvo ganha +1 em todos os Testes contra o troll pelo resto do Conflito.</td></tr></tbody></table><p><strong class=\"ability\">Golpe Varredor (Enorme)</strong> Uma vez por rodada, pode atacar 1d4 alvos em Curta distância.</p><h3>Social</h3><p>Muitos trolls são exigentes com etiqueta e tradição, especialmente trolls de pontes e os que vivem perto de cidades e vilas. Qualquer um tentando cruzar a ponte de um troll está sujeito a seus caprichos. Embora moedas sejam preferidas, alguns aceitam comida, itens ou até histórias. Se um troll se ofender com uma oferta, ele provavelmente dará uma surra ou fará o ofensor fazer uma tarefa para ele. É conhecimento comum em Eem que se você falhar em completar uma Tarefa de Troll, será <strong>AMALDIÇO-ADO</strong> com Má Sorte (pág. 190, resultado 39-40). Mas quanto mais longe da civilização e das pontes você vai, mais selvagens os trolls ficam. Trolls selvagens são especialmente rabugentos e fedorentos, mais parecidos com ettins do que com suas contrapartes tensas.</p><h3>Combate</h3><p>Trolls gostam de zombar dos oponentes mais imponentes para desequilibrá-los. Caso contrário, confiam em sua força bruta, entrando na confusão e atacando loucamente. Se desesperados, derrubam árvores ou pedras para causar estrago.</p><h3>Derrota</h3><p>A maioria dos trolls é sábia o suficiente para parar uma luta que não está sendo favorável. Eles admitem relutantemente a derrota e Negociam.</p><h3>Vitória</h3><p>Trolls gostam de se gabar, mas não são de forma alguma sádicos. Podem coagir os perdedores a fazer uma tarefa ou pagar na forma de dinheiro ou itens. Apenas os trolls mais cruéis e grosseiros devoram pessoas.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande/Enorme",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Troll",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/troll.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 176
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!MlRyGSaLaKdT0mdn"
+}

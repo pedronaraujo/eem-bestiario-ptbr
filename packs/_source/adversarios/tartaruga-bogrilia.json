@@ -1,0 +1,82 @@
+{
+ "_id": "lcKMKzhxhtebJB0u",
+ "name": "Tartaruga Bogrília",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/tartaruga-bogrilia.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 170</em></p><p>Grandes e robustas, essas famosas tartarugas têm uma longa tradição de companheirismo com os bogrílios dos rios e pântanos. As duas espécies viveram juntas por milhares de anos, e as tartarugas até se adaptaram à água, onde os bogrílios antigos as usavam como animais de carga flutuantes. Hoje, os Baluartes das Terras Cacas são famosos por montar as tartarugas como nobres corcéis, e juntos protegem as estradas comerciais do reino.</p><p><strong>Nomes: </strong>Abana-musgo, Poeirenta, Ossos-de-árvore, Velha Caidora</p><h3>Habilidades</h3><p><strong class=\"ability\">Defensora Inabalável</strong> Duas vezes por Combate, pode Bloquear 1d6 de Pavor.</p><p><strong class=\"ability\">Aríete de Casco</strong> Uma vez por Combate, pode investir e atacar um alvo em Média ou Longa distância, causando +5 de Pavor.</p><h3>Vulnerabilidades</h3><p>Tartarugas bogrílias são acostumadas a confiar em praticamente qualquer bogrílio. Sendo criaturas pesadas, só são capazes de correr em impulsos curtos.</p><h3>Combate</h3><p>Tartarugas bogrílias enfrentam sem medo a maior ameaça física para mostrar dominância, lançando seus cascos poderosos contra ela de forma imprudente. Se a derrota parecer iminente, elas se retiram para dentro de seus cascos e torcem pelo melhor.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Tartaruga Bogrília",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/tartaruga-bogrilia.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 170
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!lcKMKzhxhtebJB0u"
+}

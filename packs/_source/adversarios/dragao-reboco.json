@@ -1,0 +1,82 @@
+{
+ "_id": "udKl7LoSfGKd3szi",
+ "name": "Dragão-reboco",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/dragao-reboco.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 14,
+   "value": 14
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 4–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 52</em></p><p>Às vezes chamado de enguia-fedorenta, um dragão-reboco não é um dragão de verdade. No entanto, é uma das bestas mais longas do mundo — seu corpo escamoso e espiralado se estende por mais de trinta metros em alguns casos. Embora grandes e ameaçadores, dragões-reboco não são muito majestosos, sendo bichos vermiformes, imundos e com membros atarracados, que preferem o calor e a pegajosidade escura da lama à água limpa. São como grandes vermes enrolados dormindo em pântanos decadentes, lixo, esgoto e resíduos industriais, até anoitecer, quando rastejam de poça de lama em poça de lama em busca de presas.</p><p><strong>Nomes: </strong>Chafurdador-de-lama, Presa-gosmenta, O Espiral, Torneio-de-tinta</p><h3>Habilidades</h3><p><strong class=\"ability\">Corpo Espiralado</strong> Testes de Movimento para manobrar perto e em torno de um dragão-reboco sofrem Desvantagem.</p><p><strong class=\"ability\">Constrição</strong> Pode fazer um Ataque de Constrição. Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> e sofre 1d6 de <strong>PAVOR CONTÍNUO</strong>. Se houver água, lama ou algo similar por perto, o alvo é <strong>ENGOLFADO</strong> em vez disso na rodada seguinte. Pode ter dois alvos <strong>ENREDADOS</strong> ou <strong>ENGOLFADOS</strong> por vez.</p><p><strong class=\"ability\">Jato Escaldante</strong> Uma vez por Combate, pode atacar todos os alvos em Curta e Média distância com um jato escaldante.</p><p><strong class=\"ability\">Submergir</strong> Uma vez a cada 3 rodadas, pode desaparecer em seus arredores, evitando todos os ataques subsequentes. Quando o dragão-reboco se revela na rodada seguinte, ele Ataca primeiro com Vantagem.</p><h3>Vulnerabilidades</h3><p>Dragões-reboco são alérgicos à luz solar direta e forte, que causa 1d12 de Pavor. Essa fraqueza devastadora é exatamente a razão pela qual são conhecidos por se esconderem na lama e no lixo.</p><h3>Combate</h3><p>Dragões-reboco são combatentes formidáveis, especialmente em águas profundas e turvas, onde aproveitam sua habilidade de recuar e atacar debaixo da superfície. Quando abordados por numerosos inimigos, usam Jato Escaldante o mais rápido possível, e então usam Constrição nos inimigos de aparência mais fraca, tudo enquanto continuam mordendo e arranhando.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo"
+  ],
+  "level": 4,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Dragão-reboco",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/dragao-reboco.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "4–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 52
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!udKl7LoSfGKd3szi"
+}

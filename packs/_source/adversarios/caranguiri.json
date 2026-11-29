@@ -1,0 +1,83 @@
+{
+ "_id": "JZylpdfg0gknckLt",
+ "name": "Caranguiri",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/caranguiri.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 33</em></p><p>Crustáceos grandes e musculosos que habitam restos de naufrágios, enormes conchas ou cidades ocultas em poças de maré. Caranguiris variam em cor e variedade, mas cada um tem uma carapaça resistente e oito membros, dois dos quais terminam em grandes e poderosas pinças. Essas pinças não são apenas perigosas em batalha mas úteis para cavar e construir suas cidades por túneis abaixo das poças de maré. Masmorreiros há muito tempo tentam empregar caranguiris para trabalhar como escavadores e mineradores, mas poucos deixam a costa.</p><p><strong>Nomes:</strong> Klak, Vakra, Cleek, Qo’Rak</p><h3>Habilidades</h3><p><strong class=\"ability\">Pinças Poderosas</strong> Pavor sempre ignora o Bloqueio. Em um Acerto 9–11, pode desarmar um alvo. Num Acerto Crítico, a arma quebra.</p><p><strong class=\"ability\">Tunelar e Atacar</strong> Uma vez por Combate, pode desaparecer no chão, evitando todos os ataques restantes na rodada. Na rodada de Combate seguinte, o caranguiri Ataca primeiro com Vantagem.</p><h3>Vulnerabilidades</h3><p>Caranguiris têm uma fraqueza por objetos brilhantes e negociarão por eles. Armas contundentes causam +2 de Pavor contra caranguiris, e apanha-homens causam o dobro de Pavor.</p><h3>Social</h3><p>Caranguiris são reclusos na maioria das vezes. Isolam-se do mundo industrializado, que desprezam após décadas de insistência para que integrem a força de trabalho dos masmorreiros. Geralmente, caranguiris valorizam a segurança de suas comunidades e território acima de tudo, e às vezes estão em conflito com populações locais de níades, barbatanos e balenos que compartilham a mesma área. Têm reputação de colecionar coisas brilhantes encontradas em praias: conchas, tesouros perdidos, moedas enterradas e similares.</p><h3>Combate</h3><p>Caranguiris agarram e esmagam objetos e inimigos com suas garras poderosas. Nenhuma espada está segura contra um caranguiri. Frequentemente miram no inimigo de aparência mais forte e com a arma mais perigosa, para que possam esmagá-la com suas pinças. Se virem a si como sobrepujados, rapidamente tunelam no chão e reemergem momentos depois para pressionar com seus ataques.</p><h3>Derrota</h3><p>Caranguiris nunca desistem de uma luta se acreditam em sua causa, especialmente em defesa de suas colônias. Há casos, no entanto, em que caranguiris cedem a guerreiros poderosos que os superaram. Isso resulta no exílio do perdedor da colônia.</p><h3>Vitória</h3><p>Caranguiris frequentemente deixam inimigos derrotados irem embora após tomar seus objetos brilhantes. Se estiverem particularmente furiosos, amarram-nos com corda de alga marinha e deixam predadores oceânicos terminarem o trabalho.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Caranguiri",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/caranguiri.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 33
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!JZylpdfg0gknckLt"
+}

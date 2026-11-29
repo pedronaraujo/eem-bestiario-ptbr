@@ -1,0 +1,80 @@
+{
+ "_id": "WfbXCifLGmuN2iym",
+ "name": "Barrasco",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/barrasco.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 25</em></p><p>Adornados com escamas de magma flamejante, barrascos nadam em grupos chamados baterias. Eles circulam furiosamente em volta de sua presa, criando uma corrente superaquecida quente o suficiente para ferver a água. Contra presas mais fracas, como peixes pequenos, isso é o bastante para cozinhá-los vivos rapidamente.</p><h3>Habilidades</h3><p><strong class=\"ability\">Fervura de Bateria</strong> Barrascos circulam seus alvos para aquecer a água, causando Pavor a todos os alvos em Curta e Média distância.</p><h3>Vulnerabilidades</h3><p>Barrascos congelam facilmente em temperaturas frias e não atacam, gastando toda sua energia apenas para se manterem aquecidos.</p><h3>Manufatura</h3><p><strong>Churrasco de Barrasco </strong>(Culinária )</p><p>Componentes: Barrasco. Efeito: Suporta calor extremo por um dia e ganha +5 de Bloqueio contra Pavor de efeitos de fogo e calor por 1 hora.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Aquático",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Barrasco",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/barrasco.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 25
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!WfbXCifLGmuN2iym"
+}

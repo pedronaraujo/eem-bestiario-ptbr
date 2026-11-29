@@ -1,0 +1,83 @@
+{
+ "_id": "ekdEIiw7fewYoI8c",
+ "name": "Arácneo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/aracneo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 18</em></p><p>Arácneos são o povo aranha oriundo do reino de Muçara. Eles andam principalmente eretos sobre quatro membros, usando os quatro membros superiores como braços. Arácneos são visões raras nas Terras Cacas, mas mais e mais deles têm migrado para o oeste em busca de oportunidades. Frequentemente aclamados como os maiores tecelões do mundo, alfaiates arácneos e mercadores de gaze têm exercido seu ofício para a realeza por todas as Terras de Eem.</p><p><strong>Nomes:</strong> Nyn, Omry, Drala, Preeth</p><h3>Habilidades</h3><p><strong class=\"ability\">Quadriempunhadura</strong> Arácneos rolam Pavor com Vantagem. Uma vez por Combate, podem Bloquear 1d8 de Pavor com um escudo.</p><p><strong class=\"ability\">Chicote de Teia</strong> Uma vez por Combate, pode disparar um cordão resistente de teia em um alvo em Curta ou Média distância. Em um Acerto 6+, o alvo fica <strong>ENREDADO</strong> ou um item é roubado de seu inventário.</p><h3>Social</h3><p>Arácneos são frequentemente antissociais, passam a maior parte de suas vidas sozinhos ou em pequenos grupos. E embora sejam bem familiarizados com muitas outras sociedades por meio do comércio, a cultura arácnea é difícil de definir. Muitos acreditam que isso se deve à sua natureza solitária, pois em Muçara, viver em grandes sociedades normalmente é perigoso. Grandes assentamentos são fáceis para demônios e predadores identificarem, então arácneos acabaram se dividindo em pequenas comunidades, ou até vivendo como eremitas artesãos. A maioria dos arácneos se abre se alguém tem interesse genuíno em seu ofício; caso contrário, podem parecer indiferentes.</p><h3>Combate</h3><p>Arácneos costumam ser combatentes competentes devido à sua criação no traiçoeiro reino de Muçara. São escaladores ágeis capazes de subir quaisquer paredes e até pendurar-se de cabeça para baixo em tetos, como aranhas comuns. Arácneos usam isso a seu favor, atacando de ângulos inesperados e tecendo suas famosas teias para desarmar oponentes ou fazê-los tropeçar.</p><h3>Derrota</h3><p>Arácneos não jogarão suas vidas fora por um capricho. Eles recuam e se escondem para evitar perseguições. Dependendo das circunstâncias da derrota, um arácneo decidirá sua próxima ação cuidadosamente. Seja fazer as pazes, seguir em frente ou planejar vingança.</p><h3>Vitória</h3><p>Arácneos não tiram a vida quando é evitável, mas em vez disso usam seus inimigos Derrotados em seu benefício. Não é incomum um arácneo exigir algo em troca da liberdade de seus inimigos. Seja um favor, seja um tesouro.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Arácneo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/aracneo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 18
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!ekdEIiw7fewYoI8c"
+}

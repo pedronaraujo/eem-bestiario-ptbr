@@ -1,0 +1,78 @@
+{
+ "_id": "DWIE0waKae8YhKuh",
+ "name": "Lesca",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/lesca.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 111</em></p><p>São comuns em cidades e áreas úmidas por todas as Terras Cacas, pois vivem de escuma, sujeira e lixo. Lentas e desajeitadas, porém pegajosas e resistentes, lescas são uma praga conhecida por morder quando estão famintas. Também são um prato culinário para camponeses pantaneiros, já que são abundantes e têm um gosto bem mais ou menos...</p><h3>Habilidades</h3><p><strong class=\"ability\">Armadilha de Cola</strong> Em um Acerto 6–8, o alvo fica <strong>LENTO</strong> pelo muco pegajoso. Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong>.</p><h3>Vulnerabilidades</h3><p>Lescas podem desidratar rapidamente. Sal, comidas salgadas ou calor intenso eliminam o efeito de sua gosma pegajosa.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Lesca",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/lesca.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 111
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!DWIE0waKae8YhKuh"
+}

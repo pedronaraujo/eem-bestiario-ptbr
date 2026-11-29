@@ -1,0 +1,82 @@
+{
+ "_id": "9tvRYaVdknvoKefb",
+ "name": "Sargo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/sargo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 2,
+  "class": "champion",
+  "courage": {
+   "max": 33,
+   "value": 33
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 164</em></p><p>Uma espécie de serpente gigante com corpos longos e poderosos, escamas resistentes e olhos que perscrutam o espírito de alguém, como dizem por aí. Sargos são mais comumente associados a locais sagrados para serpentios, onde ficam enrolados nas câmaras cheias de oferendas, tesouros e outros objetos de valor, venerados como deuses. Sargos frequentemente se apaixonam por suas próprias lendas e se deleitam na bajulação de seus adoradores, serpentios ou não. No entanto, não se deve subestimar seu perigo: um sargo é um inimigo poderoso e astuto, e não tolera tolos e trapaças.</p><p><strong>Nomes:</strong> Ka, Sul, Saa, Re’Zil</p><h3>Habilidades</h3><p><strong class=\"ability\">Destemido</strong> Sargos fazem Testes de Brio com Vantagem e são imunes a fogo e veneno.</p><p><strong class=\"ability\">Presas Massivas</strong> Pode fazer um Ataque de Presas Massivas.Em um Acerto Crítico, o alvo fica <strong>FERIDO</strong>.</p><p><strong class=\"ability\">Constritor</strong> Uma vez por rodada, pode fazer um Ataque de Constritor. Em um Acerto 9+, o alvo fica <strong>ENREDADO </strong>pelo corpo enrolado do sargo, sofrendo 1d6 de <strong>PAVOR CONTÍNUO</strong>. Não mais que 2 alvos podem estar <strong>ENREDADOS</strong> por vez.</p><h3>Vulnerabilidades</h3><p>Armas de #[feitura estelar] causam +3 de Pavor contra sargos.</p><h3>Social</h3><p>Sargos são extremamente arrogantes, pois a maioria foi criada para acreditar que são divinos. Por causa disso, são suscetíveis a bajulação e adulação. E não ficam nada impressionados com ostentação e intimidação, pois raramente encontram algo que represente ameaça. Em última análise, preferem dormir, mas quando são despertados ou perturbados, lutam sem medo, a menos que um tributo adequado seja oferecido.</p><h3>Combate</h3><p>Sargos são rápidos para seu tamanho e atacam com suas presas enquanto enredam inimigos de aparência mais fraca em seu corpo constritor para espremer a vida deles. São lutadores confiantes até demais, fazendo pouco esforço para ganhar terreno alto ou superar seus inimigos em manobras. Também podem ter capangas, geralmente serpentios (embora os serpentios não se considerem capangas). Outros adoram sargos, incluindo orques, trogos e barbatanos.</p><h3>Derrota</h3><p>Embora acreditem ser divinos, alguns têm um despertar de certo tipo ao serem derrotados. Se um sargo for Derrotado na presença de lacaios, ele treme de medo e proclama que seus inimigos são mais poderosos que qualquer um deles, uma admissão que pode frequentemente destruir o moral de seus seguidores.</p><h3>Vitória</h3><p>Sargos não deixam testemunhas de sua grande proeza para trás. Engolem um inimigo Derrotado inteiro e o digerem nas entranhas de sua vasta massa escamosa.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Lacaios"
+  ],
+  "level": 5,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Sargo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/sargo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 164
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!9tvRYaVdknvoKefb"
+}

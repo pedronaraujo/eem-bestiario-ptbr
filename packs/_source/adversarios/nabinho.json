@@ -1,0 +1,82 @@
+{
+ "_id": "u28PdE8vvOvd2BG6",
+ "name": "Nabinho",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/nabinho.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–4 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 133</em></p><p>Apelidados de guardiões de raízes pelos gnomos, nabinhos são bichos pequenos e bulbosos com membros finos como galhos e focinhos como raízes de nabo. Vivendo a maior parte de suas vidas brincando no solo rico de árvores antigas, eles agem como um fertilizante vivo. Um bando de nabinhos pode dobrar o tamanho de uma árvore em um único ano. Ainda mais impressionante, quando suas florestas são ameaçadas, um nabinho pode piscar e de repente crescer absurdamente.</p><p><strong>Nomes:</strong> Sprigg, Spruce, Twiggy, Fingroo</p><h3>Habilidades</h3><p><strong class=\"ability\">Piscada de Nabinho</strong> Uma vez por Combate, pode crescer para tamanho <em>Enorme</em>, dobrando sua Coragem atual e aumentando seu Pavor para 1d10 por 1d4+1 rodadas.</p><h3>Vulnerabilidades</h3><p>Nabinhos detestam mortos-vivos e qualquer maldição ou decadência não natural. Se um nabinho sentir cheiro de necromancia, ele cavará tão fundo que pode nunca mais emergir.</p><h3>Combate</h3><p>Nabinhos são praticamente inofensivos em sua forma normal, correndo e tropeçando uns nos outros. Mas quando se transformam, se tornam inimigos a serem reconhecidos. Não são lutadores inteligentes, no entanto, confiando em vez disso em sua força depois da transformação.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Nabinho",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/nabinho.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–4",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 133
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!u28PdE8vvOvd2BG6"
+}

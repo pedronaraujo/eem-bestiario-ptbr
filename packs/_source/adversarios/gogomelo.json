@@ -1,0 +1,83 @@
+{
+ "_id": "fdcLLVpoJUbRj6O5",
+ "name": "Gogomelo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gogomelo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 91</em></p><p>Povo cogumelo que habita cavernas, grutas e qualquer lugar onde fungos são predominantes. Falam num tom monocórdico agudo e cantado, e geralmente não entendem as nuances, sinais sociais e humor de outros povos. A sociedade gogomelo está enraizada na comunidade. Na verdade, muitos gogomelos nem se identificam como indivíduos, mas como um grupo de mente coletiva, especialmente em cidades gogomelo.</p><h3>Habilidades</h3><p><strong class=\"ability\">Multiplicar</strong> Quando reduzido a 0 de Coragem, um gogomelo se divide em dois gogomelos. Sua Classe de Adversário original reduz um grau: um Campeão se torna dois Brutos, e um Bruto se torna dois Capangas. Um Capanga reduzido a 0 de Coragem é Derrotado.</p><p><strong class=\"ability\">Atropelar</strong> Três ou mais gogomelos podem combinar suas Ações para fazer um único Ataque (+1 de Pavor para cada gogomelo adicional acima de 3). Em um Acerto, causa +1 de Pavor para cada gogomelo envolvido. Em um Acerto Crítico, o alvo é derrubado e fica <strong>PROSTRADO</strong> e <strong>ENREDADO</strong> pelos gogomelos.</p><h3>Social</h3><p>Gogomelos são criaturas inquisitivas que observam viajantes de perto. Podem parecer fofos e amigáveis, mas nem sempre é o caso. Alguns gogomelos estão determinados a encontrar sua próxima refeição. Na maioria das vezes, no entanto, são só cautelosos e guardam de perto seu território. A maneira mais eficaz de Negociar com gogomelos é apelar para seu senso de comunidade. Se algo beneficia apenas um único gogomelo, eles pouco se importam.</p><h3>Combate</h3><p>Gogomelos saltam de esconderijos e cercam os inimigos de aparência mais forte, atacando com seus implementos afiados, muitas vezes feitos de cristal. Eles atacam seus oponentes como um enxame numa tentativa de sobrepujá-los e capturá-los.</p><h3>Derrota</h3><p>Gogomelos recuam para suas cidades ocultas quando derrotados, embora possam oferecer conselhos ou ajuda se isso significar a segurança de sua comunidade. Se estiverem contra a parede, gogomelos lutam até a morte mesmo quando toda esperança de vitória está perdida. Melhor perecer juntos.</p><h3>Vitória</h3><p>Gogomelos frequentemente fazem prisioneiros e os levam a seus anciões gogomelos para julgamento. Em alguns casos, gogomelos até cozinham prisioneiros para a cidade inteira festejar.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Gogomelo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gogomelo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 91
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!fdcLLVpoJUbRj6O5"
+}

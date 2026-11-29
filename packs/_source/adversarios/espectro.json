@@ -1,0 +1,83 @@
+{
+ "_id": "xTw1mT6HBCdEf4qD",
+ "name": "Espectro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/espectro.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 63</em></p><p>Essas ilusões vivas raras são remanescentes espectrais de feitiços mágicos de uma era passada, originalmente lançados por magos para realizar certas tarefas. Mas devido à magia forte e duradoura ou algum acidente, espectros persistem no mundo, frequentemente sem qualquer memória de seus criadores, ou qualquer vestígio de sua história. Espectros residem em ruínas antigas e lugares remotos, guardando segredos e tesouros reais. Mas, após tantos anos, alguns espectros se tornaram rebeldes e vagam pelo mundo como criaturas mágicas. Eles assumem inúmeras formas, mas frequentemente aparecem como guerreiros intimidantes que retêm alguma personalidade de seus antigos criadores.</p><p><strong>Nomes:</strong> Guarda de Audrastica, Guardião de Calawere, O Carrasco de Rymbar, O Sentinela da Torre</p><h3>Habilidades</h3><p><strong class=\"ability\">Doppelganger Ilusório</strong> Espectros podem se fazer parecer com uma cópia exata de qualquer humanoide até serem Atingidos. Armas não <em>Mágicas</em> causam metade do Pavor contra espectros.</p><p><strong class=\"ability\">Ilusão</strong> Uma vez por rodada, pode criar uma ilusão totalmente convincente de qualquer coisa até o tamanho <em>Enorme</em>. Se a ilusão causar Pavor, ou um PJ tiver motivo para ser cético, ele faz um Teste de Brio para discernir o truque.</p><h3>Vulnerabilidades</h3><p><em>Armas</em> Mágicas<em> e feitiços causam o dobro de Pavor </em><em>contra espectros.</em></p><h3>Social</h3><p>Espectros são remanescentes mágicos vivos que são frequentemente volúveis e caóticos como resultado do tempo e magia enfraquecida. Seu objetivo principal é cumprir seu propósito original, a menos que tenham se tornado totalmente autônomos. Role 1d6 ou escolha o propósito de um espectro:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td><strong>Guardião Inabalável.</strong> Defender um local ou item.</td></tr><tr><td><strong>3</strong></td><td><strong>Vingança. </strong> Vingar-se de um alvo que pode ou não estar vivo.</td></tr><tr><td><strong>4</strong></td><td><strong>Prisioneiro da Magia.</strong> Pairar sem propósito.</td></tr><tr><td><strong>5</strong></td><td><strong>Servo Leal. </strong>Preparar-se para a chegada de um mestre que nunca retornará.</td></tr><tr><td><strong>6</strong></td><td><strong>Espectro Rebelde. </strong>Um novo ser, totalmente independente de seu criador.</td></tr></tbody></table><h3>Combate</h3><p>Espectros são trapaceiros que criam ilusões para deslumbrar, enganar e aterrorizar seus inimigos, como rochas caindo ou um dragão flanqueador. Espectros observam e imitam, personificando pessoas para colocar seus inimigos em posições comprometedoras. Se necessário, atacam com rajadas de magia pura e antiga.</p><h3>Derrota</h3><p>Espectros são desesperados para se agarrar a este mundo (a menos que permaneçam sem propósito). Assim, barganham e imploram. Se um espectro for destruído por uma arma não <em>Mágica</em>, ele explode, causando 1d12 de Pavor a todos em Curta distância.</p><h3>Vitória</h3><p>Espectros tentam cumprir seu propósito original a qualquer custo. Podem coagir outros a ajudá-los a alcançar seus objetivos, ou matar aqueles que interferirem.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Qualquer Tamanho",
+   "Solo",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Espectro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/espectro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 63
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!xTw1mT6HBCdEf4qD"
+}

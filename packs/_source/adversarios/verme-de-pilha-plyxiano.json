@@ -1,0 +1,78 @@
+{
+ "_id": "UFG5cRVVgJFZPnNr",
+ "name": "Verme de Pilha Plyxiano",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/verme-de-pilha-plyxiano.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 182</em></p><p>Embora possam surgir em pântanos quentes e poças paradas, esses vermes preferem crescer nos sucos digestivos de grandes bestas e criaturas. Se uma criatura menor, como um humano, for infestada por esses parasitas, no entanto, os vermes de pilha causam extremo desconforto e crescem rapidamente até escapar pela boca de seu hospedeiro. Vermes de pilha são nomeados em homenagem a um local lendário, Plyx, onde se diz que os titãs primordiais e ogros dos tempos antigos nasceram.</p><h3>Habilidades</h3><p><strong class=\"ability\">Mordida Parasitária</strong> Em um Acerto Crítico, o alvo contrai larvas parasitas e fica <strong>ENFRAQUECIDO</strong> por 1d6 dias até que, finalmente, vomita um verme adulto hostil, sofrendo 1d12 de Pavor.</p><h3>Vulnerabilidades</h3><p>Vermes de pilha plyxianos ficam rígidos quando banhados em vinagre. Algumas criaturas, como ettins e gigantes, fazem grandes potes de vermes em conserva e os comem como petisco.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno/Médio"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Verme de Pilha Plyxiano",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/verme-de-pilha-plyxiano.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 182
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!UFG5cRVVgJFZPnNr"
+}

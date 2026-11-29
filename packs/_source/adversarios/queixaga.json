@@ -1,0 +1,82 @@
+{
+ "_id": "ZgoUJt553qhkEedZ",
+ "name": "Queixaga",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/queixaga.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 152</em></p><p>Bestas ulcerosas, afligidas ao nascer por uma doença misteriosa que cobre seus corpos de pelos ásperos com chagas que vertem icor negro. Pensa-se que essa praga torna esses bichos particularmente rabugentos e agressivos. O icor em si é um componente da cera de bruxa, uma pomada perigosa usada para aumentar as próprias habilidades, mas frequentemente a um custo terrível. Colher suas feridas exacerba sua natureza já temperamental.</p><p><strong>Nomes: </strong>Barriga-podre, Focinho-fedido, Presa-gosmenta, Babão</p><h3>Habilidades</h3><p><strong class=\"ability\">Presas Rabugentas</strong> Em um Acerto 9+, o alvo deve fazer um Teste de Vitalidade para resistir à infecção, que causa –3 de Charme até ser curada, e atrai a atenção de bruxas à procura de icor.</p><p><strong class=\"ability\">Escornar</strong> Pode investir e atacar um alvo em Média ou Longa distância com Vantagem. Em um Acerto Crítico, um alvo fica <strong>SANGRANDO</strong>.</p><h3>Vulnerabilidades</h3><p>Queixagas são criaturas odiosas, raivosas e assustadoras de se ver; mas no fundo de seus corações, só querem ser amadas ou deixadas em paz. Se alguém enfrentar a hostilidade e oferecer verdadeira bondade com respeito e, talvez, comida, o queixaga pode ser pacificado.</p><h3>Combate</h3><p>Queixagas são cruéis e atacam cada inimigo que enfrentam pelo menos uma vez para transmitir sua aflição. Preferem escornar todos os inimigos, correndo de um lado para o outro como um touro selvagem, e são atacantes implacáveis, nunca fugindo de uma luta.</p><h3>Manufatura</h3><p><strong>Cera de Bruxa </strong>(Alquimia) Componentes: Icor de Queixaga + o ouro de 3 bolsas de Moedas de Ouro, derretido. Efeito: Aumenta permanentemente uma Perícia em +1, mas reduz permanentemente a Coragem em 1d4. Só pode ser feita uma vez e não pode ser revertida.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Queixaga",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/queixaga.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 152
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!ZgoUJt553qhkEedZ"
+}

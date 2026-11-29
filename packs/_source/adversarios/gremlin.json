@@ -1,0 +1,81 @@
+{
+ "_id": "6xsXndHyX9EtNG83",
+ "name": "Gremlin",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/gremlin.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "goon",
+  "courage": {
+   "max": 1,
+   "value": 1
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1 · <strong>Classes</strong> Cp</p><p><em>Bestiário Vol. 1, pág. 94</em></p><p>O Flagelo de Muçara, a Praga de Besouroburgo e a Calamidade de Capstan, gremlins são criaturas vorazes de dentes pontudos atraídas pelo gosto da tecnologia. Ao se enfiarem em dispositivos mecânicos para devorá-los, eles se deliciam triturando engrenagens de ferro entre os dentes enquanto sugam fios de cobre como Macarrão Nork. Geralmente encontrados em ninhos sob assoalhos e ruas de cidades, gremlins raramente representavam perigo. Mas desde o boom tecnológico da Era das Masmorras, a ameaça dos gremlins aumentou, colocando-os rapidamente em conflito com inventores, maquinistas, construtores, cientistas e engenheiros modernos.</p><p><strong>Nomes: </strong>Triturador, Roedor, Engrenagem, Nom-nom</p><h3>Habilidades</h3><p><strong class=\"ability\">Atropelar</strong> Gremlins atropelam seus inimigos, tentando encontrar algo gostoso. Três ou mais gremlins podem combinar suas Ações para fazer um único Ataque (+1 de Ataque para cada gremlin adicional acima de 3). Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong>.</p><p><strong class=\"ability\">Devorar Itens</strong> Uma vez por rodada, pode tentar agarrar um item aleatório de um alvo — mesmo um que esteja sendo segurado — para devorá-lo. O alvo deve fazer um Teste de Agilidade:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>Um item <em>Mágico</em> (se possível).</td></tr><tr><td><strong>3–5</strong></td><td>Um item <em>Magnífico</em> (se possível).</td></tr><tr><td><strong>6–8</strong></td><td>Um item <em>Mundano</em>.</td></tr><tr><td><strong>9–11</strong></td><td>Nada.</td></tr><tr><td><strong>12+</strong></td><td>O gremlin se Derrota comicamente tentando comer um item.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Gremlins não se sentem em casa ao ar livre ou na natureza, então seria raro encontrá-los fora de um ambiente urbano ou longe de veículos e máquinas. Árvores os deixam desconfortáveis, assim como água corrente natural e qualquer espaço aberto desprovido de civilização.</p><h3>Social</h3><p>Gremlins são atraídos por qualquer coisa manufaturada ou construída: armas, armaduras, ferramentas, veículos e especialmente dispositivos com componentes mecânicos. Não têm interesse em comer criaturas, mas lutam com unhas e dentes para conseguir o que querem. Gremlins são conhecidos por suas personalidades voláteis e brigas internas incessantes. Não é incomum ver um grupo brigando entre si pela iguaria rara de devorar um bastão de dinamite, apenas para um gremlin explodir em pedaços com um sorriso louco e vesgo.</p><h3>Combate</h3><p>Gremlins se espalham e atacam seus inimigos em pequenos grupos (geralmente três ou mais). Preferem desmantelar e comer grandes dispositivos mecânicos se houver algum; caso contrário, atropelam seus inimigos e devoram seus itens.</p><h3>Derrota</h3><p>Gremlins correm de volta para seus esconderijos para hibernar, aguardando que os habitantes da cidade e artesãos reconstruam seus utensílios para que possam devorá-los no futuro. Às vezes deixam um ou dois ovos minúsculos, do tamanho de bolinhas de gude, nos pertences da vítima para proliferar seus clãs em segredo.</p><h3>Vitória</h3><p>Gremlins, quando não são controlados, devoram cada fragmento tecnológico que puderem. Oficinas inteiras, arsenais completos, ferrarias e moinhos serão devastados.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": -2
+  }
+ },
+ "prototypeToken": {
+  "name": "Gremlin",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/gremlin.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1",
+   "classes": [
+    "Cp"
+   ],
+   "page": 94
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!6xsXndHyX9EtNG83"
+}

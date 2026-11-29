@@ -1,0 +1,81 @@
+{
+ "_id": "7fgk15YOuTpPUxxO",
+ "name": "Dríade",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/driade.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 3,
+  "class": "champion",
+  "courage": {
+   "max": 65,
+   "value": 65
+  },
+  "defense": 3,
+  "description": "<p><strong>Nível</strong> 10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 55</em></p><p>Criaturas gigantes compostas de terra, rocha e flora. Gnomos e o povo das fadas as consideram espíritos da natureza. A maior parte de suas vidas incrivelmente longas é passada dormindo, enquanto se misturam à paisagem ao redor, parecendo nada mais que um monte mundano ou uma colina coberta de árvores. Mas dríades são muito mais que isso; sua própria presença é vital para a saúde e crescimento de sua região circundante. Diz-se que o coração enorme de uma dríade bombeia sua força vital através das raízes e veias da terra por quilômetros e quilômetros, alimentando e nutrindo tudo o que toca. Muito raramente, uma dríade acorda e migra pela terra para se estabelecer em um local necessitado de seu toque vivificante.</p><p><strong>Nomes: </strong>Guardiã dos Ramos, Senhora do Verde, Senhor da Flora, Vovô</p><h3>Habilidades</h3><p><strong class=\"ability\">Rejuvenescer</strong> Pode rejuvenescer a força vital de plantas, terra e seres feéricos (incluindo Gnomos), curando 4d12 de Coragem.</p><p><strong class=\"ability\">Pisão e Varrida</strong> Pode atacar todos os alvos em Curta e Média distância.</p><h3>Vulnerabilidades</h3><p>Apenas um veneno, toxicidade ou corrupção mágica em escala grandiosa, ou por um grande período de tempo, é suficiente para ferir uma dríade.</p><h3>Social</h3><p>Dríades falam em enigmas e mistérios. Devido às suas vidas incrivelmente longas, elas têm dificuldade de se relacionar com as vidas fugazes dos povos. Dríades têm uma visão exageradamente longa do mundo e seus problemas, em que um dia é como um segundo para elas. Elas não querem nada além da harmonia da natureza. Relutam em lutar contra qualquer coisa, até deixando inimigos aos seus caprichos malignos, a menos que muito provocadas ou convencidas a se impor.</p><h3>Combate</h3><p>Dríades passam o tempo imóveis ou em migração. Se necessário, elas se libertam do abraço da terra, tornando-se beemotes desajeitados que golpeiam e pisam sem precisão enquanto caminham pela terra.</p><h3>Derrota</h3><p>Dríades deixam áreas extremamente hostis ou amaldiçoadas, escolhendo migrar para uma terra mais pacífica. A morte de uma dríade é considerada um evento trágico entre as fadas que reverenciam as criaturas. Quando uma dríade morre, desequilibra a ecologia circundante, frequentemente resultando em desastres naturais como secas e fome.</p><h3>Vitória</h3><p>Dríades não se importam com o conceito de vitória. Elas não punem seus inimigos nem tomam coisas deles; simplesmente continuam existindo, encontrando outro lugar para descansar por mil anos.</p><p><strong class=\"ability\">CORAÇÃO DE DRÍADE</strong> O coração de uma dríade é um item poderoso que pode restaurar coisas mortas à vida, até mesmo pessoas. Mas uma dríade morta é ainda mais rara que uma viva. Algumas histórias contam de dríades que voluntariamente deram seu coração por uma causa nobre.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo"
+  ],
+  "level": 10,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Dríade",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/driade.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 55
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!7fgk15YOuTpPUxxO"
+}

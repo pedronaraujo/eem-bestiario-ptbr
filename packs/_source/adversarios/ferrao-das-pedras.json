@@ -1,0 +1,79 @@
+{
+ "_id": "5W6Wtp2AcxhShd4a",
+ "name": "Ferrão-das-pedras",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/ferrao-das-pedras.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 75</em></p><p>Esses insetos voadores possuem um ferrão venenoso e tendem a habitar perto de ruínas e rochas erguidas, onde constroem ninhos musgosos na sombra. Suas asas produzem um som sibilante distinto, como o de uma serpente, enquanto enxameiam em grandes nuvens oscilantes.</p><h3>Habilidades</h3><p><strong class=\"ability\">Ferrão Venenoso</strong> Em um Acerto 9+, o alvo fica <strong>ENVENENADO</strong>.</p><h3>Vulnerabilidades</h3><p>Ferrões-das-pedras podem ser repelidos por qualquer coisa com odor forte, como perfume ou peidos de cheiro forte.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Ferrão-das-pedras",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/ferrao-das-pedras.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 75
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!5W6Wtp2AcxhShd4a"
+}

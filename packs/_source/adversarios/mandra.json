@@ -1,0 +1,84 @@
+{
+ "_id": "bM2cXUzLYsyU9Qf4",
+ "name": "Mandra",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/mandra.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 121</em></p><p>Uma espécie de povo salamandra que habita áreas úmidas de água doce por toda Eem. Mandras são nadadoras especialistas, capazes de prender a respiração por um dia inteiro, e têm cabeças extremamente grandes para seus corpos, podendo engolir sua presa inteira, como uma cobra. Raramente vão para muito longe da água, pois ressecam severamente ao sol. Então, quando se afastam da água, frequentemente estão cobertas por bexigas d'água para se manterem úmidas.</p><p><strong>Nomes:</strong> Wogg, Salamon, Pangi, Arrotônio</p><h3>Habilidades</h3><p><strong class=\"ability\">Engolir</strong> Uma vez por Combate, num Acerto 9+, pode <strong>ENGOLFAR</strong> um alvo <em>Pequeno</em> ou <strong>ENREDAR</strong> um alvo maior.</p><p><strong class=\"ability\">Escorregadio</strong> Uma vez por Combate, pode negar um Contra-ataque. Além disso, mandras ganham +1 de Ataque na água.</p><p><strong class=\"ability\">Rede de Emaranhar</strong> Uma vez a cada 2 rodadas, pode fazer um Ataque à distância de Rede de Emaranhar. Num Acerto 6+, o alvo deve fazer um Teste de Agilidade:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–5</strong></td><td>O alvo fica <strong>ENREDADO</strong>.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo sofre Desvantagem na sua próxima Ação.</td></tr><tr><td><strong>9+</strong></td><td>O alvo desvia da rede.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>A pele de mandra seca rapidamente fora d'água, então muitas que se afastam se equipam com bexigas d'água. Se as bexigas d'água forem comprometidas, a mandra entra em pânico.</p><h3>Social</h3><p>Mandras são tímidas e frequentemente evitam outros, mantendo-se entre sua própria espécie em aldeias remotas. Em geral, são pescadoras e coletoras que desejam viver pacificamente, longe da agitação da sociedade. No entanto, nos últimos anos, à medida que culturas díspares se chocaram, mais e mais mandras partiram para explorar além das áreas úmidas em busca de aventura, fortuna e autodescoberta.</p><h3>Combate</h3><p>Mandras são guerreiras habilidosas que preferem cansar seus oponentes assumindo posições defensivas e usando redes de emaranhar. Frequentemente carregam lanças e escudos, e tentam cercar ou encurralar inimigos em corpos d'água, onde mandras se destacam.</p><h3>Derrota</h3><p>Se possível, mandras fogem para a água. Caso contrário, tentam negociar, oferecendo direções, rumores ou componentes para aliviar as tensões.</p><h3>Vitória</h3><p>Mandras frequentemente levam prisioneiros a seus líderes ou roubam seus inimigos, certificando-se de cobrir seus rastros para evitar qualquer retaliação.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Mandra",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/mandra.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 121
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!bM2cXUzLYsyU9Qf4"
+}

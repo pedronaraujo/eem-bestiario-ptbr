@@ -1,0 +1,78 @@
+{
+ "_id": "O7RwcRZ1OEufaxxc",
+ "name": "Anomo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/anomo.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 16</em></p><p>Considerados uma espécie de praga como gafanhotos ou quiloratos, anomos são alguns dos seres mais irritantes, limitados e francamente destrutivos das Terras de Eem. Sua verdadeira ameaça ocorre quando migram, reunindo-se em multidões impressionantes e colidindo com a paisagem como uma onda de lemingues pálidos. Embora muitos anomos provavelmente pereçam em uma migração por quedas, afogamentos e ataques de animais, eles nunca deixam de obstruir o mundo com tagarelice sem sentido, risadas e zombaria bufônica que soam como variações de “hurr”, “durr” e “ferp”.</p><h3>Habilidades</h3><p><strong class=\"ability\">Seguidor</strong> A pior coisa que um único anomo pode fazer a alguém é segui-lo. Um anomo não vai parar de seguir um alvo até ser de alguma forma distraído ou afastado. A cada dia que passa, 1d100 anomos adicionais chegam até que sejam tantos que possam causar um desastre ecológico.</p><p><strong class=\"ability\">Estampida</strong> Se uma migração selvagem de anomos cruzar o caminho de um PJ, ele deve fazer um Teste de Atletismo para evitar ser pego na insanidade de balbucios, colisões e pisoteios.</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>Sofre 2d6 de Pavor e perde todas as Rações e um item aleatório. 1d6 anomos começam a segui-lo.</td></tr><tr><td><strong>3–5</strong></td><td>Sofre 2d6 de Pavor e perde todas as Rações.</td></tr><tr><td><strong>6–8</strong></td><td>Sofre 1d6 de Pavor, mas escapa da estampida.</td></tr><tr><td><strong>9+</strong></td><td>Escapa da estampida ileso.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Como crianças pequenas, anomos são atraídos e distraídos por coisas novas e perseguem essa coisa até que algo mais intrigante apareça, geralmente algo brilhante.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Anomo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/anomo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 16
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!O7RwcRZ1OEufaxxc"
+}

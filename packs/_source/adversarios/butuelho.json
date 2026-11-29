@@ -1,0 +1,81 @@
+{
+ "_id": "e9U60gKvP5t3Re9K",
+ "name": "Butuelho",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/butuelho.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "goon",
+  "courage": {
+   "max": 1,
+   "value": 1
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1 · <strong>Classes</strong> Cp</p><p><em>Bestiário Vol. 1, pág. 30</em></p><p>Criaturas desconcertantemente fofas de longe, mas no momento em que suas bocas peludas se abrem para revelar uma vasta fileira de dentes longos, irregulares e tortos... bem, pode ser tarde demais para correr. Vistos mais frequentemente sozinhos, cheirando o ar inquisitivamente com orelhas em pé como um coelho, butuelhos dependem de emboscadas e de sobrepujar suas presas. Esses “batedores” solitários, como são chamados, na verdade nunca estão sozinhos, pois rondando na vegetação rasteira próxima sempre há um exército de butuelhos famintos esperando para atacar.</p><p><strong>Nomes:</strong> Dente-agulha, Ardiloso, Morde-Canela, Chuchu</p><h3>Habilidades</h3><p><strong class=\"ability\">Mordida de Aço</strong> Num Acerto 9+, um butuelho se prende ao alvo, causando 1d4 de <strong>PAVOR CONTÍNUO</strong> até ser arrancado (Teste de Potência para resistir).</p><h3>Vulnerabilidades</h3><p>Butuelhos temem barulhos altos e trovejantes, embora apenas gritar e berrar só os agite ainda mais. Eles amam carne, mas também são conhecidos por se distraírem com barras de doce.</p><h3>Combate</h3><p>Butuelhos enxameiam seus inimigos. Metade do seu grupo fareja o inimigo mais fraco e sem armadura, enquanto o resto se dispersa entre os outros. Qualquer momento em que sentem fraqueza e medo na presa, eles atacam e se amontoam sobre o indivíduo. Quando seus números são reduzidos à metade, eles recuam para sua toca.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": -2
+  }
+ },
+ "prototypeToken": {
+  "name": "Butuelho",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/butuelho.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1",
+   "classes": [
+    "Cp"
+   ],
+   "page": 30
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!e9U60gKvP5t3Re9K"
+}

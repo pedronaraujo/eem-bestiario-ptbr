@@ -1,0 +1,82 @@
+{
+ "_id": "4ySi43Crcgjc7fcL",
+ "name": "Com-tudo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/com-tudo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–3 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 41</em></p><p>Bichos desajeitados em formato de pera, que podem parecer razoavelmente inteligentes, mas não têm quase nenhuma capacidade cognitiva ou autoconsciência. Em vez disso, com-tudos agem com base nos impulsos mais simples: cheio ou não-cheio. Eles se congregam ao redor de pilhas de lixo, contêineres e latas de lixo, devorando sobras, refugo e até velharias. Com-tudos são considerados um tipo de praga, mas não apresentam ameaça real a menos que estejam famintos — caso em que uma manada de com-tudos com fome não deve ser subestimada. Algumas cidades incentivam a presença de com-tudos porque eles ajudam a descartar lixo e resíduos.</p><p><strong>Nomes: </strong>Sim, Sim, Sim, Uh-hum</p><h3>Habilidades</h3><p><strong class=\"ability\">Barriga de Com-Tudo</strong> Podem ingerir quase qualquer coisa e são completamente imunes a venenos, resíduos tóxicos e até poções mágicas. No entanto, mesmo que tais coisas não matem com-tudos, podem alterá-los e mutacioná-los.</p><p><strong class=\"ability\">Beliscar</strong> Em um Acerto Crítico, podem comer um item aleatório do inventário de um alvo.</p><h3>Vulnerabilidades</h3><p>Com-tudos não têm capacidade de pensamento tático e estratégico e podem ser facilmente evitados ou distraídos para outro lugar.</p><h3>Combate</h3><p>Com-tudos famintos não conseguem distinguir entre pessoas e coisas, o que pode rapidamente criar uma situação perigosa. Com-tudos são fisicamente densos e fortes o suficiente para derrubar portas e paredes em grandes manadas. Eles sobem uns por cima dos outros e atacam ao acaso. No entanto, mesmo com-tudos famintos são profundamente preguiçosos e se cansam de terrenos difíceis.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Com-tudo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/com-tudo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–3",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 41
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!4ySi43Crcgjc7fcL"
+}

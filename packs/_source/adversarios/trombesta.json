@@ -1,0 +1,81 @@
+{
+ "_id": "7WvxLwrpiGbNmDk9",
+ "name": "Trombesta",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/trombesta.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 177</em></p><p>Enormes bestas de carga lanosas que costumavam vagar pelo campo em grandes manadas. Com o auge da Era das Masmorras, foram caçadas por sua carne e couro até que restaram muito poucas. Os trolls de Dunk frequentemente as empregam como animais de carga e companheiras em troca de cuidado, comida e proteção contra weorgs.</p><p><strong>Nomes:</strong> Betsy, Moo, Pata-peluda, Barba Ruiva</p><h3>Habilidades</h3><p><strong class=\"ability\">Atropelar</strong> Pode fazer uma investida e atacar 1d4 alvos em Média ou Longa distância.</p><h3>Vulnerabilidades</h3><p>Apesar de seu grande tamanho, trombestas se assustam com bastante facilidade com coisas como ratos, fadas e outros bichos e rastejantes diminutos que as trombestas têm dificuldade de perceber. Se assustadas, trombestas fogem em estampida, não parando por nada por horas a menos que sejam domadas.</p><h3>Combate</h3><p>Trombestas são criaturas pacíficas em sua essência, mas atacam se ameaçadas ou assustadas e encurraladas. Elas pisoteiam seus inimigos e investem com seus crânios largos e robustos. Um grupo de trombestas circula seus oponentes para impedi--los de colocar seus filhotes em perigo.</p><p><strong class=\"ability\">MASCOTE</strong> Um PJ pode tentar domar uma trombesta não hostil fazendo um Teste de Sobrevivência 12+ por três dias consecutivos. Se não for bem-sucedido, a trombesta ou vagueia ou oferece resistência, mas não pode ser domada novamente.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Trombesta",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/trombesta.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "B"
+   ],
+   "page": 177
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!7WvxLwrpiGbNmDk9"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "2Gcqk3Rz8i9dWucU",
+ "name": "Narbo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/narbo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 133</em></p><p>Seres vegetais redondos e cheios de raízes, de tamanho variado, com bocas enormes. Vagam pelo campo em manadas chamadas rondas, rolando em vez de andar sobre seus membros atarracados. Narbos dormem na terra, plantados como nabos gigantes, até ficarem com fome ou serem perturbados. Quando seu suprimento de comida é ameaçado, são conhecidos por aterrorizar comunidades e importunar o gado.</p><p><strong>Nomes:</strong> Raiz-ruim, Grumbérculo, Grandevera, Tremóbora</p><h3>Habilidades</h3><p><strong class=\"ability\">Mastigar</strong> Em uma Falha Crítica contra o narbo, ele pode engolir ou quebrar a arma do atacante, ou causar Pavor.</p><p><strong class=\"ability\">Bola de Boliche</strong> Pode investir e atacar um alvo em Longa distância. Em um Acerto 6+, o alvo e qualquer um em Curta distância dele são derrubados e ficam <strong>PROSTRADOS</strong>.</p><p><strong class=\"ability\">Absorver Narbo</strong> Uma vez a cada rodada, Pavor contra o narbo sofre Desvantagem.</p><h3>Vulnerabilidades</h3><p>Narbos são vulneráveis a machados e cutelos, que causam 1d12 de Pavor a eles, cortando sua pele grossa como os vegetais que são. Pesticidas fazem narbos engasgarem e sufocarem, mas Campeões apenas ficam mais irritados.</p><h3>Combate</h3><p>Narbos frequentemente pegam inimigos de surpresa, que não esperam que vegetais gigantes emerjam da terra. São lutadores imprecisos, no entanto, que simplesmente usam suas bocas enormes para mastigar primeiro os alvos menores.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Qualquer Tamanho",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Narbo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/narbo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 133
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!2Gcqk3Rz8i9dWucU"
+}

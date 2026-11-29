@@ -1,0 +1,78 @@
+{
+ "_id": "uhqL7NaoSzBTdubX",
+ "name": "Lacraia Pisca-pisca",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/lacraia-pisca-pisca.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 108</em></p><p>Esses pequenos vermes das Subterras são conhecidos por seu único olho azul brilhante, que usam para se comunicar em belos espetáculos de luz piscante. Mas são bastante perigosos se forem abordados. Sua cusparada translúcida, que eles esguicham no rosto de predadores, é muito ácida e conhecida por cegar mineiros azarados.</p><h3>Habilidades</h3><p><strong class=\"ability\">Jorro Ácido</strong> Em um Acerto 9+, o alvo deve fazer um Teste de Vitalidade:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo fica <strong>CEGO</strong> durante a sessão e sofre +1d6 de Pavor.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo fica <strong>CEGO</strong> durante o Conflito e sofre +1d6 de Pavor.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo sofre +1d6 de Pavor.</td></tr><tr><td><strong>9+</strong></td><td>O alvo sofre Pavor normalmente.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>A seiva vermelha do <strong>SANGUE-DE-ETTIN</strong> neutraliza seu Jorro Ácido.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Lacraia Pisca-pisca",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/lacraia-pisca-pisca.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 108
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!uhqL7NaoSzBTdubX"
+}

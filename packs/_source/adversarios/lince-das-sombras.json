@@ -1,0 +1,82 @@
+{
+ "_id": "hTzjSLYz3HQOuACi",
+ "name": "Lince-das-sombras",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/lince-das-sombras.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 117</em></p><p>Esses grandes felinos quase invisíveis estão entre os predadores mais perigosos das Terras Cacas. Contos falam de fantasmas assassinos das montanhas que se alimentam de lagartos-das-fragas, ettins e viajantes solitários. Mas na verdade, é o lince-das-sombras, um felino solitário do tamanho de um cavalo, com dentes e garras afiadas como facas. Eles caçam à luz da lua e vagueiam invisíveis pelos afloramentos rochosos de colinas e cordilheiras.</p><p><strong>Nomes: </strong>Sombra, Velho Esgueirante, Presa Espiritual, Rabo Sussurrante</p><h3>Habilidades</h3><p><strong class=\"ability\">Perseguidor Invisível</strong> Atacantes só podem atacar um lince-das-sombras que já tenha revelado sua localização. Mesmo depois que um lince-das-sombras se revela, todos os Ataques contra ele sofrem Desvantagem.</p><p><strong class=\"ability\">Dilacerar</strong> Em um Acerto Crítico, um alvo fica <strong>SANGRANDO</strong>.</p><p><strong class=\"ability\">Desaparecer e Atacar</strong> Uma vez por Combate, quando um atacante obtém um Acerto com um Contra-ataque contra o lince-das-sombras, o lince pode desaparecer para evitar o Pavor e então reaparecer para Contra-atacar.</p><h3>Vulnerabilidades</h3><p>Circunstâncias ambientais que fazem seus corpos se tornarem visíveis (lama, neve, chuva, poeira) os deixam assustadiços. Se eles se veem, ou acreditam que são claramente vistos, fazem um Teste de Brio ou fogem.</p><h3>Combate</h3><p>Linces-das-sombras são extremamente agressivos. Eles atacam a presa menor e mais fraca e evitam alvos maiores se possível. No entanto, não têm medo de atacar um poderoso guerreiro que pareça apetitoso. Como poucos linces-das-sombras já foram superados na natureza, tendem a não fugir até terem conseguido uma refeição.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo"
+  ],
+  "level": 5,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Lince-das-sombras",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/lince-das-sombras.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 117
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!hTzjSLYz3HQOuACi"
+}

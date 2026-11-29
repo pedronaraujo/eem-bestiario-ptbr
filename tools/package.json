@@ -1,0 +1,12 @@
+{
+  "name": "eem-bestiario-ptbr-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "packs": "node compile-packs.mjs",
+    "unpack": "node compile-packs.mjs --unpack"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.0.0"
+  }
+}

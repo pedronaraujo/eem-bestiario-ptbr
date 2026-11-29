@@ -1,0 +1,82 @@
+{
+ "_id": "Ej0vyW9xMt0ohmqx",
+ "name": "Homúnculo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/homunculo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 102</em></p><p>Feitos por feiticeiros e bruxas com lama, gravetos, palha e outros refugos, são familiares e servos que obedecem a comandos simples. Homúnculos são frequentemente usados como assistentes, espiões e guardiões, sendo uma opção mais simples do que empregar diabretes imprevisíveis ou construir golens, um processo muito mais difícil. Geralmente têm forma humanoide em vários tamanhos, mas não têm personalidade real e costumam ser mudos.</p><p><strong>Nomes:</strong> Pal, Lug, Lombriga, Retch</p><h3>Habilidades</h3><p><strong class=\"ability\">Lealdade Inquestionável</strong> Nunca precisa fazer Testes de Brio e nunca trai seu mestre.</p><p><strong class=\"ability\">Construto Resiliente</strong> Imune a veneno. Se for <em>Grande</em> ou <em>Enorme</em>, ganha +2 de Bloqueio contra armas não <em>Mágicas</em>.</p><h3>Vulnerabilidades</h3><p>Homúnculos são suscetíveis a fogo e água de alto impacto, que causam o dobro de Pavor.</p><h3>Combate</h3><p>Homúnculos obedecem aos comandos de seu mestre — são incapazes de fazer o contrário. Em um Conflito, feiticeiros e bruxas geralmente os usam como guarda-costas ou como esgueiradores furtivos que escapam da batalha com algum item importante ou para completar uma tarefa. São implacáveis e insensíveis, essa é sua maior força; golpes que abalariam o herói mais corajoso deixam um homúnculo impassível.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Qualquer Tamanho",
+   "Solo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Homúnculo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/homunculo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 102
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Ej0vyW9xMt0ohmqx"
+}

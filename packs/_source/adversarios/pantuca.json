@@ -1,0 +1,81 @@
+{
+ "_id": "tjDiwMANJCTO8BmV",
+ "name": "Pantuca",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pantuca.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 2,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 142</em></p><p>Uma grande planta carnívora que esconde sua boca cheia de dentes atrás de um véu de belas pétalas rosadas — quase idêntica à flor gigante língua-de-lama. Suas bocas crescem tão largas e maleáveis que podem devorar um cavaleiro e seu cavalo num só gole. Mesmo que o fechamento de suas mandíbulas-armadilha, rápido como um relâmpago, erre o alvo, a planta-monstro tem videiras espinhosas que vergalham, agarram e constringem.</p><p><strong>Nomes: </strong>Gavinha, Vinha-venenosa, Flor-dente, Pétala-arrancadora</p><h3>Habilidades</h3><p><strong class=\"ability\">Estalo Relâmpago</strong> A primeira fase de um Conflito com uma pantuca é Combate, seguido de Domar, Improvisar e Fugir. Uma pantuca ataca primeiro na primeira rodada.</p><p><strong class=\"ability\">Boca Dentuça</strong> Pode fazer um Ataque de Boca Dentuça. Em um Acerto Crítico, um alvo fica <strong>ENGOLFADO</strong>.</p><p><strong class=\"ability\">Videiras Espinhosas</strong> Uma vez a cada rodada, pode fazer um Ataque de Videiras Espinhosas contra um alvo aleatório a Curta ou Média distância. Em um Acerto Crítico, um alvo fica <strong>ENREDADO</strong>.</p><h3>Vulnerabilidades</h3><p>Pantucas absorvem água lentamente por suas presas e não gostam de saturação excessiva em seu solo. Elas se retraem e fecham suas bocas se confrontadas com grandes quantidades de líquido.</p><h3>Combate</h3><p>Pantucas emboscam viajantes desavisados sem aviso. Embora tenham evoluído naturalmente para se parecer com a flor gigante língua-de-lama, elas também crescem e se escondem atrás de árvores, arbustos e vegetação rasteira. Suas videiras espinhosas, embora eficazes, vergalham sem precisão. Se estiverem famintas, pantucas podem até se desenraizar e cambalear para capturar presas.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pantuca",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pantuca.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "B"
+   ],
+   "page": 142
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!tjDiwMANJCTO8BmV"
+}

@@ -1,0 +1,84 @@
+{
+ "_id": "odDH1a1zhbAV96LY",
+ "name": "Feiticeiro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/feiticeiro.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 4,
+  "attack": 3,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 72</em></p><p>Raros e envoltos em suspeita, esses poderosos magos empunham magia arcana frequentemente aprendida ao longo de vidas anormalmente longas. A maioria do povo comum acredita que feiticeiros existem apenas em contos de fadas, ou que a magia é incognoscível e seus segredos foram perdidos há muito tempo. Mas feiticeiros existem, por mais poucos que sejam, e dedicam suas vidas a estudo obsessivo, impulsionados a desenterrar e desencadear o imenso poder do mundo antigo.</p><p><strong>Nomes:</strong> Margir, Hedra, Zhadazar, Audrastica</p><h3>Habilidades</h3><p><strong class=\"ability\">Feitiçaria</strong> Role duas vezes na tabela de Feitiços (pág. 192). Pode usar ambos uma vez por rodada.</p><p><strong class=\"ability\">Magia Arcana</strong> Role 3d12 ou escolha os 3 feitiços de magia arcana do feiticeiro:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Bola de Fogo. </strong>Uma vez a cada 2 rodadas, pode fazer um Ataque à distância com uma bola de chamas mágica contra um alvo em Média, Longa ou Remota distância. O alvo e qualquer um em Curta distância dele sofrem 2d10 de Pavor (Teste de Agilidade para reduzir o Pavor à metade).</td></tr><tr><td><strong>2</strong></td><td><strong>Enfeitiçar. </strong>Uma vez por rodada, um alvo se torna <strong>ENFEITIÇADO</strong> (Teste de Brio com Desvantagem para resistir).</td></tr><tr><td><strong>3</strong></td><td><strong>Enervar. </strong>Uma vez a cada 3 rodadas, pode sugar a força vital de um alvo, causando Pavor automaticamente. O feiticeiro cura essa quantidade de Coragem.</td></tr><tr><td><strong>4</strong></td><td><strong>Familiar. </strong>O feiticeiro mantém um familiar, frequentemente um homúnculo, golem ou diabrete. O feiticeiro pode ver e ouvir através do familiar. O familiar também é um <em>Sortilegista </em>além de suas Habilidades inerentes.</td></tr><tr><td><strong>5</strong></td><td><strong>Olhar de Pedra.</strong> Uma vez a cada 3 rodadas, pode <strong>PARALISAR</strong> um alvo em Curta ou Média distância (9+ no Teste de Vitalidade para resistir). Se o alvo ficar <strong>PARALISADO</strong> por 3 rodadas consecutivas, ele é <strong>AMALDIÇOADO</strong> e vira pedra permanentemente.</td></tr><tr><td><strong>6</strong></td><td><strong>Imagens Espelhadas.</strong> Uma vez por Combate, pode conjurar 1d10+1 ilusões idênticas de si mesmo. A cada rodada, escolha qual número é o feiticeiro real. Imagens espelhadas são destruídas se Atingidas.</td></tr><tr><td><strong>7</strong></td><td><strong>Tempestade de Gelo. </strong>Uma vez por Combate, escolha um alvo em Média, Longa ou Remota distância. O alvo e qualquer um em Curta e Média distância a ele sofrem Pavor, ficam <strong>CEGOS</strong> e <strong>ENREDADOS</strong>, e fazem Ataques à distância com Desvantagem. Os efeitos duram até que os personagens afetados se movam para Longa distância em relação à tempestade.</td></tr><tr><td><strong>8</strong></td><td><strong>Raio. </strong>Uma vez a cada 2 rodadas, pode fazer um Ataque à distância com um raio contra um alvo em Média, Longa ou Remota distância. Em um Acerto 9+, o raio ricocheteia e Atinge 3 outros alvos em Curta e Média distância do original, causando 1d8, 1d6 e 1d4 de Pavor, respectivamente.</td></tr><tr><td><strong>9</strong></td><td><strong>Armadura de Runas. </strong>Ganha +3 de Bloqueio, exceto contra magia e itens <em>Mágicos</em>.</td></tr><tr><td><strong>10</strong></td><td><strong>Invocar. </strong>Uma vez por Combate, pode invocar uma criatura ou bicho aleatório sob o controle do feiticeiro.</td></tr><tr><td><strong>11</strong></td><td><strong>Máscara Derretida.</strong> Ganha imunidade a todo fogo e calor. Qualquer um que Atingir o feiticeiro em combate corpo a corpo sofre 1d6 de Pavor.</td></tr><tr><td><strong>12</strong></td><td><strong>Banir. </strong>Uma vez a cada 2 rodadas, pode banir um item <em>Mundano</em> ou <em>Magnífico</em> de um alvo para outra dimensão. O item só retorna com a Derrota do feiticeiro.</td></tr></tbody></table><h3>Social</h3><p>Feiticeiros frequentemente habitam torres antigas e complexos isolados cheios de armadilhas, sozinhos, exceto por seus familiares e capangas. Importam-se pouco com conforto, preferindo em vez disso se debruçar sobre livros antigos, só deixando seus santuários para explorar ruínas em busca de conhecimento perdido e objetos de poder. Muitos possuem personalidades astutas e voláteis, acreditando ser deuses entre mortais. Mas estão bastante dispostos a barganhar, ou melhor ainda, enganar aventureiros incautos para conseguir o que querem.</p><h3>Combate</h3><p>Feiticeiros frequentemente empregam hordas de capangas (golens, homúnculos, esqueletos) para proteger seus interesses, já que não podem ser incomodados com perigos mesquinhos. Mas se um feiticeiro considerar necessário, ele evoca magia terrível para destruir seus inimigos. Geralmente miram primeiro em outros manipuladores de magia, recebendo a chance de demonstrar sua supremacia. Sem isso, eles importunam ou incapacitam guerreiros formidáveis, qualquer um com aquele brilho clássico e heroico de matador de magos nos olhos.</p><h3>Derrota</h3><p>Feiticeiros usam tudo à sua disposição para escapar e, se encurralados, barganham por suas vidas com promessas de poder. Se os PJs deixarem um feiticeiro sobreviver, provavelmente ganharão um arqui-inimigo no processo. Há uma chance de 1 em 6 de um feiticeiro morto perder o controle de seu poder mágico e se transmogrificar em uma nuvem destrutiva de energia bruta, causando Pavor a qualquer um em Curta e Média distância.</p><h3>Vitória</h3><p>Feiticeiros frequentemente precisam de prisioneiros e reúnem seus inimigos para uso posterior em experimentos ou rituais. Alguns enviam seus cativos em missões assustadoras em busca de algum reagente ou <em>Relíquia</em> — magicamente controlados, é claro.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo",
+   "Lacaios",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Feiticeiro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/feiticeiro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 72
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!odDH1a1zhbAV96LY"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "KmdkfwEERMtciYw4",
+ "name": "Quimera do Mar",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/quimera-do-mar.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 155</em></p><p>Um raro e monstruoso tubarão que tem três cabeças distintas e nove estômagos. Níades acreditam que quimeras do mar, também chamadas de trimegalodontes, representam as “almas” do oceano: serenidade, raiva e mistério. A cabeça de tubarão-martelo representa serenidade em sua testa larga e plana, enquanto o tubarão-branco representa raiva com sua boca de dentes gigantes. O longo focinho e o sorriso bizarro do tubarão-duende representam os segredos incognoscíveis das profundezas do oceano.</p><p><strong>Nomes:</strong> Laga, Shorak, Três-caras, Água Negra</p><h3>Habilidades</h3><p><strong class=\"ability\">Três Cabeças</strong> A cada rodada, cada cabeça pode atacar ou usar sua Ação especial: <strong>Tubarão-Martelo: </strong>Como reação, pode bloquear 1d8 de Pavor. <strong>Tubarão-Branco: </strong>Pode abalroar uma embarcação, virando um barco pequeno ou causando automaticamente Pavor ao Casco de um navio. <strong>Tubarão-Duende: </strong>Pode causar Desvantagem a 1d4 alvos em Curta e Média distância pelo resto da rodada.</p><h3>Vulnerabilidades</h3><p>Quimeras do mar têm uma longa e histórica relação com níades, que reverenciam as bestas como divindades. Se uma quimera do mar for presenteada com uma oferenda de presa viva, a besta fica calma e se alimenta.</p><h3>Combate</h3><p>Quimeras do mar são predadoras de ápice no oceano, e só têm dificuldade com krakens, serpentes marinhas e o temido leviatã. Não temem mais nada e atacam implacavelmente, especialmente depois de sentir cheiro de sangue. Normalmente estão na ofensiva total, mas contra inimigos muito formidáveis, quimeras do mar podem lutar defensivamente. O tubarão-martelo pode focar em desviar golpes, enquanto o tubarão-duende confunde oponentes, deixando apenas o tubarão-branco para mordê-los. Se uma quimera do mar for reduzida a 5– de Coragem, ela foge para as profundezas do oceano.</p><h3>Manufatura</h3><p><strong>Arpão de Quimera Do Mar </strong>(Manufaturar ) Componentes: Dentes de Quimera do Mar + <strong>VULCANITO</strong>. Efeito: Garante +1 de Ataque debaixo d'água. Quando arremessado, num 9+, marca um Acerto Crítico.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Aquático"
+  ],
+  "level": 5,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Quimera do Mar",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/quimera-do-mar.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 155
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!KmdkfwEERMtciYw4"
+}

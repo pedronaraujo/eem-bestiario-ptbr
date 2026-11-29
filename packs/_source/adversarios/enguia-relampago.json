@@ -1,0 +1,84 @@
+{
+ "_id": "8020T5GG7l1sQ6TI",
+ "name": "Enguia-relâmpago",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/enguia-relampago.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 57</em></p><p>Peixes resistentes que vivem tanto em água doce quanto salgada, geralmente perto de rochas, ruínas e recifes. Enguias--relâmpago produzem eletricidade pela maneira distinta como nadam, num tipo de movimento em espiral que gera uma carga poderosa, projetada num longo arco. Enguias-relâmpago são bastante agressivas e atacam de seus buracos sempre que um intruso entra em Média distância ou mais próximo. Algumas níades até as usam como sistemas de alarme para avisar de intrusos.</p><p><strong>Nomes:</strong> Zappra, Lectra, Sparko, Mordida-choque</p><h3>Habilidades</h3><p><strong class=\"ability\">Arco Relâmpago</strong> Uma vez a cada 2 rodadas, pode fazer um Ataque corpo a corpo ou à distância com um arco de relâmpago. Em um Acerto 9+, o alvo fica <strong>ATORDOADO</strong>, e 1d4 alvos em Curta distância sofrem metade do Pavor.</p><h3>Vulnerabilidades</h3><p>Enguias-relâmpago podem sofrer sobrecarga elétrica se ingerirem qualquer coisa metálica, mesmo moedas ou pequenos acessórios. Sempre que usarem seu Arco Relâmpago depois disso, também causam Pavor a si mesmas.</p><h3>Combate</h3><p>Saltando de seus esconderijos, enguias-relâmpago expelem sua carga elétrica contra inimigos para atordoá-los e deixá-los indefesos na água. Então circulam suas vítimas e mordem com dentes afiados enquanto recarregam sua energia. Preferem alvos <em>Pequenos</em> a menos que seus números sejam grandes.</p><h3>Manufatura</h3><p><strong>Traço de Armas #[Relâmpago] </strong>(Manufaturar ) Componentes: Bexiga de Relâmpago + qualquer receita de arma flexível. Efeito: A arma ganha o traço #[relâmpago] — causa +1d4 de Pavor, mas numa Falha Crítica o usuário sofre 4 de Pavor.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo",
+   "Aquático",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Enguia-relâmpago",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/enguia-relampago.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 57
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!8020T5GG7l1sQ6TI"
+}

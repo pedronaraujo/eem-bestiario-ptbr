@@ -1,0 +1,81 @@
+{
+ "_id": "DPfADSubXJjwvNRf",
+ "name": "Montez",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/montez.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 129</em></p><p>Feras cruéis de cascos que caçam nas fendas e áreas montanhosas das Terras Cacas. A carga de um montez é tão forte que até mesmo montezes juvenis são conhecidos por partir pedras com seus largos chifres espiralados, uma tática que usam para atordoar sua presa antes de devorá-la.</p><p><strong>Nomes:</strong> Casco-tremor, Homem da Montanha, Bate-pedra, Cavalo-aríete</p><h3>Habilidades</h3><p><strong class=\"ability\">Passo Saltitante</strong> O primeiro Ataque a cada rodada contra um montez sofre Desvantagem.</p><p><strong class=\"ability\">Aríete</strong> Montezes sofrem metade do Pavor de armas contundentes. Seu Pavor sempre ignora Bloqueio, e eles facilmente derrubam portas, atravessam paredes e danificam veículos.</p><p><strong class=\"ability\">Chifres de Carga</strong> Pode fazer uma investida e atacar um alvo em Média ou Longa distância. Em um Acerto 9+, o alvo fica <strong>ATORDOADO</strong> e é derrubado <strong>PROSTRADO</strong>.</p><h3>Vulnerabilidades</h3><p>Montezes são bichos ferozes e poderosos que respeitam outras bestas poderosas. Raramente se envolvem em uma luta com um inimigo que não demonstra absolutamente nenhum medo ou é intimidador.</p><h3>Combate</h3><p>Montezes correm audaciosamente e colidem com qualquer um e qualquer coisa. São surpreendentemente ágeis e saltitam como cervos. E podem até escalar superfícies rochosas íngremes e árvores resistentes. Montezes perseguem agressivamente ameaças em fuga, até através das paredes de edifícios.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Montez",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/montez.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B"
+   ],
+   "page": 129
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!DPfADSubXJjwvNRf"
+}

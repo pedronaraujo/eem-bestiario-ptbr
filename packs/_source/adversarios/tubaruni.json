@@ -1,0 +1,83 @@
+{
+ "_id": "p6jkzwaExtKDWZfs",
+ "name": "Tubarúni",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/tubaruni.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 179</em></p><p>Uma espécie de povo tubarão anfíbio temido por outros habitantes do mar por suas práticas de caça implacáveis e comportamento severo. Tubarúnis preferem viajar e trabalhar sozinhos como caçadores de recompensas, caçadores furtivos e armadilheiros. Variam em aparência tanto quanto tubarões e podem variar de magros e esguios a bastante musculosos e corpulentos. Embora suas brânquias tenham se adaptado à respiração aérea, eles se saem mal em climas secos, raramente se aventurando fora de regiões costeiras e úmidas.</p><p><strong>Nomes:</strong> Rooka, Nurza, Meyko, Zandrella</p><h3>Habilidades</h3><p><strong class=\"ability\">Cheirar Medo</strong> No início de um Conflito, todos os personagens devem fazer um Teste de Brio. Em um 5–, os alvos sofrem Desvantagem em rolagens de Pavor contra o tubarúni pelo resto do Conflito.</p><p><strong class=\"ability\">Boca Dentuça</strong> Em qualquer Falha de um Ataque contra ele, o tubarúni causa Pavor ou quebra a arma do atacante.</p><h3>Vulnerabilidades</h3><p>Tubarúnis têm narizes extremamente sensíveis. Um Ataque forte e direto (com Desvantagem) ao nariz de um tubarúni o <strong>ATORDOA</strong>.</p><h3>Social</h3><p>Tubarúnis são durões e indiferentes, e frequentemente parecem estar de cara feia mesmo quando estão felizes. Como a maioria do povo tende a ficar fora de seu caminho, tubarúnis se surpreendem com qualquer um que os desafie ou enfrente. São facilmente ofendidos e conhecidos por retaliar com violência para manter as aparências. Acima de tudo, no entanto, tubarúnis valorizam suas caçadas e barganham de bom grado por pistas e informações que ajudem em sua busca.</p><h3>Combate</h3><p>Tubarúnis lutam ferozmente, atacando primeiro o combatente mais forte para se exibir e intimidar outros inimigos. São implacáveis e vão para o sangue, nunca segurando golpes. Tubarúnis tentam usar seu ambiente para ganhar vantagem, ou trabalham para isolar e dividir seus oponentes. Empunham uma infinidade de armas, carregando múltiplas armas à distância e corpo a corpo para qualquer situação.</p><h3>Derrota</h3><p>Tubarúnis são deselegantes na derrota. Culpam outros e fazem alarde sobre justiça, mesmo quando usam táticas desonestas. Embora raramente fujam, declaram-se “finalizados”, nunca admitindo derrota embora o resultado possa ser óbvio.</p><h3>Vitória</h3><p>Dependendo de seus objetivos, tubarúnis optam por fazer prisioneiros ou então devorar seus inimigos Derrotados se a vontade apertar. Na maioria dos casos, tubarúnis procuram tirar o máximo proveito de suas vitórias e buscar uma recompensa em potencial.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Tubarúni",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/tubaruni.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 179
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!p6jkzwaExtKDWZfs"
+}

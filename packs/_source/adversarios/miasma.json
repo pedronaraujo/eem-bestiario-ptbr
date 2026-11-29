@@ -1,0 +1,76 @@
+{
+ "_id": "aFLbAfsWuYc7rAlF",
+ "name": "Miasma",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/miasma.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 128</em></p><p>Uma terrível maldição sobre a terra. Também conhecido como Velha Névoa ou Hálito de Bruxa, o Miasma é uma névoa misteriosa que engole a vítima e a faz perder o caminho, ou pior. O Miasma se comporta quase como algo vivo, uma espécie de neblina espectral que evoca pavor e desespero em qualquer um pego por ele. Encontrar-se perdido em uma porção de Miasma é flertar com um fim triste e solitário. Apenas alguns dos mais sábios mestres do saber em Eem conhecem inteiramente a conexão do Miasma com seu mestre, o Rei Miasma. Na verdade, a maioria das pessoas nunca ouviu falar do Rei Miasma; ou, se ouviu, acredita que ele não passa de uma lenda ou conto de fadas para assustar crianças.</p><h3>Habilidades</h3><p><strong class=\"ability\">Perdido no Miasma</strong> Quando alguém adentra o Miasma, precisa de 2 Testes de Viagem bem-sucedidos (com Desvantagem) para escapar.</p><p><strong class=\"ability\">Fim Terrível</strong> Role 1d4 para determinar os efeitos imediatos do Miasma sobre as vítimas em seu interior:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Pavor Opressivo.</strong> Sofre 1d12 de Pavor e, a cada Turno de Viagem seguinte, sofre 1d6 de Pavor.</td></tr><tr><td><strong>2</strong></td><td><strong>Separados.</strong> Aliados são aleatoriamente separados uns dos outros em dois ou três grupos e devem fazer seus próprios Testes de Viagem para escapar ou se reunir.</td></tr><tr><td><strong>3</strong></td><td><strong>Mortos Inquietos. </strong>2d6 esqueletos emergem do Miasma e atacam.</td></tr><tr><td><strong>4</strong></td><td><strong>Esperança Perdida. </strong>Todos perdem seus Pontos de Missão da sessão.</td></tr></tbody></table><p><strong class=\"ability\">A Velha Névoa</strong> Em casos raros, o Miasma ataca fisicamente, mas na maioria das vezes está dormente e é mais um perigo ambiental do que um inimigo. O Miasma sempre ataca se um PJ esqueleto estiver presente.</p><h3>Vulnerabilidades</h3><p>Se personagens perdidos no Miasma demonstrarem grande esperança e coragem, ou mesmo cantarem uma canção inspiradora, eles não sofrem Desvantagem nos Testes de Viagem.</p><h3>Manufatura</h3><p><strong>Amuleto Amaldiçoado </strong>(Manufaturar ) Componentes: Frasco de Miasma + <strong>AMULETO GARRIDO</strong> . Efeito: O usuário sofre uma <strong>MALDIÇÃO</strong> aleatória (pág. 190).</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Miasma",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/miasma.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 128
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!aFLbAfsWuYc7rAlF"
+}

@@ -1,0 +1,82 @@
+{
+ "_id": "CwRIh60qazGz9ZGg",
+ "name": "Enguidra",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/enguidra.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 58</em></p><p>À espreita em ruínas abandonadas e recifes de coral nas águas rasas dos oceanos, enguidras aguardam para atacar presas desafortunadas com suas muitas cabeças. São surpreendentemente furtivas na água apesar de seu grande tamanho, deitando-se no fundo do oceano, escondendo-se atrás de rochas e corais. Por essa razão, preferem permanecer no mar. Mas quando a comida é escassa, uma enguidra emerge na arrebentação, procurando presas ao longo da costa.</p><p><strong>Nomes:</strong> Zyllathun, Scatha, Kar'ibar, Rothmar</p><h3>Habilidades</h3><p><strong class=\"ability\">Multicéfala</strong> Role 1d4+2 para determinar o número de cabeças da enguidra. Cada cabeça concede uma Ação a cada rodada.</p><p><strong class=\"ability\">Cabeças Regenerantes</strong> Enguidras só podem ser mortas quando todas as suas cabeças são destruídas. No início de um Conflito, divida a Coragem da enguidra pelo número de cabeças (arredondado para baixo) para determinar a Coragem de cada cabeça. Quando uma cabeça perde toda sua Coragem, é considerada destruída. No entanto, a cada 2 rodadas, uma cabeça destruída cresce de volta e regenera sua Coragem completamente.</p><p><strong class=\"ability\">Sangue Tóxico</strong> Se uma cabeça for destruída por um atacante em Curta distância, ele fica <strong>ENVENENADO</strong> por uma explosão do sangue tóxico da enguidra (Teste de Vitalidade para resistir).</p><p><strong class=\"ability\">Eletropulso</strong> Uma vez a cada 3 rodadas, a enguidra pode emitir uma onda de choque elétrico, atacando todos os alvos em Curta e Média distância.</p><h3>Vulnerabilidades</h3><p>Se a presa de uma enguidra ziguezaguear e correr em círculos ao redor dela, isso pode confundir e desorientar a besta, resultando em metade das cabeças sofrendo Desvantagem em seus próximos Ataques. Isso pode até torcer as cabeças, amarrando-as em nós.</p><h3>Combate</h3><p>As cabeças de uma enguidra raramente focam em um inimigo específico, cada uma provavelmente ataca o que quer que esteja se movendo à sua frente. Elas dependem de seu poder e força bruta, em vez de pensamento tático, e emitem um Eletropulso sempre que possível. Quando reduzidas a uma última cabeça, enguidras sempre fogem para o oceano.</p><h3>Manufatura</h3><p><strong>Traço de Armas #[Eletropulso] </strong>(Manufaturar ) Componentes: Glândula de Enguidra + qualquer receita de arma de lâmina, contundente ou de haste. Efeito: A arma ganha o traço #[eletropulso] — uma vez por Combate, causa 3 de Pavor a todos os alvos em Curta distância.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo"
+  ],
+  "level": 5,
+  "parley": "1 (D)",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Enguidra",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/enguidra.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 58
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!CwRIh60qazGz9ZGg"
+}

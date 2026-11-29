@@ -1,0 +1,83 @@
+{
+ "_id": "TT0F07RajAptBWym",
+ "name": "Quimera",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/quimera.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 154</em></p><p>Bestas poderosas mais comuns no reino de Muçara, quimeras são conhecidas por migrar para outros reinos quando uma de suas três cabeças vence a discussão para convencer as outras. Entre o leão, a cabra e a serpente, cada cabeça frequentemente briga por qual tem mais oportunidades que as outras. Enquanto o leão pode querer petiscar um aventureiro desgarrado, a cabra pode querer procurar trevos-de-quatro-folhas, tudo enquanto a serpente sibilante reclama que mal consegue ver alguma coisa — já que é a cauda. Isso levou muitas quimeras a adotar um sistema de votação para tomar suas decisões, que levam muito a sério. Elas silenciam qualquer um que tente interromper, para que a votação ocorra adequadamente.</p><p><strong>Nomes: </strong>Charlarang, Recklaw, Grumblor, Sheerla</p><h3>Habilidades</h3><p><strong class=\"ability\">Cabeças da Quimera</strong> Quando uma quimera ataca, role 1d6 para determinar um benefício extra:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Coração de Leão. </strong>Em um Acerto 6+, ganha 1d6 de Coragem.</td></tr><tr><td><strong>2</strong></td><td><strong>Mordida de Leão. </strong>+3 de Pavor.</td></tr><tr><td><strong>3</strong></td><td><strong>Chifres de Cabra. </strong>Ganha Vantagem no próximo Ataque.</td></tr><tr><td><strong>4</strong></td><td><strong>Grito da Cabra. </strong>Alvo sofre +2 de Defesa por uma rodada.</td></tr><tr><td><strong>5</strong></td><td><strong>Velocidade da Serpente. </strong>Ganha –1 de Defesa por uma rodada.</td></tr><tr><td><strong>6</strong></td><td><strong>Mordida de Serpente.</strong> O alvo fica <strong>ENVENENADO</strong>.</td></tr></tbody></table><p><strong class=\"ability\">Rugido Ensurdecedor</strong> Durante o Combate, o rugido constante do leão é tão alto que qualquer um até Longa distância fica <strong>SURDO</strong>.</p><h3>Vulnerabilidades</h3><p>Em uma Falha Crítica, a quimera perde uma Ação naquela rodada devido a desentendimentos.</p><h3>Social</h3><p>As três cabeças de uma quimera pensam totalmente diferente e raramente concordam. São notoriamente briguentas e frequentemente precisam colocar as decisões em votação. A cabeça de leão geralmente pensa com o estômago, a cabeça de cabra é emocional e pensa com o coração, e a cabeça de serpente anseia por poder e riquezas. O que elas detestam ainda mais do que umas às outras são sabichões que acham que têm todas as respostas.</p><h3>Combate</h3><p>Quimeras lutam ferozmente quando desafiadas, raramente recuando. É provável que dividam sua atenção para três alvos ao mesmo tempo: isso pode parecer estratégico, mas é mais provável que simplesmente não consigam concordar sobre quem atacar.</p><h3>Derrota</h3><p>Quimeras culpam umas às outras por perder, frequentemente esquecendo seu perigo iminente. Se forçadas a fugir, sobem para algum rochedo remoto ou ravina esquecida para gritar umas com as outras.</p><h3>Vitória</h3><p>Quimeras adoram se gabar, especialmente a cabeça que é responsável pela decisão ter sido bem-sucedida. Para a sorte de PJs ainda inteiros, eles podem ter uma chance de escapulir enquanto a criatura discute sobre quem come o quê.</p><h3>Manufatura</h3><p><strong>Queijo de Cabra da Quimera </strong>(Culinária ) Componentes: Leite de Cabra da Quimera. Efeito: Alimenta +2 pessoas por uso. Ganha Vantagem no próximo Ataque.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo",
+   "Rápido"
+  ],
+  "level": 5,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Quimera",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/quimera.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 154
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!TT0F07RajAptBWym"
+}

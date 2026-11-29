@@ -1,0 +1,83 @@
+{
+ "_id": "limdEcafFLJ6c05g",
+ "name": "Guerreiro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/guerreiro.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 96</em></p><p>Cavaleiros, paladinos, soldados, heróis do povo — eles têm muitos nomes. Alguns seguem um código de honra e lei, enquanto outros são vigilantes, vagando pela terra. O que todos têm em comum é o talento para combate marcial. Hoje em dia, não há muita necessidade de soldados e cavaleiros, pois não há guerra declarada há cem anos. Mas alguns dizem que um conflito crescente está se aproximando das Terras de Eem, e o povo em breve precisará de todos os guerreiros que puder reunir.</p><p><strong>Nomes:</strong> Tolwar, Zonja, Hesh, Lolar</p><h3>Habilidades</h3><p><strong class=\"ability\">Golpe Varredor</strong> Uma vez por Combate, pode atacar 1d4+1 alvos em Curta distância.</p><p><strong class=\"ability\">Duelo (Cm)</strong> Uma vez por Combate, pode iniciar um duelo com um alvo. Por 1d4 rodadas, o guerreiro e seu alvo só podem usar Ações para atacar um ao outro, e outros combatentes não podem interferir. Num 3–8, tanto o guerreiro quanto o alvo Acertam com um Contra-ataque.</p><h3>Social</h3><p>Guerreiros podem ser andarilhos, rabugentos, valentões ou lutadores profissionais apenas procurando um lugar para usar suas habilidades e servir. Frequentemente respeitam demonstrações de força e não gostam de covardia. Guerreiros usam força contra força quando desafiados e odeiam ser desmoralizados em público (mesmo que não possam sustentar suas bravatas). Os mais vaidosos deles podem ser persuadidos com promessas de glória, enquanto aqueles de coração mais puro não perderão a chance de ajudar alguém necessitado.</p><h3>Combate</h3><p>Guerreiros são proficientes com todas as armas comuns. Geralmente carregam uma arma à distância, além de uma arma de uma mão e um escudo ou de uma arma de duas mãos. Avaliam seus inimigos rapidamente e focam seus esforços em neutralizar as maiores ameaças. Guerreiros também usam os arredores, terreno e clima a seu favor, sempre procurando maneiras de desequilibrar e confundir seus inimigos.</p><h3>Derrota</h3><p>Guerreiros respeitam a força. Se Derrotados, em muitos casos um guerreiro com senso de honra se rende e parabeniza seu oponente por uma boa luta. Um guerreiro mais sinistro pode fugir para lutar outro dia, mas raramente são covardes declarados.</p><h3>Vitória</h3><p>Guerreiros eliminam ameaças perigosas, mas não são necessariamente assassinos. Uma boa surra costuma ser o suficiente para satisfazer a posição de um guerreiro, para ensinar uma lição aos ofensores e espalhar a palavra de sua proeza.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Guerreiro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/guerreiro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 96
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!limdEcafFLJ6c05g"
+}

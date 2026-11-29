@@ -1,0 +1,82 @@
+{
+ "_id": "rbNcn2zdkcfCPezT",
+ "name": "Rola-rocha",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/rola-rocha.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 160</em></p><p>Insetoides enormes que consomem pedra e outros minerais, o que por sua vez fortalece suas carapaças incrivelmente duras. Rola-rochas são odiados por goblins das Subterras por causar danos estruturais a seus altos arranha-céus subterrâneos. No entanto, anorques têm uma relação simbiótica com rola-rochas, utilizando suas poderosas mandíbulas trituradoras para quebrar detritos de mineração e lixo de seus assentamentos.</p><p><strong>Nomes:</strong> Dente-de-rocha, Pedregulho, Croc, Bocarra-das-rochas</p><h3>Habilidades</h3><p><strong class=\"ability\">Carapaça de Pedra</strong> Rolagens de Pavor contra rola-rochas sofrem Desvantagem.</p><p><strong class=\"ability\">Cuspidor de Rocha</strong> Pode fazer Ataques à distância cuspindo rochas de sua moela.</p><p><strong class=\"ability\">Mandíbulas Trituradoras</strong> Rola-rochas podem esmagar pedra, entortar metal e liquefazer carne e matéria vegetal em suas poderosas mandíbulas. Num Acerto Crítico corpo a corpo, destrói a arma ou peça de armadura do alvo.</p><h3>Vulnerabilidades</h3><p>Rola-rochas são lentos, desajeitados e extremamente pesados. Não podem nadar e detestam água.</p><h3>Combate</h3><p>Rola-rochas ameaçados atacam primeiro à distância, cuspindo rochas não digeridas e cheias de bile de suas moelas, enquanto outros do seu grupo correm em direção a seus inimigos para encurralá-los contra paredes rochosas e pedregulhos. Adoram comer armas e armaduras de metal e são primeiro atraídos por inimigos usando esses itens.</p><h3>Manufatura</h3><p><strong>Poção de Mordida de Rocha </strong>(Alquimia) Componentes: Moela de Rola-Rocha + <strong>TREPADEIRA PODRE</strong>. Efeito: Quem beber pode sobreviver comendo pedras por uma semana.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Rola-rocha",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/rola-rocha.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 160
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!rbNcn2zdkcfCPezT"
+}

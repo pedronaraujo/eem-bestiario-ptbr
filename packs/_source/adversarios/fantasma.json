@@ -1,0 +1,84 @@
+{
+ "_id": "QcgRRaal1M2HoOmO",
+ "name": "Fantasma",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/fantasma.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 71</em></p><p>Sombras espectrais raras que permanecem após uma pessoa morrer sem cumprir algo em vida. Mais do que seu vapor pálido e nevoento e sua frieza incorpórea, é o objetivo de um fantasma que o define. Eles se apegam a este mundo por vingança? Ou algo mais nobre como amor verdadeiro? Fantasmas variam enormemente em espécie, personalidade e suas motivações para persistir no mundo dos vivos.</p><p><strong>Nomes: </strong>Albrecht, o Amaldiçoado, A Dama Perdida, Velho Trovão, Arrasta-correntes</p><h3>Habilidades</h3><p><strong class=\"ability\">Assustar</strong> No início de um Conflito, todos que veem um fantasma ou <em>Grupo</em> de fantasmas devem fazer um Teste de Brio. Em um 5–, ficam <strong>APAVORADOS</strong>.</p><p><strong class=\"ability\">Incorpóreo</strong> O Ataque de um fantasma não pode ser Bloqueado ou repelido por qualquer meio que não seja um item <em>Mágico</em> ou <em>Relíquia</em> especificamente projetada para isso. Armas <em>Mundanas</em> e <em>Magníficas</em> (exceto #[aço frio]) causam Pavor com Desvantagem contra eles. Fantasmas podem atravessar objetos sólidos, incluindo seres vivos, sem impedimento.</p><p><strong class=\"ability\">Telecinese</strong> Pode levitar objetos e derrubar coisas à distância. Como um Ataque à distância, pode arremessar um objeto em um alvo.</p><p><strong class=\"ability\">Possessão (Cm)</strong> Uma vez por Combate, pode possuir um alvo, ganhando controle completo dele (Teste de Brio 9+ para resistir). O fantasma não sofre Pavor se o possuído for ferido, mas deixa seu hospedeiro se ele for reduzido a 5– de Coragem.</p><h3>Vulnerabilidades</h3><p>Armas de #[aço frio] causam +2 de Pavor contra fantasmas.</p><h3>Social</h3><p>Todo fantasma ainda existe por uma razão. Descobrir essa razão geralmente reduz a tensão de um encontro com fantasmas. Pode ser que seus restos não tenham sido devidamente enterrados, que ainda tenha assuntos pendentes ou que tenha ocorrido alguma tragédia horrível.</p><h3>Combate</h3><p>Nem todos os fantasmas são violentos; muitos se contentam em assustar os inimigos para afastá--los. Mas um fantasma assustado ou perturbado ataca implacavelmente. Eles usam seus arredores para arremessar objetos e criar obstáculos. Fantasmas especialmente poderosos visam possuir e assumir o controle de aventureiros capazes para perseguir seus objetivos.</p><h3>Derrota</h3><p>Quando um fantasma é Derrotado, ele se dispersa no ar, para nunca mais assombrar o mundo.</p><h3>Vitória</h3><p>Fantasmas geralmente se contentam em assustar seus inimigos. Mas se um PJ for possuído, o jogador ainda interpreta seu personagem, tentando alcançar o objetivo do fantasma a qualquer custo. O fantasma só pode ser expulso por um PNJ poderoso com sortilégios (bruxa, gnomo, mago ou similar).</p><h3>Manufatura</h3><p><strong>Pó de Ectoplasma </strong>(Alquimia) Componentes: Ectoplasma + <strong>FLOR-DE-CINZA</strong>. Efeito: Sopre em um alvo em Curta distância. Em um Acerto 6+, ele fica <strong>APA-VORADO</strong>. Campeões podem resistir com um Teste de Brio.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo",
+   "Morto-vivo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Fantasma",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/fantasma.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 71
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!QcgRRaal1M2HoOmO"
+}

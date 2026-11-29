@@ -1,0 +1,82 @@
+{
+ "_id": "2jnRTvsKSgx1KZXi",
+ "name": "Jacaré",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/jacare.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 103</em></p><p>Esses lagartões grandes e corpulentos, também conhecidos como gigajacarés, vivem em pântanos, lagos e cursos d'água, caçando como assassinos na água barrenta. Os jacarés de Eem são cruéis e ameaçadores, com cabeças largas e pesadas que sustentam mandíbulas enormes e esmagadoras. Diz--se que o maior jacaré conhecido tinha o tamanho de uma escuna grande.</p><p><strong>Nomes: </strong>Swumpus, Bill do Pântano, Correlama, Dentuço Jack</p><h3>Habilidades</h3><p><strong class=\"ability\">Perseguidor do Pântano</strong> A primeira fase de um Conflito com um jacaré é Combate, seguido de Domar, Improvisar e Fugir. Um jacaré ataca primeiro na primeira rodada.</p><p><strong class=\"ability\">Mandíbula de Ferro</strong> Pavor sempre ignora Bloqueio. Em um Acerto Crítico, o alvo é <strong>ENGOLFADO</strong> e sua armadura, escudo ou arma quebra.</p><h3>Vulnerabilidades</h3><p>Jacarés se cansam facilmente fora d'água, ficando consideravelmente lentos e perdendo sua agressividade. Sendo territoriais de qualquer forma, raramente estão dispostos a perseguir seus inimigos.</p><h3>Combate</h3><p>Jacarés emboscam seus inimigos, atacando quando menos se espera. Usam suas cabeças enormes para virar barcos, e suas mandíbulas podem às vezes engolir pessoas inteiras. Jacarés se contentam em conseguir uma única morte e se saciar.</p><h3>Manufatura</h3><p><strong>Jacarezinhos Fritos</strong>(Culinária ) Componentes: Rabo de Jacaré. Efeito: Ração de Qualidade que recupera 1 Ponto de Missão.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande/Enorme",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Jacaré",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/jacare.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 103
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!2jnRTvsKSgx1KZXi"
+}

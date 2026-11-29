@@ -1,0 +1,83 @@
+{
+ "_id": "vKPYpRjJ2XS5eiqd",
+ "name": "Pirata",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pirata.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 148</em></p><p>O flagelo dos mares, piratas astutos vagam pelos oceanos e cursos d'água, saqueando navios e fazendo fama. Vindos de todos os cantos de Eem, piratas são uma gentalha rude e desalmada que se une por um desejo comum: butim, lendas e liberdade caótica. Piratas são inimigos perigosos com os quais não se deve brincar.</p><p><strong>Nomes:</strong> Jolly Jim, Betty Má, Mick Sorridente, Lorna Risonha</p><h3>Habilidades</h3><p><strong class=\"ability\">Pernas de Mar</strong> Ganha +1 em todos os Testes durante um Conflito em um navio.</p><p><strong class=\"ability\">Navio Pirata</strong> Qualquer tripulação pirata decente tem um navio, que pode possuir 3 formas: <strong>Escuna</strong>—Casco: 20, 2 Canhões Pequenos: 1d6 de Pavor (1 Bombordo, 1 Estibordo), Tripulação: <em>Grupo</em><strong>Escuna Grande</strong>—Casco: 35, 4 Canhões Grandes: 1d8 de Pavor (2 Bombordo, 2 Estibordo), Tripulação: <em>Horda</em><strong>Galeão</strong>—Casco: 50, 8 Canhões Enormes: 1d12 de Pavor (3 Bombordo, 3 Estibordo, 1 Proa, 1 Popa), Tripulação: <em>Horda</em>+10</p><p><strong class=\"ability\">Zaragateiro</strong> Uma vez por Combate, pode balançar em cordas, enxárcias ou outras coisas penduradas para atacar um alvo em Média ou Longa distância e então se mover para Longa distância. O pirata não pode ser Contra-atacado exceto por uma arma à distância.</p><p><strong class=\"ability\">Bacamarte (Cm)</strong> Uma vez a cada 2 rodadas, pode disparar um bacamarte causando 2d8 de Pavor.</p><h3>Social</h3><p>Piratas amam butim. Preferem moedas ou itens valiosos, mas também amam aperspectiva de tesouro: mapas, lendas, rumores. Se alguém tiver informações sobre tais coisas, isso pode ajudar muito a evitar um Conflito. Muitas tripulações piratas também respeitam o código da Corte Pirata das Terras Cacas e aderem às suas regras, por mais vagas que sejam. Por exemplo: “Sempre deixe uma moeda para o próximo pirata”, “Traição é jogo justo, menos se for tripla” e “Covardes andam na prancha, mas os corajosos serão poupados”. No final, porém, a única maneira certa de negociar com piratas é convencer o capitão da tripulação, uma figura que tende a ser carismática, narcisista e bastante imprevisível.</p><h3>Combate</h3><p>Piratas são excelentes em abordar, sobrepujar e sabotar. Atacam rapidamente com cutelos, machados de abordagem, ganchos, bacamartes e canhões quando a bordo de um navio. Miram na artilharia inimiga, pilotos e líderes para causar caos e desabilitar operações inimigas. Piratas também fazem reféns de aparência fraca durante a batalha para colocar seus inimigos mais fortes em posições comprometedoras.</p><h3>Derrota</h3><p>Se as coisas azedarem, o pirata comum foge para salvar a vida, abandonando o navio ou baixando os botes salva-vidas. Apesar de sua natureza como tripulação, piratas se viram uns contra os outros frequentemente. É cada um por si!</p><h3>Vitória</h3><p>Piratas saqueiam tudo o que podem, especialmente moedas, itens <em>Mágicos</em> e <em>Magníficos</em>, que podem avaliar na hora facilmente. Certamente fazem prisioneiros num esforço para trocá--los por recompensas. Se isso não parecer viável, a maioria dos prisioneiros é ou assimilada pela tripulação (se souberem o que é bom pra eles), ou forçada a andar na prancha.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pirata",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pirata.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 148
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!vKPYpRjJ2XS5eiqd"
+}

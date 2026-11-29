@@ -1,0 +1,82 @@
+{
+ "_id": "3hsSn43WgqdMzHZw",
+ "name": "Feixenaro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/feixenaro.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 74</em></p><p>Arbóreos sencientes encontrados em florestas por toda Eem — isto é, se você olhar com bastante atenção. Diz-se que nasceram da luz de uma antiga estrela cadente, e não se sabe se os feixenaros se reproduzem ou se todos foram criados num único momento no tempo. À luz do dia, parecem árvores normais, mas quando o crepúsculo cai, os feixenaros se revelam e caminham pelas matas, cuidando das outras árvores e convivendo com o povo das fadas. Para viajantes, isso pode ter um efeito bastante assustador, enquanto a floresta range e se move, e caminhos através da mata mudam para sempre. Feixenaros também são conhecidos por suas canções comunitárias profundas e murmurantes que ecoam por toda a floresta. Um som agradável e reconfortante, que também pode indicar a outros feixenaros que há perigo por perto.</p><p><strong>Nomes: </strong>Velho Olho, Arboran, Florgalho, Gnarlpé</p><h3>Habilidades</h3><p><strong class=\"ability\">Exército da Floresta</strong> Os animais da floresta adoram os feixenaros e vêm voluntariamente em seu auxílio. Um enxame de animais da floresta age como um Adversário rastejante com +1 de Ataque e 1d8 de Pavor.</p><p><strong class=\"ability\">Canção do Povo</strong> Uma vez por Combate, pode murmurar uma canção comunitária que tem chance de 3 em 6 de invocar outro feixenaro para a área.</p><p><strong class=\"ability\">Madeira Retumbante</strong> Uma vez por Combate, pode murmurar uma canção retumbante que sacode e agita as árvores, derrubando galhos pesados sobre todos os alvos em Curta e Média distância. Alvos devem passar num Teste de Agilidade 9+ ou sofrer 2d6 de Pavor.</p><h3>Vulnerabilidades</h3><p>Todos os machados causam o dobro de Pavor contra feixenaros.</p><h3>Social</h3><p>Em geral, feixenaros são criaturas benevolentes, a menos que sejam corrompidos por alguma força maligna — um fenômeno que se tornou alarmantemente comum durante a Era das Masmorras. Eles respondem bem à generosidade e bondade, e seus interesses estão no mundo natural e na preservação de sua beleza, grandiosidade e poder. Só se alinham a uma causa se acreditarem que é para o bem do mundo, a menos que sejam manipulados. Feixenaros detestam magnatas presunçosos e industrialistas insensíveis; até mesmo poluidores ignorantes atrairão sua grande ira.</p><h3>Combate</h3><p>Feixenaros não são combatentes particularmente hábeis, mas são grandes e fortes, e representam uma ameaça formidável quando invocam o poder da floresta. Contando com suas canções mágicas e a ajuda de animais, um Conflito com um feixenaro pode rapidamente se transformar em uma luta contra um exército da floresta.</p><h3>Derrota</h3><p>Embora justos, feixenaros só lutam por uma causa digna e recuam após um claro mal-entendido, ou se a luta colocar suas florestas em mais perigo. Quando um feixenaro perece, feixes de luz brilhante escapam de sua boca e olhos enquanto ele murcha até se tornar uma árvore oca e inerte.</p><h3>Vitória</h3><p>Feixenaros são surpreendentemente severos com aqueles que entram em seu caminho. Eles acreditam que qualquer um que deseje ferir a santidade da natureza deve enfrentar as consequências da mesma natureza. Assim como um incêndio florestal ou enchente não se importa com suas vítimas, os feixenaros aplicam um julgamento implacável.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande/Enorme",
+   "Solo/Grupo",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Feixenaro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/feixenaro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "B"
+   ],
+   "page": 74
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!3hsSn43WgqdMzHZw"
+}

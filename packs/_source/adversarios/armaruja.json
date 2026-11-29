@@ -1,0 +1,83 @@
+{
+ "_id": "X5HiJ5A7Ub3w5CTn",
+ "name": "Armaruja",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/armaruja.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 22</em></p><p>Aves predatórias noturnas que caçam sozinhas ou em grupos chamados sepulcros. Armarujas são reconhecíveis por suas penas sarnentas, pernas grossas e olhos que brilham como faróis na noite. São uma visão imponente, e seus pios profundos e graves são frequentemente confundidos com o rosnar de lobos ou os grunhidos de trolls. O nome “armaruja” vem de seu método de capturar e pendurar suas presas de cabeça pra baixo nos galhos das árvores, para que possam jantar com calma. Armarujas são familiares favoritos das bruxas e bruxos. Seu comportamento indiferente e ameaçador se prova uma ferramenta mais eficaz para taumaturgos de coração cruel que procuram punir inimigos medrosos.</p><p><strong>Nomes:</strong> Olho Pálido, Língua do Sepulcro, Bico-de-chifre, Velha Penas-Sujas</p><h3>Habilidades</h3><p><strong class=\"ability\">Garras Carnudas</strong> Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> no agarro da armaruja.</p><p><strong class=\"ability\">Olhos Ofuscantes</strong> Uma vez por rodada, pode fazer um alvo em Curta ou Média distância ficar <strong>CEGO</strong> (Teste de Vitalidade para resistir).</p><h3>Vulnerabilidades</h3><p>Apesar de sua aparência intimidadora, armarujas são relativamente covardes e fogem à primeira vista de um inimigo <em>Enorme </em>ou de uma grande demonstração de heroísmo e bravura.</p><h3>Combate</h3><p>Os olhos da armaruja brilham como holofotes, o que usam com grande vantagem, cegando seus inimigos. Caçam e enxameiam alvos <em>Pequenos</em> para agarrá-los e se alimentar. Como familiares, armarujas são combativas e leais, e atacarão o inimigo mais ameaçador de seu mestre.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo/Grupo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Armaruja",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/armaruja.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 22
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!X5HiJ5A7Ub3w5CTn"
+}

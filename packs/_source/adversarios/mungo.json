@@ -1,0 +1,83 @@
+{
+ "_id": "o7lvyEpGZIcpMZd2",
+ "name": "Mungo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/mungo.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 131</em></p><p>Uma espécie de gosma senciente das Subterras de Eem. Mungos são infames por sua rivalidade com gosmas gelatinosas, e as duas espécies estão frequentemente em conflito nos recessos mais profundos do mundo subterrâneo. Perigosos e predatórios, mungos variam em tamanho de alguns centímetros a pequenas casas.</p><p><strong>Nomes:</strong> Blarb, Oos, Slyck, Vysk</p><h3>Habilidades</h3><p><strong class=\"ability\">Corroer</strong> Em um Acerto 9+, a arma, armadura ou item <em>Mundano</em> na posse do alvo é corroído. Em um Acerto Crítico, a arma, armadura ou item <em>Magnífico</em> é corroído.</p><p><strong class=\"ability\">Engolfar</strong> Em um Acerto Crítico, um alvo fica <strong>ENGOLFADO</strong> completamente coberto pelo corpo viscoso do mungo. Se o alvo for Derrotado por ser <strong>ENGOLFADO</strong>, o mungo consome todos os itens não <em>Mágicos</em>.</p><h3>Vulnerabilidades</h3><p>Gosmas gelatinosas ganham Vantagem em Ataques e Pavor contra mungos.</p><h3>Social</h3><p>Mungos são predadores por natureza e desejam consumir coisas e expandir suas colônias. Importam-se pouco com as relações dos habitantes da superfície, mas podem mostrar interesse na política das Subterras. Como mungos não conseguem falar facilmente a Língua do Povo, Testes para Negociar com eles sofrem Desvantagem, exceto para PJs que sejam gosma gelatinosa. No entanto, a rixa entre mungos e gosmas gelatinosas é antiga e profunda, manchada por milênios de guerra constante. Negociações entre mungos e gosmas gelatinosas sempre têm um Resultado Limitado.</p><h3>Combate</h3><p>Mungos atacam seus inimigos como um enxame. Se houver quaisquer gosmas gelatinosas presentes, elas são atacadas primeiro. Caso contrário, os Brutos e Campeões têm preferência e atacam os inimigos com mais e melhores itens, enquanto o resto se dispersa entre os outros.</p><h3>Derrota</h3><p>Mungos não recuam até que seu mungo alfa seja Derrotado. No entanto, não há como alguém que não seja uma gosma gelatinosa reconhecer quem <em>é</em> o mungo alfa. Se o mungo alfa for Derrotado, os outros se dispersam e escorrem para as fendas da terra, onde alguns podem se reagrupar em tribos menores.</p><h3>Vitória</h3><p>Mungos não tendem a comer pessoas a menos que estejam verdadeiramente famintos, preferindo comer itens em vez disso. O mungo consumirá de bom grado todos os itens dos PJs em troca de suas vidas antes de expulsá-los da área.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Qualquer Tamanho",
+   "Qualquer Número"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Mungo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/mungo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 131
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!o7lvyEpGZIcpMZd2"
+}

@@ -1,0 +1,81 @@
+{
+ "_id": "5VrnIpzmNoutKgJw",
+ "name": "Hipopotalco",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/hipopotalco.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 3–8 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 100</em></p><p>Esses gentis beemotes das florestas são tema de muitas lendas das fadas, incluindo o Conto de Ysla, que afirma que hipopotalcos vêm das distantes florestas de marfim da Lua Vagante, onde seus chifres raspam nos galhos mais altos, fazendo música como sinos de vento. Para a maioria dos viajantes, no entanto, o hipopotalco é uma megabesta errante que deve ser evitada, não por seu temperamento, mas pela queda de galhos e árvores enquanto ele atravessa as matas em suas enormes pernas longas.</p><p><strong>Nomes:</strong> Tronco Rabugento, Chifre-zangado, Gentil Pete, Andarilho da Lua</p><h3>Habilidades</h3><p><strong class=\"ability\">Arremesso de Chifre</strong> Uma vez a cada rodada, num Acerto 9+, pode arremessar o alvo para Longa distância causando +1d6 de Pavor.</p><p><strong class=\"ability\">Coice Derrubador</strong> Uma vez a cada 2 rodadas, se árvores ou edifícios estiverem presentes, o hipopotalco pode derrubar detritos sobre todos os alvos em Curta e Média distância (Teste de Agilidade para evitar Pavor).</p><h3>Vulnerabilidades</h3><p>Armas à distância ganham +1 de Ataque contra hipopotalcos. Os bichos são bastante assustadiços apesar de seu tamanho e altura, e têm um medo particular de bandos de pássaros que sujam seus chifres e pelagem.</p><h3>Combate</h3><p>Apesar de sua natureza gentil, hipopotalcos agitados podem ser perigosos. Eles atacam com seus cascos e chifres, e dependem de suas pernas compridas para causar estrago, fortes o suficiente para derrubar árvores sobre inimigos. Sem realmente saber da própria força, um hipopotalco pode causar grande destruição por um motivo irrelevante.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo"
+  ],
+  "level": 3,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Hipopotalco",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/hipopotalco.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–8",
+   "classes": [
+    "B"
+   ],
+   "page": 100
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!5VrnIpzmNoutKgJw"
+}

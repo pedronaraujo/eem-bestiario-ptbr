@@ -1,0 +1,82 @@
+{
+ "_id": "7fKlFUTBTh7aoIIW",
+ "name": "Esponjossauro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/esponjossauro.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–4 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 66</em></p><p>Lagartos necrófagos fungoides, esponjossauros nascem de bulbos de esporos nos troncos de grandes fungos e árvores--cogumelo. Eles aterrorizam cavernas e lugares subterrâneos, predando viajantes perdidos, pequenos bichos e o gado de comunidades das Subterras. Odiados por anorques e gogomelos, são extremamente resilientes, capazes de curar instantaneamente ferimentos superficiais. Também falam uma estranha língua chiada que é difícil até para os mais sábios gnomos entenderem.</p><p><strong>Nomes:</strong> Presa-fúngica, Bulbo-trovejante, Rosnador, Chittergung</p><h3>Habilidades</h3><p><strong class=\"ability\">Regeneração de Esporos</strong> Regenera 1d4 de Coragem a cada rodada.</p><p><strong class=\"ability\">Mentalidade de Matilha</strong> Quando esponjossauros superam em número seus inimigos, rolam Pavor com Vantagem. Além disso, Testes para Fugir de esponjossauros sofrem Desvantagem.</p><h3>Vulnerabilidades</h3><p>Esponjossauros detestam luz solar. Também tendem a se organizar em bando e geralmente seguem o alfassauro, normalmente o maior de seu grupo. Se o alfassauro for eliminado, o bando foge ou começa a competir entre si pela liderança.</p><h3>Combate</h3><p>Esponjossauros são como pequenos cães agressivos e raivosos em sua tenacidade. Eles enxameiam e circulam suas presas para impedi-las de fugir, geralmente atacando primeiro pessoas <em>Pequenas</em>. Isso, ou gogomelos e goblins — qualquer povo familiar das Subterras. Eles vão tão longe a ponto de sacrificar seus corpos para alcançar sua presa, saltando de penhascos perigosos, usando uns aos outros para subir em inclinações, até nadando por águas fétidas e lagos de lava.</p><h3>Manufatura</h3><p><strong>Poção de Visão Subterrânea </strong>(Alquimia) Componentes: Fungo de Esponjossauro + <strong>SOM-BRIFUNGO</strong>. Efeito: Permite visão no escuro até Longa distância por uma semana.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Esponjossauro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/esponjossauro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–4",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 66
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!7fKlFUTBTh7aoIIW"
+}

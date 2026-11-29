@@ -1,0 +1,82 @@
+{
+ "_id": "R2fMdXGO9ZMhnb8x",
+ "name": "Abobrino",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/abobrino.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 10</em></p><p>A misteriosa Gangue Abóbrina é notória por vagar pelas estradas e colinas usando abóboras e cabaças podres como máscaras, escondendo suas identidades. O mistério dessa prática é mais profundo do que simplesmente serem bandidos vegetais. Acredita-se que alguns abobrinos são na verdade um tipo de criatura abóbora de origem misteriosa, com corpos feitos de gravetos e palha. O povo especula que são amaldiçoados, doentes ou estão sob o feitiço de seu líder, conhecido apenas pelo nome de Velho Rei Nack, cujo nome é falado com medo em uma antiga canção de ninar pantaneira.</p><p><strong>Nomes:</strong> Pete Sorridente, Sorriso-de-lua, Larry Lanterna, Kelly Querosene</p><h3>Habilidades</h3><p><strong class=\"ability\">Aboborrada</strong> Uma vez a cada 2 rodadas, um abobrino pode arremessar uma abóbora podre e fétida em um alvo como um Ataque corpo a corpo ou à distância. Num Acerto, a abóbora libera um veneno com um efeito aleatório:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td>O alvo fica <strong>ATORDOADO</strong>.</td></tr><tr><td><strong>2</strong></td><td>O alvo e todos os outros alvos em Curta e Média distância sofrem –1 de Ataque pelo restante do Combate.</td></tr><tr><td><strong>3</strong></td><td>O alvo e todos os outros alvos em Curta e Média distância sofrem +1 de Defesa pelo restante do Combate.</td></tr><tr><td><strong>4</strong></td><td>O alvo fica <strong>ENVENENADO</strong> (Teste de Vitalidade para resistir).</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Abobrinos sofrem +3 de Pavor de armas de #[aço frio].</p><h3>Social</h3><p>Abobrinos são criaturas estranhas e ameaçadoras que valorizam o caos e só seguem os desejos de seu patrono, o Velho Rei Nack — que muitos acreditam não ser mais que um monstro de canção de ninar. Mas o Velho Rei Nack é real, e os abobrinos trabalham para o capricho nefasto de seu mestre, que se deleita em semear discórdia e pânico, e roubar daqueles em necessidade. Manter uma conversa com um abobrino é quase impossível, pois eles rapidamente começam a gargalhar e saltitar com alegria perversa, gritando coisas desconexas.</p><h3>Combate</h3><p>Abobrinos são trapaceiros que preferem sabotagens se puderem, ateando fogo em casas e veículos. Frequentemente armam armadilhas e emboscadas — qualquer coisa para ganhar vantagem numa luta. Mas além dessa aparente estratégia, seus padrões de ataque são completamente aleatórios e caóticos.</p><h3>Derrota</h3><p>Abobrinos sempre fogem e sempre buscam vingança. Eles planejam e tramam e atacam quando seus adversários menos esperam. Se um abobrino for capturado, há uma chance de 4 em 6 de ser meramente um construto de gravetos e palha que ri maniacamente enquanto se desfaz sem vida.</p><h3>Vitória</h3><p>Abobrinos, acima de tudo, são ladrões. Eles pegam o que querem e humilham seus inimigos, deixando-os indefesos e amarrados a uma árvore.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Abobrino",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/abobrino.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 10
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!R2fMdXGO9ZMhnb8x"
+}

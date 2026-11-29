@@ -1,0 +1,83 @@
+{
+ "_id": "9DBURqTWsgJoTXcS",
+ "name": "Sanguessuguinha",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/sanguessuguinha.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 161</em></p><p>Viscosas e escorregadias, essas sanguessugas monstruosas do tamanho de javalis espreitam em pântanos e lagos turvos, predando qualquer coisa em que possam colocar suas ventosas grotescas e dentuças. Uma única sanguessuguinha pode drenar o sangue de um cavalo, enquanto grupos são conhecidos por se alimentar de criaturas tão grandes quanto sapões e dragões-reboco.</p><p><strong>Nomes:</strong> Ganância-de-sangue, Mordedor-tambaleante, Bebedor-de-lama, Sanguessuga-demônio</p><h3>Habilidades</h3><p><strong class=\"ability\">Sugamento de Sangue</strong> Quando uma sanguessuguinha causa Pavor, ela cura essa quantidade de Coragem. Em um Acerto 9+, a sanguessuguinha se prende ao alvo, que fica <strong>LENTO</strong> e sofre <strong>PAVOR CONTÍNUO</strong> (Teste de Potência para remover). A sanguessuguinha não pode atacar enquanto estiver presa.</p><h3>Vulnerabilidades</h3><p>Sanguessuguinhas recuam diante de fogo e também são suscetíveis a <strong>FOCINHO-DE-ORQUE</strong>, uma erva das Terras Cacas que faz sua pele borbulhar e derreter.</p><h3>Combate</h3><p>Sanguessuguinhas são bichos sorrateiros que espreitam em águas escuras, aparecendo do nada. Elas se agarram a alvos em grupos de dois ou três, a menos que estejam tentando se alimentar de um PJ <em>Grande</em>. Fora isso, não são inimigas inteligentes, querendo apenas saciar sua fome horrível.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Sanguessuguinha",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/sanguessuguinha.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 161
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!9DBURqTWsgJoTXcS"
+}

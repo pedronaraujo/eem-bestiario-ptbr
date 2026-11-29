@@ -1,0 +1,83 @@
+{
+ "_id": "0VgKrz6csJ2CTzXc",
+ "name": "Jagostão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/jagostao.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 105</em></p><p>Grandes crustáceos encouraçados, comuns em águas doces e às vezes em regiões costeiras, onde vivem em vastas tocas subterrâneas. Para o povo das Terras Fluviais, são considerados um perigo diário, pois os bichões rabugentos podem ser bastante perigosos se provocados. Pelo lado positivo, jagostões são um impedimento natural para jacarés, tendo habilidade de se defender contra inimigos maiores.</p><p><strong>Nomes: </strong>Beliscão, Estala-espinha, Garra-atrevida, Correlama</p><h3>Habilidades</h3><p><strong class=\"ability\">Garras Carnudas</strong> Pode fazer um Ataque de Garras Carnudas. Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> ou desarmado.</p><p><strong class=\"ability\">Salto de Cauda</strong> Uma vez por rodada, pode fazer um Ataque de Salto de Cauda, saltando no ar e caindo sobre um alvo em Média distância. Em um Acerto 9+, o alvo é derrubado, ficando <strong>PROSTRADO</strong>.</p><h3>Vulnerabilidades</h3><p>Jagostões podem ser distraídos por bugigangas brilhantes, que adoram coletar e armazenar em grandes pilhas dentro de seus montes.</p><h3>Combate</h3><p>Com suas fortes garras e caudas revestidas de placas, jagostões saltam sobre seus inimigos. São bastante territoriais e destemidos, capazes de suportar golpes com sua carapaça natural encouraçada. Embora prefiram lutar na água, aventuram-se em terra se incomodados. Quando claramente superados, jagostões correm de volta para suas tocas para se esconder ou chamar reforços.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Jagostão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/jagostao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 105
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!0VgKrz6csJ2CTzXc"
+}

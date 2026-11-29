@@ -1,0 +1,84 @@
+{
+ "_id": "KCfPRsI5Uh7eaxbm",
+ "name": "Hierofante Serpentio",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/hierofante-serpentio.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 98</em></p><p>Manipuladores de magia terrível e os serpentios de mais alta patente dentro do Culto de Ehk. Os hierofantes são frequentemente abençoados com uma mutação física, como duas cabeças ou serpentes no lugar dos braços. Usam magia de sangue, manipulando a própria força vital de seus inimigos para evocar terror e medo onde quer que estejam.</p><p><strong>Nomes:</strong> Nal’Orza, Sinthrasa, Zirfaz, Ssizl’thak</p><h3>Habilidades</h3><p><strong class=\"ability\">Roubo de Vida</strong> Sempre que o hierofante causa Pavor, ele cura essa quantidade de Coragem.</p><p><strong class=\"ability\">Mordida de Serpente</strong> Pode fazer um Ataque de Mordida de Serpente. Em um Acerto 9+, o alvo fica <strong>ENFRAQUECIDO</strong> (Teste de Vitalidade para resistir).</p><p><strong class=\"ability\">Controle Mental</strong> Uma vez a cada rodada, pode <strong>ENFEITIÇAR</strong> um alvo (Teste de Brio com –1 para resistir).</p><p><strong class=\"ability\">Feitiço de Sangue</strong> Uma vez por Combate, pode usar 2 Ações para trocar sua Coragem atual com a Coragem de um alvo.</p><h3>Social</h3><p>Como liderança do Culto de Ehk, hierofantes são guardiões da sociedade serpentia, liderando o povo serpente em uma nova era de relevância e prosperidade às custas do povo das Terras Cacas. São implacáveis e famintos por poder, sempre procurando acelerar a vinda iminente de Ehk, o deus serpente. Hierofantes raramente trabalham sozinhos, cercando-se de saqueadores, cultistas e outros hierofantes. Dito isso, frequentemente competem com hierofantes companheiros por supremacia: conflitos eliminam os fracos.</p><h3>Combate</h3><p>Hierofantes enfeitiçam e manipulam o campo de batalha, priorizando os inimigos mais fortes, usando-os para devastar o resto. Seu objetivo é controlar a batalha forçando seus inimigos a posições comprometedoras e perigosas. Hierofantes frequentemente comandam uma horda de saqueadores serpentios que seguem todas as suas ordens. Diante da morte, um hierofante usa Feitiço de Sangue no alvo que lhe der mais vantagem, seja aliado ou inimigo.</p><h3>Derrota</h3><p>Não há nada mais desonroso para um serpentio do que fugir da batalha ou se render ao inimigo. Aqueles que fazem isso provavelmente sofrerão mais nas mãos de seus iguais do que qualquer derrota em combate. Hierofantes prefeririam ser mortos a sangue frio.</p><h3>Vitória</h3><p>Hierofantes levam cativos de volta a seus santuários como sacrifícios rituais a seus deuses.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio",
+   "Solo/Grupo",
+   "Lacaios",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Hierofante Serpentio",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/hierofante-serpentio.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 98
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!KCfPRsI5Uh7eaxbm"
+}

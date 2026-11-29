@@ -1,0 +1,82 @@
+{
+ "_id": "VDf3qrXjel3pkOph",
+ "name": "Quob",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/quob.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 156</em></p><p>Bestas de carga de seis patas com longas trombas e grossas crinas de pelo lanoso. Nativos das Subterras, os quobs são criados por anorques para farejar correntes de ar e encontrar novas cavernas, detectar gás nocivo e até julgar competições de queijo. Acima do solo, quobs são usados principalmente por caravanas anorques para carregar suprimentos ou mercadorias. Surpreendentemente, quobs são escaladores bastante resistentes, capazes de mergulhar em fendas e rachaduras profundas subterrâneas.</p><p><strong>Nomes:</strong> Merf, Tumno, Wigwig, Pikway</p><h3>Habilidades</h3><p><strong class=\"ability\">Nariz Sabido</strong> Quobs podem detectar os mais leves cheiros e rastrear qualquer odor por quilômetros.</p><p><strong class=\"ability\">Pancada de Tromba</strong> Uma vez por Combate, pode atacar 1d4 alvos em Curta distância.</p><h3>Vulnerabilidades</h3><p>Como bichos das profundezas subterrâneas, quobs têm alergia à luz brilhante, que lhes causa crises incapacitantes de espirros. Anorques frequentemente os equipam com capacetes com viseira ou óculos refletores muçaros para proporcionar conforto na superfície.</p><h3>Combate</h3><p>Na natureza, quobs procuram alimento e pastam tranquilamente, a menos que sejam encurralados ou ameaçados. Anorques treinam seus quobs para serem rabugentos e defenderem suas caravanas de mercadorias e bestas. Como animais de estimação, guardam seus mestres ferozmente, colocando seus grandes corpos bulbosos na frente dos inimigos.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Quob",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/quob.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 156
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!VDf3qrXjel3pkOph"
+}

@@ -1,0 +1,84 @@
+{
+ "_id": "ZdZZ8baPm2wbx0hN",
+ "name": "Pernilongo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/pernilongo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–6 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 147</em></p><p>Esses insetos sanguessugas do tamanho de águias são o terror dos pântanos de Eem. São conhecidos por atacar gado, animais de estimação e aventureiros desavisados. Um dos aspectos mais horripilantes de um pernilongo é seu abdômen translúcido que exibe o sangue drenado de suas vítimas. Houve até relatos de avistamentos de pernilongos do tamanho de weorgs pairando pelas partes mais densas dos pântanos.</p><p><strong>Nomes:</strong> Língua-esguia, Bigode-de-sangue, Zumbidor, Ferrão-de-cortiça</p><h3>Habilidades</h3><p><strong class=\"ability\">Sugamento de Sangue</strong> Em um Acerto 9+, cure Coragem igual ao Pavor causado. Pernilongos podem até ganhar Coragem Temporária quando curam.</p><p><strong class=\"ability\">Dreno de Sangue</strong> Quando um pernilongo Derrota um alvo, ele passa a rodada subsequente drenando o sangue do alvo, que então fica <strong>ENFRAQUECIDO</strong>. O pernilongo sofre +2 de Defesa durante a rodada, mas cura 2d6 de Coragem.</p><h3>Vulnerabilidades</h3><p>Pernilongos sofrem o dobro de Pavor de armas contundentes e são repelidos pelo cheiro de <strong>FLOR-DO-BREJO</strong> encontrada no Lamaçal. Esfregar as pétalas em si mesmo é suficiente para manter os insetos à distância. Se um pernilongo Bruto ou Campeão drenar sangue suficiente para dobrar sua Coragem máxima, ele fica empanturrado, e todos os Ataques contra ele ganham Vantagem.</p><h3>Combate</h3><p>Pernilongos são surpreendentemente resistentes, zumbindo desordenadamente enquanto sugam o sangue de suas presas. A menos que um personagem já esteja ferido ou machucado, eles atacam completamente ao acaso. São drenadores gananciosos e ficam vulneráveis quando há oportunidade de drenar o sangue de uma vítima Derrotada.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Médio/Grande",
+   "Solo/Grupo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pernilongo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/pernilongo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–6",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 147
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!ZdZZ8baPm2wbx0hN"
+}

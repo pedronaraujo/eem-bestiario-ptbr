@@ -1,0 +1,84 @@
+{
+ "_id": "Dm4u0iReacSErkhO",
+ "name": "Familiar Diabrete",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/familiar-diabrete.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 70</em></p><p>Criaturas diminutas e aladas criadas por magia, diabretes são frequentemente empregados como familiares, seja para uma bruxa, seja para outra pessoa. Familiares diabretes têm reputação de serem servis e perversos, mas isso, claro, nem sempre é verdade. Eles tendem a espelhar os corações de seus mestres, e diabretes que se libertaram dos laços mágicos como familiar são tão variados quanto indivíduos de qualquer outro povo.</p><p><strong>Nomes:</strong> Zigglidorglmorkin (ou Ziggy), Mindisnarglfarfen (ou Mindy), Laffymurflwerfer (ou Laffy), Melanimarblebatcher (ou Melani)</p><h3>Habilidades</h3><p><strong class=\"ability\">Disfarce</strong> Familiares diabretes frequentemente se disfarçam para parecer algo de tamanho e estatura similares. Como sua magia é instável, os resultados variam de forma doida. Role 1d4:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td>O disfarce é horrível — é obviamente um diabrete.</td></tr><tr><td><strong>2</strong></td><td>Algo parece errado, mas é difícil dizer o quê.</td></tr><tr><td><strong>3</strong></td><td>Um olho perspicaz pode notar algo com um Teste de Percepção.</td></tr><tr><td><strong>4</strong></td><td>O disfarce é perfeito, e ninguém pensaria em questioná-lo sem evidências sérias.</td></tr></tbody></table><p><strong class=\"ability\">Desaparecer</strong> Uma vez a cada 2 rodadas, pode desaparecer da vista. Todos os outros personagens são incapazes de ver ou atacar o familiar diabrete até que ele ataque (Teste de Percepção para localizá-lo).</p><p><strong class=\"ability\">Dente e Unha</strong> Uma vez a cada rodada, pode fazer um Ataque de Dente e Unha. Num Acerto 9+, o familiar diabrete causa 2d4 de Pavor. Se o familiar diabrete atacar enquanto está escondido, role Pavor com Vantagem.</p><h3>Social</h3><p>Familiares diabretes costumam ser leais a seus mestres, mesmo contra sua vontade. Mas se uma alternativa à servidão parecer superar uma punição em potencial, um familiar diabrete pode ser muito receptivo. No entanto, esse vínculo mágico é forte, e um familiar diabrete pode mentir e trair antes de se libertar.</p><h3>Combate</h3><p>Familiares diabretes, embora geralmente não estejam particularmente animados para lutar, são capazes de morder e arranhar para provar que têm razão. Eles se envolvem em todo tipo de luta suja, manobras enganosas e magia mesquinha para vencer um duelo ou escapar de um destino incerto.</p><h3>Derrota</h3><p>Familiares diabretes imploram descaradamente por suas vidas sempre que são derrotados, fazendo promessas que não podem cumprir apenas para escapar da morte. Podem até oferecer seus serviços por um tempo, mas sempre procuram uma chance de escapar ou trair nesses casos.</p><h3>Vitória</h3><p>Um familiar diabrete vitorioso se gaba, especialmente se enganou seus oponentes com uma armadilha ou os colocou em uma posição precária. Na maioria das vezes, uma vitória para um familiar diabrete significa uma vitória para seu mestre, e assim ele espera elogios ou, no mínimo, uma pausa no tormento e aviltamento.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Solo",
+   "Voador",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Familiar Diabrete",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/familiar-diabrete.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 70
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Dm4u0iReacSErkhO"
+}

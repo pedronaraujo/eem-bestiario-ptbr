@@ -1,0 +1,549 @@
+{
+ "_id": "MTR4wdhoyect1LVQ",
+ "name": "Mutações",
+ "img": "systems/land-of-eem-rpg/assets/tokens/roll.webp",
+ "description": "",
+ "results": [
+  {
+   "_id": "3OFD1oEvBBREYRod",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.3OFD1oEvBBREYRod",
+   "type": "text",
+   "name": "",
+   "description": "Brilha verde e perde todo o cabelo (–1 de Charme).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "Mcl1VALL7F5jOw0N",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.Mcl1VALL7F5jOw0N",
+   "type": "text",
+   "name": "",
+   "description": "O pé direito se transforma em outro pé esquerdo (–1 de Agilidade).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "zxImDe2pRKAUVmrT",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.zxImDe2pRKAUVmrT",
+   "type": "text",
+   "name": "",
+   "description": "Os olhos saltam e a visão fica extremamente embaçada (–1 de Percepção).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "zE7EcY82RkZURWEJ",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.zE7EcY82RkZURWEJ",
+   "type": "text",
+   "name": "",
+   "description": "Perde parte da memória de longo prazo (–1 de Conhecimento).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "gCy5WBe8Mxl5E0E8",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.gCy5WBe8Mxl5E0E8",
+   "type": "text",
+   "name": "",
+   "description": "Um terceiro olho brota na testa (+1 de Busca).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "k1zxNH6opJc3nBe9",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.k1zxNH6opJc3nBe9",
+   "type": "text",
+   "name": "",
+   "description": "Perde o olfato e o paladar.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "FPOXyhWqAhGg57lB",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.FPOXyhWqAhGg57lB",
+   "type": "text",
+   "name": "",
+   "description": "O cabelo cresce instantaneamente até os tornozelos.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "wuViu8O0MHXOe18S",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.wuViu8O0MHXOe18S",
+   "type": "text",
+   "name": "",
+   "description": "Brota um arco-íris de penas nos braços e pernas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "2E2YtYEccRi1Lg7v",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.2E2YtYEccRi1Lg7v",
+   "type": "text",
+   "name": "",
+   "description": "Brotam enormes dentes salientes como os de um coelho.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "EAsCRtwqG4fki8fe",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.EAsCRtwqG4fki8fe",
+   "type": "text",
+   "name": "",
+   "description": "Os dedos crescem até 30 centímetros.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "8d6ZuHkq6nR2GMHE",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.8d6ZuHkq6nR2GMHE",
+   "type": "text",
+   "name": "",
+   "description": "Crescem membranas entre os dedos das mãos e dos pés.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "v21KJrdU3fyU7ySJ",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.v21KJrdU3fyU7ySJ",
+   "type": "text",
+   "name": "",
+   "description": "Espirra violentamente na próxima Iniciativa e um alvo aleatório em Média distância é afligido com uma mutação desta tabela.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "IWNmBfnrnXfB09xj",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.IWNmBfnrnXfB09xj",
+   "type": "text",
+   "name": "",
+   "description": "A língua se divide como a de uma cobra.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "OVOEhb7Nwcog7Cx3",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.OVOEhb7Nwcog7Cx3",
+   "type": "text",
+   "name": "",
+   "description": "Crescem escamas como as de um jacaré.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "HgVv3bhncAUgkW3v",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.HgVv3bhncAUgkW3v",
+   "type": "text",
+   "name": "",
+   "description": "O nariz se transforma em um focinho de porco que ronca como uma gaita ao respirar (–1 de Furtividade).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "hZLhe25TlFuBDWvQ",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.hZLhe25TlFuBDWvQ",
+   "type": "text",
+   "name": "",
+   "description": "Cresce um rabo de gato que melhora o equilíbrio (+1 de Agilidade).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "65sJ7uk8IqgumoFX",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.65sJ7uk8IqgumoFX",
+   "type": "text",
+   "name": "",
+   "description": "Os músculos crescem e se contraem com veias saltadas (+1 de Potência).",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "GhUzICqadkuvptXW",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.GhUzICqadkuvptXW",
+   "type": "text",
+   "name": "",
+   "description": "Cresce uma segunda cabeça idêntica que frequentemente discorda da primeira.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "kuWJMApZuQpnbxHq",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.kuWJMApZuQpnbxHq",
+   "type": "text",
+   "name": "",
+   "description": "Crescem chifres de troll e presas.",
+   "img": "icons/svg/d20-black.svg"
+  },
+  {
+   "_id": "BT2JXJCapwSjZJCZ",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "land-of-eem-rpg",
+    "systemVersion": "2.2.4",
+    "createdTime": 1795875000000,
+    "modifiedTime": 1795875000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "_key": "!tables.results!MTR4wdhoyect1LVQ.BT2JXJCapwSjZJCZ",
+   "type": "text",
+   "name": "",
+   "description": "Um rastejante aleatório cresce no ombro.",
+   "img": "icons/svg/d20-black.svg"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 1000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!tables!MTR4wdhoyect1LVQ"
+}

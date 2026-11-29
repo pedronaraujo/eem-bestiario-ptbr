@@ -1,0 +1,83 @@
+{
+ "_id": "RcMqnGddtuea8ewQ",
+ "name": "Focano",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/focano.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 76</em></p><p>Povo foca baixo e atarracado que recentemente veio para as Terras Cacas de costas distantes. Marinheiros brilhantes e diligentes, têm reputação de embarcar em expedições assustadoras para pescar krakens e outras presas perigosas. Habitam principalmente enormes navios-colônia que atravessam os grandes oceanos do mundo, embora mais e mais focanos tenham migrado para as costas das Terras Cacas para comércio com povos como balenos, barbatanos, níades e caranguiris.</p><p><strong>Nomes:</strong> Loney, Harbo, Kelsea, Lyon</p><h3>Habilidades</h3><p><strong class=\"ability\">Canhoneiros</strong> Focanos ganham +1 de Ataque ao disparar canhões e bacamartes. Seus galeões são armados com canhões que causam 1d12 de Pavor.</p><p><strong class=\"ability\">Máquina Bem Oleada</strong> Dois focanos podem combinar suas Ações para ganhar Vantagem em uma única Ação.</p><h3>Social</h3><p>Focanos tendem a se ater a seus navios-colônia, raramente se aventurando sozinhos para se tornar corsários e exploradores independentes. Frequentemente têm uma disposição jovial, sempre de bom humor enquanto andam de um lado para o outro trabalhando duro nos conveses de suas embarcações. Sendo comerciantes, focanos estão sempre abertos a negociar se isso significar adquirir algo valioso para seu povo. Se há uma coisa que focanos evitam a todo custo, são fantasmas e mortos-vivos, pois sua cultura viu muitos espetáculos sobrenaturais e inexplicáveis nos mares de Eem.</p><h3>Combate</h3><p>Focanos estão frequentemente armados com arpões, ferramentas de pesca, cutelos de lâmina curta e bacamartes. Trabalham juntos, coordenando suas Ações como equipe. Se estiverem a bordo de suas embarcações, explodem seus inimigos com canhões.</p><h3>Derrota</h3><p>Focanos são nadadores talentosos e tentam nadar para a segurança do oceano. Se estiverem em um navio, podem negociar passagem segura entregando riquezas que adquiriram em suas viagens. Apenas em circunstâncias extremas eles entregam sua embarcação.</p><h3>Vitória</h3><p>Focanos fazem prisioneiros e os trancam na prisão de seu navio--colônia, seja no mar ou em terra. O capitão realiza um julgamento, frequentemente levando a punições que podem ser bastante severas, como servidão forçada como marinheiro por alguns meses ou anos. Cada prisioneiro deve tentar Negociar e argumentar por que deveria ser libertado.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Focano",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/focano.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 76
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!RcMqnGddtuea8ewQ"
+}

@@ -1,0 +1,81 @@
+{
+ "_id": "X2CazSqCddqRJiGz",
+ "name": "Rato-ladrão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/rato-ladrao.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "goon",
+  "courage": {
+   "max": 1,
+   "value": 1
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp</p><p><em>Bestiário Vol. 1, pág. 157</em></p><p>Criaturinhas roedoras ágeis com polegares opositores que roubam tudo o que conseguem pegar com suas pequenas patas sujas. Endêmicos de cidades e vilas, ratos-ladrões são considerados um grande incômodo junto com nublins e gremlins.</p><p><strong>Nomes:</strong> Twitch, Itch, Kitch, Mitch</p><h3>Habilidades</h3><p><strong class=\"ability\">Ladrões Ratos</strong> Fora de Conflito, alvos devem fazer Testes de Percepção para notar ratos-ladrões roubando itens de seu inventário.</p><p><strong class=\"ability\">Surrupiar</strong> Num Acerto 9+, pode roubar um item aleatório do inventário de um alvo, até mesmo uma arma empunhada em sua mão. No próximo turno, o rato-ladrão tenta escapar enquanto outros ratos-ladrões atacam juntos para ganhar tempo.</p><p><strong class=\"ability\">Acumuladores</strong> Um ninho médio de rato-ladrão é considerado uma Pilha Velha, e acredita-se que alguns ratos-ladrões anciões tenham escondido Pilhas Míticas bem abaixo da superfície do mundo.</p><h3>Vulnerabilidades</h3><p>Ratos-ladrões têm fraqueza por comida com cheiro especialmente horrível, e são completamente distraídos por coisas como queijos fedidos e peixe podre.</p><h3>Social</h3><p>Ratos-ladrões são pequenos patifes que chilreiam e riem, encantados em roubar coisas. Amam objetos brilhantes em especial, mas pegam literalmente qualquer coisa. Importam-se pouco com valor monetário ou utilidade, preferindo em vez disso a aparência. Assim, podem estar dispostos a trocar um adereço sem valor se parecer mais bonito que uma <em>Relíquia</em> de poder que está surrada.</p><h3>Combate</h3><p>Ratos-ladrões preferem roubar coisas sem lutar. Se pressionados, agem como um enxame como suas contrapartes não sencientes, com mordidas e arranhões. Ratos-ladrões são bastante fracos, no entanto, e geralmente apenas roubam armas e itens, e fogem enquanto o resto de seu grupo segura os inimigos.</p><h3>Derrota</h3><p>Ratos-ladrões imploram por suas míseras vidas e devolvem quaisquer itens se forem encurralados sem saída.</p><h3>Vitória</h3><p>Ratos-ladrões roubam e saqueiam todos os itens de suas vítimas, deixando-as nuas se lhes convier. É possível rastrear um ninho de rato-ladrão, mas definitivamente não é fácil, e pode-se precisar contratar uma equipe de escavadores.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": -2
+  }
+ },
+ "prototypeToken": {
+  "name": "Rato-ladrão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/rato-ladrao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp"
+   ],
+   "page": 157
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!X2CazSqCddqRJiGz"
+}

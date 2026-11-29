@@ -1,0 +1,85 @@
+{
+ "_id": "1eSwN3f0sQpku284",
+ "name": "Fada",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/fada.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 1–3 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 69</em></p><p>Habitando florestas e prados, elas são tema de mito e lenda por toda Eem. Embora o termo “povo das fadas” se aplique a muitas criaturas mágicas com laços profundos com a natureza, fadas propriamente ditas são seres minúsculos, do tamanho de um polegar, com asas finas e traços afiados e delicados. Fadas são frequentemente travessas por natureza, mas não costumam ser maliciosas. Elas gostam de ajudar as florestas e vastas extensões remotas da natureza com feitiços cintilantes que ajudam flores a crescer, ou trazer infortúnio àqueles que perturbam seu trabalho.</p><p><strong>Nomes: </strong>Twilla, Herona, Melodus, Fwizzel</p><h3>Habilidades</h3><p><strong class=\"ability\">Glamour Feérico</strong> Uma vez por rodada, pode lançar uma <strong>MALDIÇÃO</strong> aleatória (pág. 190) ou uma <strong>BÊNÇÃO</strong> aleatória (veja a tabela de Bênçãos no <em>Livro Básico</em>) em um alvo (Teste de Brio para resistir).</p><p><strong class=\"ability\">Bomba de Purpurina</strong> Uma vez por rodada, pode <strong>PARALISAR</strong> um alvo no lugar com magia cintilante (Teste de Brio para resistir).</p><p><strong class=\"ability\">Amigos da Floresta (B, Cm)</strong> Uma vez a cada Combate, pode convocar amigos para ajudar. Role 1d6:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td>Feixenaro.</td></tr><tr><td><strong>2</strong></td><td>Maripovo.</td></tr><tr><td><strong>3</strong></td><td><em>Grupo</em> de arbustinhos.</td></tr><tr><td><strong>4</strong></td><td><em>Grupo</em> de gogomelos.</td></tr><tr><td><strong>5</strong></td><td><em>Horda</em> de pixies.</td></tr><tr><td><strong>6</strong></td><td><em>Horda</em> de butuelhos.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Sendo parecidas com insetos, fadas são sensíveis a repelente de insetos e borrifos químicos em geral, que causam o dobro de Pavor.</p><h3>Social</h3><p>Fadas são criaturas brincalhonas que às vezes têm dificuldade em levar qualquer coisa a sério. Consideradas míticas pela maioria do povo em Eem, fadas gostam de se divertir com viajantes desgarrados, chegando a pregar peças e travessuras neles. No entanto, seu humor pode mudar drasticamente se forem tratadas com condescendência, ou se percebem que alguém tem más intenções. Elas também ficam entediadas facilmente e ficam frustradas se não conseguem provocar algum tipo de reação de seus inimigos. Em algumas ocasiões, ignorar uma fada as faz entrar num acesso de mau humor, em vez de raiva.</p><h3>Combate</h3><p>Fadas são inimigas poderosas, não porque são grandes guerreiras, mas porque são habilidosas em sortilégios e mantêm aliados leais. Elas amaldiçoam seus oponentes para sua própria diversão. Os efeitos podem variar bastante, frequentemente tendo sérias consequências que a fada pode não ter imaginado. Seus amigos da floresta lutariam até a morte se as fadas deixassem, mas raramente é o caso.</p><h3>Derrota</h3><p>Fadas são más perdedoras, mas não vingativas. Provavelmente fazem uma de duas coisas: voam para longe para se lamentar, ou recompensam seu oponente por passar em seu “teste”.</p><h3>Vitória</h3><p>Fadas são volúveis e travessas, e gostam de ver seus inimigos se contorcerem. Elas obrigam qualquer um à sua mercê a lançar uma moeda. Role 1d6: Em um 1–3, as vítimas recebem uma <strong>BÊNÇÃO</strong> aleatória. Em um 4–6, as vítimas recebem uma <strong>MALDIÇÃO</strong> aleatória.</p><h3>Manufatura</h3><p><strong>Item Amaldiçoado ou Abençoado </strong>(Manufaturar ) Componentes: Pó de Fada + qualquer receita de item <em>Magní</em><em>fico</em>. Efeito: Role 1d6: Em um 1–3, o item ganha uma <strong>BÊNÇÃO</strong> aleatória. Em um 4–6, o item sofre uma <strong>MALDIÇÃO</strong> aleatória.</p><p><strong class=\"ability\">PÓ DE FADA</strong> Quando polvilhado sobre um alvo, role 1d6. Em um 1–3, o alvo ganha uma <strong>BÊNÇÃO</strong> aleatória. Em um 4–6, o alvo sofre uma <strong>MALDIÇÃO</strong> aleatória.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo",
+   "Solo/Grupo",
+   "Voador",
+   "Sortilegista"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Fada",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/fada.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–3",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 69
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!1eSwN3f0sQpku284"
+}

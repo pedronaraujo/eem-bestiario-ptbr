@@ -1,0 +1,79 @@
+{
+ "_id": "fGOKNXAJlaHLSrjk",
+ "name": "Morcego-das-Terras-Cacas",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/morcego-das-terras-cacas.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 130</em></p><p>Pragas enxameadoras que atacam qualquer coisa que as perturbe, os morcegos-das-terras-cacas são uma ameaça por todo o reino. De acordo com um velho conto popular, um mago esquecido uma vez transmogrificou moedas de prata em um exército de morcegos predadores, como demonstração de poder mágico. De fato, morcegos-das-terras-cacas às vezes são encontrados com um dente de prata. Então, ou há um dentista veterinário à solta nas Terras Cacas, ou há alguma verdade na história.</p><h3>Habilidades</h3><p><strong class=\"ability\">Enxame Esvoaçante</strong> Em um Acerto 9+, o alvo fica <strong>CEGO</strong> e <strong>ENREDADO</strong>.</p><h3>Vulnerabilidades</h3><p>Morcegos-das-terras-cacas podem ser dispersados por ruídos altos e trovejantes, guinchando de terror enquanto fogem em direções aleatórias.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Morcego-das-Terras-Cacas",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/morcego-das-terras-cacas.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 130
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!fGOKNXAJlaHLSrjk"
+}

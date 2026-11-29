@@ -1,0 +1,78 @@
+{
+ "_id": "eKhQybJDDdEbb6T7",
+ "name": "Rato-lunar",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/rato-lunar.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 158</em></p><p>Pálidos, sem pelos e cegos, ratos-lunares só emergem do subterrâneo em noites bem iluminadas pela lua para se alimentar em enxames numerosos. Abaixo do solo, dormem profundamente em tocas estreitas lotadas até a boca. Famosos por seus esqueletos singularmente flexíveis, ratos-lunares podem se achatar completamente e escorrer por pequenas fendas para caber em quase qualquer lugar. Ratos-lunares famintos ou devoram seus oponentes completamente, ou comem qualquer coisa que possa ser considerada alimento.</p><h3>Habilidades</h3><p><strong class=\"ability\">Esqueleto Gelatinoso</strong> Pode passar por qualquer porta, barreira ou bloqueio não mágico.</p><p><strong class=\"ability\">Maldição Lunar</strong> Em um Acerto Crítico, um alvo sofre <strong>MALDIÇÃO</strong> com aversão ao sol e fica <strong>CANSADO</strong> durante a luz do dia.</p><h3>Vulnerabilidades</h3><p>Ratos-lunares são muito suscetíveis a luzes fortes, congelando no lugar ou recuando para o subterrâneo. A luz de tocha normal, no entanto, é meramente um impedimento para ratos-lunares; alguns do grupo tentarão apagá-la enquanto os outros agem como um enxame.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Rato-lunar",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/rato-lunar.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 158
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!eKhQybJDDdEbb6T7"
+}

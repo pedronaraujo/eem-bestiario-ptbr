@@ -1,0 +1,79 @@
+{
+ "_id": "zfTUR2WKNNcAkDlO",
+ "name": "Piscalume",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/piscalume.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 149</em></p><p>Esses alegres rastejantes insetoides habitam sob as cabeças de cogumelos e dormem o dia inteiro em lamelas quentes e de cheiro almiscarado. Histórias de piscalumes são contadas para assustar crianças e impedi--las de vagar pela floresta sozinhas — pois à noite, piscalumes brilham como vaga-lumes, levando animais e andarilhos para os labirintos da floresta, e diretamente para tufos de fungoçais famintos ou outros perigos. Eles fazem isso, diz-se, para se alimentar dos espíritos dos recentemente falecidos.</p><h3>Habilidades</h3><p><strong class=\"ability\">Brilho Tentador</strong> Piscalumes só atacam depois de atrair sua presa para perto. Qualquer um que vir o brilho de um piscalume deve fazer um Teste de Brio ou seguir o brilho cintilante. Role 1d6:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–3</strong></td><td>Personagens tropeçam em um leito de fungoçais.</td></tr><tr><td><strong>4–6</strong></td><td>Personagens encontram um Intruso Errante hostil.</td></tr></tbody></table><h3>Vulnerabilidades</h3><p>Piscalumes só saem à noite e não gostam de luz forte que ofusca seu brilho.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Piscalume",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/piscalume.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 149
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!zfTUR2WKNNcAkDlO"
+}

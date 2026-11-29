@@ -1,0 +1,84 @@
+{
+ "_id": "IbquhQb3bO3rU5LV",
+ "name": "Masmorreiro Rival",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/masmorreiro-rival.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 124</em></p><p>Nem todos os masmorreiros são os exploradores destemidos produzidos pela renomada Academia de Masmorreiros. Desertores e oportunistas estão por aí, explorando a fronteira, procurando encontrar fortunas e ganhar fama. Masmorreiros rivais são ou aventureiros independentes, mercenários ou leais empregados de empresas trabalhando para poderosas corporações como Fossos e Covis Subterrâneos Ltda., Krog &amp; Filhos Ltda., ou Cia. Inexpugnável.</p><p><strong>Nomes:</strong> Gary, May, Rasteiro, Shanda</p><h3>Habilidades</h3><p><strong class=\"ability\">Chicotada</strong> Uma vez por rodada, pode fazer um Ataque de Chicotada contra um alvo em Curta ou Média distância:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–5</strong></td><td>Alvo sofre 1 de Pavor.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo só pode Contra-atacar se estiver em Curta distância.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo derruba o que está segurando.</td></tr><tr><td><strong>12+</strong></td><td>O masmorreiro rival rouba um item empunhado pelo alvo.</td></tr></tbody></table><p><strong class=\"ability\">Subordinado (B, Cm)</strong> Qualquer masmorreiro rival que se preze tem um subordinado a quem dar ordens e que receba golpes em seu lugar. Trate o subordinado como um Capanga mercenário. Qualquer ataque feito contra o masmorreiro rival pode ser redirecionado para o subordinado.</p><p><strong class=\"ability\">Demolições (B, Cm)</strong> Uma vez a cada 3 rodadas, ele pode lançar uma carga explosiva para explodir algo no ambiente. Ou, pode lançar uma granada em um alvo em Média ou Longa distância. O alvo e qualquer um em Curta distância dele devem fazer um Teste de Agilidade:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo sofre o dobro de Pavor.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo sofre Pavor.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo sofre metade do Pavor.</td></tr><tr><td><strong>9+</strong></td><td>O alvo não sofre Pavor.</td></tr></tbody></table><p><strong class=\"ability\">Item Mágico (Cm)</strong> Possui um item <em>Mágico</em> aleatório.</p><h3>Social</h3><p>Masmorreiros rivais são conhecidos por comandar equipes de capangas que carregam equipamentos, seguram tochas e testam armadilhas. Eles são quase sempre motivados por tesouro, fama e poder. E falam sem vergonha alguma que podem ser subornados ou comprados, embora não haja garantia de por quanto tempo. Devido à natureza do negócio de masmorras, a competição é alta, o que atrai indivíduos desalmados que fazem qualquer coisa para ganhar vantagem.</p><h3>Combate</h3><p>Masmorreiros rivais adoram armar armadilhas e usar o ambiente contra seus inimigos. Eles enviam sua equipe de mercenários e capangas masmorreiros para atrapalhar seus inimigos, especialmente quando a atenção do masmorreiro rival é necessária em outro lugar, como pegar uma <em>Relíquia</em> disputada de um pedestal. Masmorreiros rivais são astutos e sabem quem atacar e de quem ficar longe.</p><h3>Derrota</h3><p>Eles não são pagos para morrer! Masmorreiros rivais fazem o que for preciso para sobreviver, e nenhum tesouro ou desfeita compensa sua morte (a menos que sejam os mais gananciosos dos gananciosos). Eles adoram fazer escapadas ousadas, mas se chegar a esse ponto, a maioria não está acima de se humilhar.</p><h3>Vitória</h3><p>Masmorreiros rivais preferem roubar e deixar seus inimigos para trás, abandonados em alguma tumba profunda e escura das Subterras. Eles farão cativos se isso convier, usando-os para obter informações ou como iscas em uma masmorra.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Masmorreiro Rival",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/masmorreiro-rival.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 124
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!IbquhQb3bO3rU5LV"
+}

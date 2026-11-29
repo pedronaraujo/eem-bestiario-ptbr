@@ -1,0 +1,83 @@
+{
+ "_id": "YBNl32eTAEqOb1rK",
+ "name": "Pássaro Zozo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/passaro-zozo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 144</em></p><p>Uma grande ave bípede e emplumada do deserto, e o animal de montaria preferido dos habitantes de Muçara. O zozo tem uma velocidade terrestre impressionante, mas ainda mais incrível, ele pode saltar e pular grandes distâncias, tornando-o ideal para atravessar terrenos irregulares.</p><p><strong>Nomes:</strong> Kiki, Garra Rápida, Pinky, Salta-dunas</p><h3>Habilidades</h3><p><strong class=\"ability\">Bicada Saltitante</strong> Pode fazer uma investida e atacar um alvo em Média ou Longa distância.</p><h3>Vulnerabilidades</h3><p>Zozos temem weorgs e outros predadores. Imitar o rosnado de tais bestas faz um bando de zozos fugir na direção oposta.</p><h3>Combate</h3><p>Zozos vivem em grandes bandos, defendendo-se com seus bicos afiados, bicando e mordendo. No entanto, só atacam se superarem em número seus oponentes. Caso contrário, fogem.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Grupo/Horda",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Pássaro Zozo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/passaro-zozo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 144
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!YBNl32eTAEqOb1rK"
+}

@@ -1,0 +1,82 @@
+{
+ "_id": "VVu1smSq4NiF6bGV",
+ "name": "Lagarto-das-fragas",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/lagarto-das-fragas.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 2,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 111</em></p><p>Répteis grandes e resistentes que passam a maior parte de suas vidas grudados nas laterais de montanhas e rochas, tomando sol e esperando para atacar presas. Lagartos-das--fragas trocam de pele dez vezes por ano e suas escamas são consideradas um material de artesanato valioso. Às vezes são domesticados como animais de guarda por ettins, dratches e até serpentios.</p><p><strong>Nomes: </strong>Açoite-de-rocha, Rei-das-rochas, Cauda-navalha, Pele-de-aço</p><h3>Habilidades</h3><p><strong class=\"ability\">Couro Resistente</strong> Uma vez por Combate, quando reduzido à metade da Coragem, regenera 1d12 de Coragem.</p><p><strong class=\"ability\">Mordida na Perna</strong> Em um Acerto Crítico, o alvo fica <strong>SANGRANDO</strong> e <strong>LENTO</strong>.</p><h3>Vulnerabilidades</h3><p>Lagartos-das-fragas são excepcionalmente lentos e se cansam facilmente. Se lagartos-das-fragas são forçados a perseguir sua presa, sofrem 1d6 de <strong>PAVOR CONTÍNUO</strong>. Eles também detestam clima frio e efeitos de frio.</p><h3>Combate</h3><p>Lagartos-das-fragas são brutos na maior parte do tempo, usando seus corpos reptilianos robustos para pressionar os inimigos e mordê-los. Por odiarem perseguir coisas, tentam encurralar suas presas em desfiladeiros estreitos ou corredores de masmorras para atacá-las e retardá-las.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Lagarto-das-fragas",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/lagarto-das-fragas.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 111
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!VVu1smSq4NiF6bGV"
+}

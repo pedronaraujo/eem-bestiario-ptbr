@@ -1,0 +1,83 @@
+{
+ "_id": "GL0Pa7IOmPTkHrn7",
+ "name": "Cultista",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/cultista.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 46</em></p><p>Toda ordem e organização maligna que se preze tem fileiras de fanáticos obstinados, manipulados por anos de doutrinação. Leais até demais, cultistas seguem ordens de seus mestres perversos sem pensar e morrem felizes por uma causa.</p><p><strong>Nomes: </strong>Saret, Kyndra, Rasha, Torven</p><h3>Habilidades</h3><p><strong class=\"ability\">Hordas Infindáveis</strong> Cultistas parecem surgir do nada. Quando um cultista é Derrotado, role 1d6 e num 4+, outro cultista se junta ao Conflito.</p><p><strong class=\"ability\">Fanático (B, Cm)</strong> Nunca foge ou faz Testes de Brio.</p><h3>Social</h3><p>Cultistas carecem de qualquer personalidade real, assumindo um comportamento arrogante e frequentemente cruel que combina com os superiores de seu culto. São difíceis de se lidar, tendo sido doutrinados a seguir crenças ritualísticas estranhas. E eles realmente odeiam qualquer um que desafie suas crenças. Cultistas recém-doutrinados, no entanto, são mais suscetíveis à persuasão, desde que um superior não esteja lá para dissuadi-los.</p><h3>Combate</h3><p>Cultistas lutam de maneira ordenada, muito provavelmente seguindo ordens diretas de outro indivíduo, como um feiticeiro, cavaleiro Felmog, bruxa ou alguma outra figura poderosa. Eles enxameiam seus alvos, juntando-se para atacar guerreiros fortes e qualquer um com itens <em>Mágicos</em>.</p><h3>Derrota</h3><p>Cultistas só recuam diante de uma grande demonstração de poder, algo que enfraqueça seus superiores ou coloque em dúvida suas crenças. Caso contrário, cultistas são fanáticos até o fim.</p><h3>Vitória</h3><p>Cultistas fazem prisioneiros e os levam a seus líderes de culto com a intenção de interrogatório ou pior: sacrifício ritual. Nada divertido!</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Cultista",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/cultista.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 46
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!GL0Pa7IOmPTkHrn7"
+}

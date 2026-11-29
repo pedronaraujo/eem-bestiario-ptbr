@@ -1,0 +1,81 @@
+{
+ "_id": "rfuWfx52wbHPyVeZ",
+ "name": "Dracurana",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/dracurana.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 3–8 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 49</em></p><p>Enormes lagartas sem pelos, com chifres que protuberam de suas cabeças balançantes e de olhos grandes. Vivem em florestas densas e selvas, camuflando-se na vegetação rasteira enquanto vagam sobre suas muitas patas. Dracuranas têm um mecanismo de defesa incrível: elas arrotam fogo, ou melhor, um gás digestivo superaquecido que inflama no ar. Piratas na Costa dos Velhacos contrabandeiam larvas de dracurana para vender como animais de estimação exóticos e de guarda no continente.</p><p><strong>Nomes: </strong>Chamuscadora, Quentcha, Ebulição, Chama-verde</p><h3>Habilidades</h3><p><strong class=\"ability\">Corpo Espiralado</strong> Testes de Movimento para manobrar perto ou ao redor de uma dracurana sofrem Desvantagem.</p><p><strong class=\"ability\">Chifrada</strong> Pode fazer um Ataque de Chifrada. Em um Acerto 9+, o alvo fica <strong>ATORDOADO</strong>.</p><p><strong class=\"ability\">Arroto Ardente</strong> Uma vez a cada 2 rodadas, pode arrotar uma golfada de chamas em todos os alvos em Curta ou Média distância. Em um Acerto 6+, o alvo fica <strong>QUEIMANDO</strong>.</p><h3>Vulnerabilidades</h3><p><strong>GANCHO-CARMIM</strong> é tóxico para dracuranas. Os bichos também carecem de visão e audição fortes, então raramente perseguem presas muito longe por essa razão.</p><h3>Combate</h3><p>Dracuranas arrotam chamas quando se sentem ameaçadas. Elas também atacam com seus chifres e cabeças ossudas e revestidas de placas, geralmente mirando primeiro em inimigos <em>Gran</em><em>des</em> porque são quem conseguem ver mais claramente. Embora não tenham força para apertar uma presa como uma cobra, as dracuranas podem usar o corpo comprido para derrubar quem tentar cercá-las e flanqueá-las.</p><h3>Manufatura</h3><p><strong> Traço de Armadura #[À Prova de Fogo] </strong>(Manufaturar ) Componentes: Seda de Dracurana + qualquer receita de Armadura. Efeito: A armadura ganha o traço #[à prova de fogo] — concede imunidade a fogo e calor.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo"
+  ],
+  "level": 3,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Dracurana",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/dracurana.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–8",
+   "classes": [
+    "B"
+   ],
+   "page": 49
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!rfuWfx52wbHPyVeZ"
+}

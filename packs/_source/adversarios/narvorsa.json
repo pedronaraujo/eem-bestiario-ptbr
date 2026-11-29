@@ -1,0 +1,82 @@
+{
+ "_id": "PVmjGfeRkCVzk95k",
+ "name": "Narvorsa",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/narvorsa.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 2,
+  "class": "champion",
+  "courage": {
+   "max": 7,
+   "value": 7
+  },
+  "defense": 2,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 134</em></p><p>Baleias enormes, gordurosas e com presas, narvorsas são adornadas com um longo e magnífico chifre em suas cabeças. Marinheiros se referem aos bichos como os unicórnios do mar porque, além de seus chifres dourados, eles definitivamente não são tão majestosos. Diferente de outras baleias, são capazes de se locomover desajeitadamente em terra como morsas, encalhando-se em manadas onde se pensa que conversam entre si em mugidos preguiçosos.</p><p><strong>Nomes:</strong> Velho Wally, Quebra-gelo, Muu-zé, Grande Berga</p><h3>Habilidades</h3><p><strong class=\"ability\">Justa de Chifre</strong> Pode investir e atacar um alvo em Média ou Longa distância. Em um Acerto 9+, rola Pavor com Vantagem e não pode ser Contra-atacada. Em um Acerto Crítico, um alvo fica <strong>SAN-GRANDO</strong>, ou o casco de um navio é perfurado.</p><p><strong class=\"ability\">Achatar</strong> Pode fazer um Ataque de Achatar contra 1d4 alvos em Curta distância. Em um Acerto 9+, os alvos ficam <strong>ENREDADOS</strong>, sob a gordura da narvorsa, sofrendo 1d6 de <strong>PAVOR CONTÍNUO</strong>.</p><h3>Vulnerabilidades</h3><p>Em terra, narvorsas têm dificuldade em identificar ameaças diretamente à sua frente, já que normalmente confiam na ecolocalização na água.</p><h3>Combate</h3><p>Narvorsas são oponentes grandes e pesadas que tentam investir, mutilar e achatar ameaças. Na água, mergulham fundo e atacam de baixo para danificar ventres ou cascos de navios. Em terra, são lentas e desajeitadas, mas agressivas, buscando perfurar com seus chifres ou rolar como pedras sobre agressores.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo/Grupo",
+   "Aquático"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Narvorsa",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/narvorsa.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cm"
+   ],
+   "page": 134
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!PVmjGfeRkCVzk95k"
+}

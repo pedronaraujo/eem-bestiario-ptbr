@@ -1,0 +1,84 @@
+{
+ "_id": "WOkrsJPrtLeAm4Xg",
+ "name": "Lobisomem",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/lobisomem.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 3,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": -2,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 118</em></p><p>Demônios de raiva e fúria que habitam ruínas e áreas remotas. Não está claro se os lobisomens foram originalmente afligidos por uma maldição ou são, na verdade, sua própria espécie. Muitos fazem seus lares em ruínas antigas porque acreditam que a antiga glória de lugares esquecidos os imbui de poder ancestral. Acima de tudo, lobisomens desejam tal poder e legado — bem, isso e sangue. São dominados por uma fome insaciável que os deixa em um estado constante de fome incontrolável.</p><p><strong>Nomes:</strong> Lassadar, Ulfrag, Lothbrog, Vasrika</p><h3>Habilidades</h3><p><strong class=\"ability\">Despedaçar</strong> Em um Acerto 9+, o alvo fica <strong>SANGRANDO</strong>.</p><p><strong class=\"ability\">Grande Salto</strong> Uma vez por rodada, um Ataque contra o lobisomem sofre Desvantagem. O lobisomem pode se mover para Média distância.</p><p><strong class=\"ability\">Rugido Sanguinário</strong> Uma vez a cada 3 rodadas, o lobisomem pode rugir, causando medo extremo. Todos os alvos em Curta, Média e Longa distância devem fazer um Teste de Brio:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O alvo fica <strong>PARALISADO</strong> e sofre 1d6 de Pavor.</td></tr><tr><td><strong>3–5</strong></td><td>O alvo fica <strong>APAVORADO</strong> e sofre 1d6 de Pavor.</td></tr><tr><td><strong>6–8</strong></td><td>O alvo sofre 1d6 de Pavor.</td></tr><tr><td><strong>9–11</strong></td><td>O alvo não é afetado.</td></tr><tr><td><strong>12+</strong></td><td>O alvo é tomado de coragem, ganhando +1 em seu próximo Teste.</td></tr></tbody></table><p><strong class=\"ability\">Maldição do Lobisomem</strong> Se um personagem for Derrotado por um lobisomem, ele deve fazer um Teste de Brio. Em um 2–, ele é afligido com uma <strong>MALDIÇÃO</strong> e se transforma em lobisomem durante luas cheias. Se isso acontecer durante 3 ciclos lunares, ele se torna um PNJ lobisomem. Se um personagem for morto por um lobisomem, ele deve fazer um Teste de Brio. Em um 5–, ele desperta um dia depois como um PNJ lobisomem.</p><h3>Vulnerabilidades</h3><p>Armas de #[aço frio] causam +2 de Pavor contra lobisomens. Raramente, sua grande fúria e raiva vêm às custas do raciocínio tático.</p><h3>Social</h3><p>Lobisomens são criaturas inteligentes e astutas dispostas a negociar sob as circunstâncias certas, mas propensas à raiva e fúria, impondo Desvantagem à Negociação. Desejam poder e infâmia e têm uma fome insaciável acima de tudo. Como lobisomens são temidos no mundo todo, isso limita sua capacidade de entrar facilmente na sociedade e adquirir as coisas que desejam; assim, podem estar dispostos a usar PJs como peões para alcançar seus objetivos.</p><h3>Combate</h3><p>Lobisomens usam seu Rugido Sanguinário imediatamente e o máximo possível. Eles correm pelo campo de batalha com velocidade impressionante e usam de esperteza para decidir quem atacam, sem se segurar. Adoram exibir seu poder e proeza, e podem ser ainda mais cruéis com Cavaleiros Errantes e Gnomos que ousam desafiá-los. Lobisomens especialmente poderosos e influentes têm capangas weorgs usados para enxamear e cercar sua presa.</p><h3>Derrota</h3><p>Lobisomens dificilmente lutarão até a morte se puderem evitar, recuando se estiverem perto da derrota. São incrivelmente difíceis de seguir e rastrear, e tentativas de fazer isso têm Desvantagem. Se não puderem recuar, aceitam a derrota — mas os PJs podem ter certeza de que ganharão um inimigo mortal.</p><h3>Vitória</h3><p>A menos que um lobisomem tenha uso para PJs Derrotados em suas garras, o que é inteiramente possível, ele provavelmente os devora. Mas lobisomens frequentemente usarão pessoas do povo comum como peões para alcançar seus desejos e alcançar lugares na sociedade onde não conseguem chegar.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo",
+   "Rápido",
+   "Lacaios"
+  ],
+  "level": 5,
+  "parley": "1 (D)",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Lobisomem",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/lobisomem.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 118
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!WOkrsJPrtLeAm4Xg"
+}

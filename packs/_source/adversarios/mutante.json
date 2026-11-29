@@ -1,0 +1,83 @@
+{
+ "_id": "4x3DDazUTz3G1vkA",
+ "name": "Mutante",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/mutante.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 132</em></p><p>Criaturas infelizes que foram amaldiçoadas ou entraram em contato com uma substância mutagênica tóxica ou mágica, deixando-as irreversivelmente alteradas. Mutantes são amálgamas de duas ou mais coisas combinadas de maneiras estranhas, com membros e apêndices em posições anormais. Alguns mutantes retêm suas personalidades, enquanto outros perdem qualquer vestígio de humanidade.</p><p><strong>Nomes:</strong> Cambaleante, Pendentes, O Rastejante, Tim</p><h3>Habilidades</h3><p><strong class=\"ability\">Combinado Mutante</strong> Para criar um mutante Capanga ou Bruto, combine duas criaturas, bichos, rastejantes ou povos diferentes (Campeões combinam três). O mutante possui a primeira Habilidade de cada criatura, bicho ou rastejante e as palavras-chave de todos eles. Mutantes que são parte povo ganham +1 Ação.</p><p><strong class=\"ability\">Mutação</strong> O mutante possui uma mutação aleatória na tabela de Mutações (pág. 191).</p><p><strong class=\"ability\">Toque Tóxico</strong> Em um Acerto Crítico, o alvo sofre a Mutação do mutante.</p><h3>Social</h3><p>Mutantes costumam ser criaturas tímidas, não gostam de holofotes e de serem encarados. Nada é pior para um mutante do que ser tratado como um monstro ou espetáculo. No entanto, aqueles que retêm suas personalidades originais ficam confortáveis em sua própria companhia e preferem passar tempo com outros mutantes que entendem sua situação. Tendem a valorizar paz e compaixão, e retribuem gentileza simples com rumores e segredos que ouviram por aí. No entanto, alguns mutantes que perderam suas personalidades (ou nunca as tiveram) desprezam os povos e desejam que sofram.</p><h3>Combate</h3><p>Mutantes miram inimigos que são os mais carismáticos ou fisicamente saudáveis, frequentemente evitando aqueles que têm cicatrizes ou foram queimados. Mutantes que perderam suas personalidades são muito mais agressivos e atacam implacavelmente.</p><h3>Derrota</h3><p>Mutantes fogem para os lugares mais profundos e escuros para evitar mais derrota e humilhação. Frequentemente lamentam sua situação em seus momentos mais sombrios, desejando ser deixados em paz. Alguns, porém, guardam rancores profundos e desejam vingança.</p><h3>Vitória</h3><p>Mutantes amam sua própria companhia e transformam seus inimigos Derrotados em mutantes como eles.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Qualquer Tamanho",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Mutante",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/mutante.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 132
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!4x3DDazUTz3G1vkA"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "jhwdjlv9rQ0p12tm",
+ "name": "Jacaruja",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/jacaruja.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 104</em></p><p>Lagartos predadores voadores que habitam poleiros lamacentos dentro de pântanos e florestas luxuriantes. Têm dezenas de dentes afiados como navalhas usados para triturar carne, enquanto seus corpos são cobertos de penas mosqueadas brancas e marrons. Normalmente não atacam pessoas a menos que seus poleiros sejam ameaçados. Jacarujas têm um chamado estranho que soa quase como um grito humano, o que já enganou muitos viajantes prestativos e selou seu destino.</p><p><strong>Nomes:</strong> Serrinha, Na-folha, Diabinho, Parla-grasnido</p><h3>Habilidades</h3><p><strong class=\"ability\">Mandíbula de Ferro</strong> Pavor sempre ignora o Bloqueio. Em um Acerto Crítico, a armadura, escudo ou arma do alvo quebra.</p><p><strong class=\"ability\">Ataque Planado</strong> Uma vez a cada 3 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância, antes de voar de volta para Longa distância. Apenas armas à distância podem Contra--atacar um Ataque Planado.</p><h3>Vulnerabilidades</h3><p>Jacarujas são facilmente distraídos por comida, especificamente rações como Macarrão de Nork, que eles rapidamente agarram e levam de volta para seus poleiros.</p><h3>Combate</h3><p>Jacarujas enxameiam qualquer um perto de seu poleiro, planando e mordendo como pegas raivosas (mas com mais dentes). São bem implacáveis e não temem nada quando estão defendendo seu poleiro. Caso contrário, jacarujas são rápidos em voar para longe se não conseguirem uma refeição fácil.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Grupo",
+   "Voador"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Jacaruja",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/jacaruja.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 104
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!jhwdjlv9rQ0p12tm"
+}

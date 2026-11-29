@@ -1,0 +1,82 @@
+{
+ "_id": "yKZruwlY8oJBg4UL",
+ "name": "Ogro",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/ogro.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 3,
+  "block": 3,
+  "class": "champion",
+  "courage": {
+   "max": 65,
+   "value": 65
+  },
+  "defense": 1,
+  "description": "<p><strong>Nível</strong> 10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 137</em></p><p>Gerados de uma linhagem primordial, ogros são beemotes poderosos abençoados com uma variedade de mutações. Até irmãos são diferentes, frequentemente parecendo duas criaturas totalmente distintas. Ogros são realmente imensos, maiores que gigantes, e mais astutos, inteligentes e famintos por sustento e poder. Os ogros são raros nos tempos modernos. Sua era passou, e eles seriam mais temidos em toda Eem se o povo soubesse que ainda existem.</p><p><strong>Nomes:</strong> Golo, Oomek, Kurgonn, Fogro</p><h3>Habilidades</h3><p><strong class=\"ability\">Mutações de Ogro</strong> Role 3d8 ou escolha 3 mutações:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Tirano de Duas Cabeças. </strong>Duas cabeças são mais atentas que uma. Inimigos sofrem Desvantagem em Testes de Furtividade e Trapaça na presença do ogro.</td></tr><tr><td><strong>2</strong></td><td><strong>Presas Perfurantes. </strong>Pode investir e atacar um alvo em Longa ou Remota distância, causando o dobro de Pavor.</td></tr><tr><td><strong>3</strong></td><td><strong>Carapaça Quitinosa.</strong> Tem Defesa: –1.</td></tr><tr><td><strong>4</strong></td><td><strong>Glândulas Fétidas.</strong> Qualquer um na presença do ogro sofre –1 em todos os Testes devido ao fedor pútrido.</td></tr><tr><td><strong>5</strong></td><td><strong>Garra Esmagadora. </strong>Pavor sempre ignora Bloqueio.</td></tr><tr><td><strong>6</strong></td><td><strong>Cauda Trovejante.</strong> Alvos Atingidos por Esmagada do Ogro ficam <strong>ATORDOADOS</strong> e derrubados, ficando <strong>PROSTRADOS</strong>.</td></tr><tr><td><strong>7</strong></td><td><strong>Arroto Escaldante.</strong> Uma vez a cada 2 rodadas, pode emitir um fedor horrível e quente. Todos os personagens em Curta e Média distância ficam <strong>EN-FRAQUECIDOS</strong> (Teste de Vitalidade para resistir).</td></tr><tr><td><strong>8</strong></td><td><strong>Prisão de Ranho. </strong>O nariz do ogro é enorme. Uma vez por Combate, pode enfiar um alvo <strong>ENREDA-DO</strong> em sua prisão nasal, cobrindo-o de gosma melequenta. O alvo fica <strong>ATORDOADO</strong>, <strong>CEGO</strong> (até escapar) e <strong>ENGOLFADO</strong>.</td></tr></tbody></table><p><strong class=\"ability\">Esmagada do Ogro</strong> Uma vez por rodada, pode atacar todos os alvos em Curta e Média distância.</p><p><strong class=\"ability\">Agarrar e Devorar</strong> Uma vez por rodada, pode atacar um alvo em Curta ou Média distância. Em um Acerto 9+, o alvo é agarrado e fica <strong>ENREDA-DO</strong>. Nas rodadas seguintes, o ogro pode <strong>ENGOLFAR</strong> o alvo em sua boca.</p><p><strong class=\"ability\">Grande Peteleco</strong> Uma vez por rodada, pode dar um peteleco em um alvo em Curta ou Média distância. Em um Acerto 6+, ele é arremessado para Remota distância, sofrendo +1d6 de Pavor.</p><h3>Vulnerabilidades</h3><p>Ogros são astutos e perversos, mas têm uma grande fraqueza: nunca quebram acordos. Qualquer acordo verbal ou escrito feito com um ogro é honrado e mantido, sob pena de serem amaldiçoados pelo destino. Role uma <strong>MALDIÇÃO</strong> aleatória se o ogro quebrar um acordo (pág. 190). Se alguém quebrar um acordo com um ogro, uma maldição será o menor dos problemas, pois o ogro desencadeará destruição primordial.</p><h3>Social</h3><p>Muito poucos ogros existem, e na era moderna buscam lugares remotos para governar sobre povos menores. Embora tenham vagado livremente há eras, causando estrago enquanto consumiam tudo à vontade, o povo de Eem revidou e toda a espécie ogra foi amaldiçoada a respeitar a diplomacia. Isso é algo que eles lamentam profundamente; anseiam pelos dias de outrora, quando o mundo era jovem e sua grande fome podia ser saciada. Agora, portanto, lançam mão de todo tipo de artimanha para obter o poder que puderem. Ogros respondem bem a presentes de tributo e ficam satisfeitos quando as pessoazinhas se curvam ao seu poder.</p><h3>Combate</h3><p>Ogros raramente encontram criaturas que representam ameaça. Na maioria das situações, confiam em seu tamanho imenso para agarrar, espremer e dar petelecos em seus inimigos. Gostam de dar ordens a seus lacaios para fazer trabalho sujo que requer precisão. Se realmente se sentirem ameaçados, sua raiva pode derrubar edifícios e fazer montanhas desmoronarem.</p><h3>Derrota</h3><p>Ogros são maus perdedores. Se tiverem chance, destroem tudo ao seu redor na esperança de se livrar de seus inimigos e de sua vergonha.</p><h3>Vitória</h3><p>Ogros fazem cativos se lhes agradar, ou os usam como peões para ir a lugares na sociedade onde não podem entrar. Caso contrário, devoram seus inimigos inteiros com alegria.</p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Lacaios"
+  ],
+  "level": 10,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Ogro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/ogro.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 137
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!yKZruwlY8oJBg4UL"
+}

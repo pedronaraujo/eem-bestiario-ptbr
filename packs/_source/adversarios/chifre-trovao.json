@@ -1,0 +1,81 @@
+{
+ "_id": "wm5KzpoheyQWqd7F",
+ "name": "Chifre-trovão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/chifre-trovao.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–7 · <strong>Classes</strong> B</p><p><em>Bestiário Vol. 1, pág. 39</em></p><p>Bichos musculosos com um único chifre imenso. Às vezes confundidos com unicórnios por viajantes ingênuos, chifres-trovão vivem em orgulhosas manadas pelas Terras Cacas, vagando para novos lares onde o pasto é bom. Estampidas de chifres--trovão são um espetáculo de se ver, consistindo de cem bestas fortes saltando no ar e caindo com estrondos trovejantes. Se uma dessas estampidas acontecesse em uma fazenda ou cidade, seria catastrófico.</p><p><strong>Nomes:</strong> Casco-perdição, Grande Rama, Salta-pedras, Trovoada</p><h3>Habilidades</h3><p><strong class=\"ability\">Estampida Trovejante</strong> Durante o Conflito, o barulho de uma <em>Horda</em> é tão alto que os personagens ficam <strong>SURDOS</strong>.</p><p><strong class=\"ability\">Salto Perfurante</strong> Pode saltar em um alvo em Média ou Longa distância e Atacar com Vantagem. Em um Acerto Crítico, um alvo fica <strong>SANGRAN-DO</strong> e é derrubado, ficando <strong>PROSTRADO</strong> em Média distância.</p><h3>Vulnerabilidades</h3><p>Chifres-trovão estão sempre famintos, trabalhando para sustentar seu intenso metabolismo, e como cabras, são suscetíveis a subornos de comida.</p><h3>Combate</h3><p>Chifres-trovão atropelam e saltam para fechar distâncias rapidamente e pulam pelo campo de batalha de inimigo em inimigo. Geralmente são atraídos pelos inimigos fisicamente maiores para exibir sua dominância, assumindo que inimigos menores não representam uma ameaça óbvia.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Grupo/Horda"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Chifre-trovão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/chifre-trovao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–7",
+   "classes": [
+    "B"
+   ],
+   "page": 39
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!wm5KzpoheyQWqd7F"
+}

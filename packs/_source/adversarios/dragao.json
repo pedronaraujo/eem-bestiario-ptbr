@@ -1,0 +1,82 @@
+{
+ "_id": "Gwqn29pw7jkdfOSy",
+ "name": "Dragão",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/dragao.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 4,
+  "attack": 3,
+  "block": 3,
+  "class": "champion",
+  "courage": {
+   "max": 33,
+   "value": 33
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> Cm</p><p><em>Bestiário Vol. 1, pág. 50</em></p><p>Dragões são tão raros que se tornaram quase um mito para a maioria do povo. Mas suas histórias persistem — contos de monstruosidades enormes de casca de ferro, com bocas enormes esticadas em sorrisos perpétuos, e asas enormes de couro cujas batidas poderiam derrubar uma casa. Frequentemente, são descritos como avarentos perversos e viperinos, maníacos em seu desejo por riquezas, admiração ou conhecimento. Mas dragões são mais complexos que tudo isso. Eles existem em muitas cores e tamanhos, e disposições ainda mais variadas. Alguns podem tanto te confundir com enigmas quanto reduzir uma cidade a cinzas. Em dias mais antigos e incivilizados, dragões estavam entre as divindades adoradas por vários povos — pois apenas eles possuíam a habilidade de conjurar fogo. Suas longas sombras se estendiam sobre as terras, um lembrete constante ao povo mortal de sua grandiosa e impenetrável enormidade. Mas com a Era das Chamas vieram cavaleiros e heróis, e a prevalência e influência dos dragões diminuíram com o tempo e caíram na obscuridade.</p><p><strong>Nomes: </strong>Gargamug, Sowar Naldrak, A Serpe Escarlate, Rashkar'harat</p><h3>Habilidades</h3><p><strong class=\"ability\">Lagarto Lendário</strong> Não existem dois dragões iguais e cada um possui enorme poder. Role 4d12 ou selecione as 4 habilidades do dragão:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Nariz Onisciente. </strong>O dragão pode sentir cheiro de emoções, pensamentos e memórias daqueles ao seu redor.</td></tr><tr><td><strong>2</strong></td><td><strong>Sopro de Fogo. </strong>Uma vez a cada 3 rodadas, pode atacar todos os alvos em Curta ou Média distância infligindo 2d12 de Pavor. Todos os itens e equipamentos não <em>Mágicos </em> são destruídos num PJ Derrotado.</td></tr><tr><td><strong>3</strong></td><td><strong>Sopro de Gelo. </strong>Uma vez a cada 2 rodadas, num Acerto 6+, o alvo fica <strong>PARALISADO</strong> no gelo (Teste de Vitalidade para resistir).</td></tr><tr><td><strong>4</strong></td><td><strong>Sopro de Brejo. </strong>Uma vez a cada 3 rodadas, uma névoa fedorenta faz todos os alvos em Curta e Média distância sofrerem +2 de Defesa pelo Combate.</td></tr><tr><td><strong>5</strong></td><td><strong>Sopro Ácido. </strong>Uma vez por rodada, num Acerto 6+, uma arma ou peça de armadura metálica é destruída.</td></tr><tr><td><strong>6</strong></td><td><strong>Asas Furacão.</strong> Duas vezes por Combate, espalhe todos os personagens em Curta e Média distância em direções diferentes como um tornado. Role 1d4 para determinar a nova localização de cada alvo: 1: Curta, 2: Média, 3: Longa, 4: Remota.</td></tr><tr><td><strong>7</strong></td><td><strong>Escamas de Pedra. </strong>O dragão tem 5 de Bloqueio contra armas não <em>Mágicas</em>.</td></tr><tr><td><strong>8</strong></td><td><strong>Chifres Cruéis. </strong>Uma vez por rodada, o dragão ganha uma Ação extra para atacar com seus chifres.</td></tr><tr><td><strong>9</strong></td><td><strong>Colossal. </strong>No início de um Conflito, todos os PJs fazem um Teste de Brio para resistir a sofrer Desvantagem contra o dragão em todos os Testes durante o Conflito.</td></tr><tr><td><strong>10</strong></td><td><strong>Sortiguarda. </strong>Resiste a feitiços e efeitos mágicos com um Teste de Brio. Armas <em>Mágicas</em> ainda causam Pavor normalmente.</td></tr><tr><td><strong>11</strong></td><td><strong>Pó-dos-Sonhos. </strong>As asas do dragão batem, espalhando poeira cintilante. Uma vez a cada 3 rodadas, 1d4 alvos em Curta e Média distância caem no sono, <strong>INCONSCIENTES</strong> (Teste de Brio para resistir).</td></tr><tr><td><strong>12</strong></td><td><strong>Escravo Mental. </strong>Uma vez a cada 3 rodadas, o dragão pode <strong>ENFEITIÇAR</strong> um alvo (que não pode resistir na primeira rodada).</td></tr></tbody></table><p><strong class=\"ability\">Alado ou Serpe</strong> Dragões sem asas são referidos como serpes. Escolha se o dragão é alado ou uma serpe: <strong>Alado:</strong> Ganha <em>Voador</em>. <strong>Serpe: </strong>Ganha +1 em Bloqueio.</p><h3>Vulnerabilidades</h3><p>Há uma chance de 3 em 6 de que um Acerto Crítico contra um dragão penetre suas escamas e ignore o Bloqueio.</p><h3>Social</h3><p>Dragões são em maioria criaturas solitárias, vivendo suas vidas ranzinzas em cavernas isoladas e topos de montanhas. Um pequeno número de dragões mantém capangas e vive como reis, exigindo tributos e lealdade. Embora dragões tendam a detestar intrusos e visitantes, eles adoram enigmas, quebra--cabeças, histórias e conhecimento. A maioria dos dragões não se irrita facilmente, especialmente em suas próprias casas. São pacientes o suficiente para avaliar uma ameaça real. Se um dragão encontrar alguém ou algo interessante, tenderá a fazer favores em troca de mais conhecimento ou algo mais que deseje. Eles acumulam tesouros, é verdade, mas esse tesouro pode ser simplesmente um acervo de conhecimento antigo.</p><h3>Combate</h3><p>Dragões são titãs da destruição e não se seguram uma vez provocados, deleitando-se com a aniquilação total e absoluta de seus inimigos. Se forem alados, levantam voo o mais rápido possível, para causar estrago à distância. Suas habilidades e táticas variam amplamente, mas dragões tendem a mirar em cavaleiros porque está gravado neles ao longo da história que tipos heroicos são uma ameaça a toda a raça dos dragões.</p><h3>Derrota</h3><p>Na maioria dos casos, um dragão nunca foi Derrotado e não está familiarizado com sentimentos de medo e perdição iminente. Se o dragão sobreviver, naturalmente uma onda de humilhação também será enfrentada — provavelmente pela primeira vez. Esse é um desfecho perigoso, que leva a uma sede de vingança.</p><h3>Vitória</h3><p>Se um dragão vencer, ele destrói seus inimigos se não houver motivo para mantê-los vivos. Em circunstâncias especialmente terríveis, um dragão desencadeia sua ira sobre a terra, destruindo os lares de seus inimigos, vilas inteiras, cidades e campos. Desafiar um dragão e perder é um grande perigo para aqueles com quem você se importa.</p><p><strong class=\"ability\">UMA PEDRA NO RIM DA SERPE</strong> Um artefato raro que anula a magia dos povos feéricos, incluindo Gnomos, em Curta distância. Apenas 2 em cada 6 serpes produzem pedras nos rins.</p><p><img src=\"modules/eem-bestiario-ptbr/assets/art/dragao-2.webp\" /></p>",
+  "dread": "1d12",
+  "dreadDie": "d12",
+  "dreadMod": 0,
+  "keywords": [
+   "Enorme",
+   "Solo",
+   "Lacaios"
+  ],
+  "level": 5,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 2
+  }
+ },
+ "prototypeToken": {
+  "name": "Dragão",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/dragao.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "Cm"
+   ],
+   "page": 50
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!Gwqn29pw7jkdfOSy"
+}

@@ -1,0 +1,83 @@
+{
+ "_id": "PAFw8f02fCyqys20",
+ "name": "Goliota",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/goliota.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 3–8 · <strong>Classes</strong> Cp, B</p><p><em>Bestiário Vol. 1, pág. 93</em></p><p>Gaivotas grandes e ameaçadoras que cobrem as costas de Eem, são temidas por barbatanos e balenos. Singrando os céus com olhos flamejantes, goliotas têm uma visão formidável. Empoleiram-se em rochas pontiagudas ou nos restos estilhaçados de naufrágios, onde pousam como assassinos espreitadores, observando as águas e costas em busca de pessoas de povos marítimos azarados.</p><p><strong>Nomes:</strong> Velho Sirio, Bico-de-salmoura, Olho da Morte, Bagaça</p><h3>Habilidades</h3><p><strong class=\"ability\">Goliotada</strong> Frequentemente a primeira coisa que um <em>Grupo</em> de goliotas fará é chover uma barragem de enormes cagalhotas brancas sobre sua presa pretendida. Todos os alvos devem fazer um Teste de Agilidade ou ficarão <strong>CEGOS</strong>.</p><p><strong class=\"ability\">Grasnado</strong> Uma vez por Combate, uma goliota <em>Solo</em> ou em <em>Grupo</em> pode grasnar alto para invocar 1d6 Capangas goliotas.</p><p><strong class=\"ability\">Bico Serrilhado</strong> Goliotas têm bicos serrilhados que se cravam como anzóis. Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> ao ser fisgado pelo bico da ave.</p><p><strong class=\"ability\">Ataque Planado</strong> Uma vez a cada 3 rodadas, pode investir pelo ar e atacar um alvo em Curta, Média ou Longa distância, antes de voar de volta para Longa distância. Apenas armas à distância podem Contra-atacar um Ataque Planado.</p><h3>Vulnerabilidades</h3><p>Goliotas têm uma visão formidável, mas sua audição e seu olfato são pouco desenvolvidos. Não podem caçar o que não podem ver. Elas também adoram Macarrão do Nork.</p><h3>Combate</h3><p>Goliotas são atraídas por comida, lixo e pessoas <em>Pequenas</em>. Gostam de defecar em suas presas para cegá-las, então planam para agarrar a presa menor com seus bicos serrilhados. Também preferem atacar qualquer presa que esteja sozinha ou longe de um grupo. Um grande grupo de goliotas é bastante barulhento e as aves frequentemente brigam sobre quem come o quê. Quando em perigo, seus grasnados atraem outras gaivotas por mais de um quilômetro.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande/Enorme",
+   "Solo/Grupo",
+   "Voador"
+  ],
+  "level": 3,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Goliota",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/goliota.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–8",
+   "classes": [
+    "Cp",
+    "B"
+   ],
+   "page": 93
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!PAFw8f02fCyqys20"
+}

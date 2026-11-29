@@ -1,0 +1,78 @@
+{
+ "_id": "KpSKQGHMNbltGVtd",
+ "name": "Mucilascos",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/mucilascos.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 130</em></p><p>Moluscos bulbosos distinguidos por suas bocas caídas e coloração fluorescente. Embora não sejam venenosos, são cobertos por um tipo misterioso de toxina que desintegra seu alimento. Por esse processo, mucilascos podem devorar e digerir quase qualquer material ou organismo, incluindo minerais duros e metais.</p><h3>Habilidades</h3><p><strong class=\"ability\">Toxina Gomosa</strong> Depois do primeiro Acerto dos mucilascos contra um alvo, o dado de Pavor aumenta em um passo a cada novo Acerto contra esse mesmo alvo, até o máximo de 1d12. Em um Acerto Crítico, um alvo fica <strong>ENFRAQUECIDO</strong>, e seus membros ficam moles como macarrão.</p><h3>Vulnerabilidades</h3><p>Mucilascos amam sal, mas odeiam pimenta. Se expostos a pimenta, explodem com um estalo seco.</p><h3>Manufatura</h3><p><strong>Pó Corrosivo </strong>(Alquimia) Componentes: Gosma de Mucilasco + <strong>PÓ DIGESTIVO</strong>. Efeito: Corrói um item <em>Mágico</em>.</p><p><strong class=\"ability\">DENTES DE MORCEGO</strong> Em qualquer enxame de morcegos-das-Terras-Cacas, há uma chance de 1 em 6 de que um deles tenha um dente de prata que vale uma bolsa de Moedas de Prata.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo/Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Mucilascos",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/mucilascos.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 130
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!KpSKQGHMNbltGVtd"
+}

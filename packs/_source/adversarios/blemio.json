@@ -1,0 +1,83 @@
+{
+ "_id": "w2D7cKvCBfts3hKi",
+ "name": "Blêmio",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/blemio.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 2,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–8 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 28</em></p><p>Blêmios são humanoides imensos, peludos e sem cabeça, do tamanho de um urso em pé sobre as patas traseiras. Têm um rosto grotesco com olhos esbugalhados, um nariz bulboso e uma boca cheia de dentes bem no meio do peito. Embora a cabeça de um blêmio seja tecnicamente muito grande, já que é o peito dele, seu cérebro é do tamanho de uma ervilha e ele fala em frases simples e grunhidos. Suas emoções oscilam entre raiva, tristeza e alegria maníaca. Blêmios habitam cavernas e muito raramente se comunicam com outros de sua espécie, preferindo caçar à noite sozinhos, roubando gado e, às vezes, até pessoas diretamente de suas casas.</p><p><strong>Nomes: </strong>Zorb, Orenga, Torvood, Burdy</p><h3>Habilidades</h3><p><strong class=\"ability\">Mastigar</strong> Em uma Falha Crítica contra o blêmio, ele pode engolir ou quebrar a arma do atacante, ou causar Pavor.</p><p><strong class=\"ability\">Agarrão</strong> Um blêmio ganha Vantagem ao agarrar. Em um Acerto 9+, o PJ fica <strong>ENREDADO</strong> em um mata-leão ou imobilização, e sofre 1d6 de <strong>PAVOR CONTÍNUO</strong>. O blêmio ainda pode atacar outro alvo enquanto agarra, mas só pode agarrar um por vez.</p><h3>Vulnerabilidades</h3><p>Nenhum blêmio jamais aprendeu a nadar. Eles detestam qualquer água parada e não atravessam nem o menor riacho.</p><h3>Social</h3><p>Blêmios não são muito inteligentes, mas ainda assim é possível barganhar com eles. Infelizmente, o que blêmios frequentemente querem é absurdo, como todo o tesouro do mundo, ou um skraruda de estimação. Ou seus desejos são depravados: sequestrar pessoas, assassinar gado e ver suas presas chorarem e gemerem em tormento. Por causa de seus cérebros do tamanho de ervilhas, blêmios podem ser facilmente enganados — mas ai do aventureiro que cruzar um blêmio que eventualmente descubra que foi ludibriado.</p><h3>Combate</h3><p>Blêmios focam obstinadamente em um único alvo ou objetivo. Apesar de seu tamanho e força, preferem capturar um alvo fácil a enfrentar cara a cara um oponente formidável. Eles nunca insistem em lutar se estiverem extremamente em menor número ou se a luta não estiver indo a seu favor.</p><h3>Derrota</h3><p>Blêmios não lidam bem com a derrota, choramingando e gaguejando quase ininteligivelmente. Estão sempre procurando uma saída para escapar. Fazer com que eles realmente obedeçam requer um Teste de Intimidação.</p><h3>Vitória</h3><p>Blêmios vitoriosos roubam objetos de valor e/ou capturam um indivíduo que acham bonito ou afável, antes de retornar ao seu covil secreto.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo",
+   "Rápido"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Blêmio",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/blemio.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–8",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 28
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!w2D7cKvCBfts3hKi"
+}

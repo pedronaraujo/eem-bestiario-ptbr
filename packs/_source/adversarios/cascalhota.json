@@ -1,0 +1,82 @@
+{
+ "_id": "v3ffbLTYTwcST02i",
+ "name": "Cascalhota",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/cascalhota.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 11,
+   "value": 11
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 3–8 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 35</em></p><p>Cacarejando em cavernas escuras e bosques esquecidos, uma cascalhota espreita de lugares ocultos com olhos cintilantes, aguardando uma plateia cativa. Metade pássaro, metade lagarto diabólico, a temida cascalhota é amaldiçoada com o poder terrível de induzir risadas loucas e incontroláveis em qualquer um que ouça suas piadas. A risada é tão intensa e violenta que pode enlouquecer a vítima ou até matá-la de exaustão extrema.</p><p><strong>Nomes: </strong>Cascalixa, Pés-de-cócega, Gagamedonha, Bico-uivante</p><h3>Habilidades</h3><p><strong class=\"ability\">Cascalhada Louca</strong> Pode escolher um inimigo como alvo para contar uma piada. Até a piada de “toque-toque, quem é?” mais batida e sem graça exige um Teste de Brio:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1–2</strong></td><td>O corpo do alvo fica rígido de tanto rir e ele começa a perder a sanidade. Após 1d4 rodadas, role para Desafiar a Morte.</td></tr><tr><td><strong>3–5</strong></td><td>Alvo fica <strong>PARALISADO</strong> e <strong>ENFRAQUECIDO</strong> com risadas violentas e incontroláveis.</td></tr><tr><td><strong>6–8</strong></td><td>Alvo não consegue parar de rir e fica <strong>ENFRAQUECIDO</strong>.</td></tr><tr><td><strong>9–11</strong></td><td>Alvo dá algumas risadinhas.</td></tr><tr><td><strong>12+</strong></td><td>Totalmente sem graça, e o alvo fica imune às piadas da cascalhota pelo restante da sessão.</td></tr></tbody></table><h3>Social</h3><p>Cascalhotas apreciam humor porque, para elas, risada leva a uma refeição fresca. Na verdade, elas associam todo entretenimento a comida. Então, claro, elas salivam por bardos — especialmente os que têm uma veia mais cômica. Ao ouvir uma piada ou presenciar uma situação suficientemente engraçada, uma cascalhota às vezes esquece completamente seu apetite e se regozija em sua diversão, cacarejando e gargalhando por minutos a fio. Por outro lado, cascalhotas detestam seriedade. Pessoas e assuntos sérios as desmotivam e embrulham seus estômagos. Tristeza e desespero podem deixar uma cascalhota com raiva ou até fazê-la ter ânsias de vômito e vomitar.</p><h3>Vulnerabilidades</h3><p>Palavras sinceras e encorajadoras que curam Coragem (de Habilidades de Classe e afins) em vez disso causam Pavor a cascalhotas.</p><h3>Combate</h3><p>Cascalhotas não são exatamente combatentes temíveis, tendo pernas desajeitadas e corpos bulbosos. Em vez disso, dependem de uma sequência constante de piadas e insultos sarcásticos para manter seus inimigos fora de si e incapacitados. Mestres podem considerar útil ter uma lista de piadas à mão.</p><h3>Derrota</h3><p>Cascalhotas acham tudo engraçado até simplesmente não acharem mais. Quando reduzidas a menos de 5 de Coragem, o brilho em seus olhos desaparece e as piadas da cascalhota perdem o poder. A besta tenta sair correndo, gargalhando e arrulhando de medo. Se encurraladas, cascalhotas riem nervosamente e tagarelam, revelando informações ou tesouros para sobreviver.</p><h3>Vitória</h3><p>Cascalhotas se deliciam em provocar risadas loucas em suas presas: isso as faz ter um sabor ainda melhor. Se uma cascalhota for vitoriosa, espere que ela “engorde” a presa com piadas, alimentando-se primeiro da que mais gargalhar.</p>",
+  "dread": "1d8",
+  "dreadDie": "d8",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo"
+  ],
+  "level": 3,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Cascalhota",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/cascalhota.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "3–8",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 35
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!v3ffbLTYTwcST02i"
+}

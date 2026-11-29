@@ -1,0 +1,78 @@
+{
+ "_id": "LrXVrfBwiZSQ4b3X",
+ "name": "Nublim",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/nublim.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 137</em></p><p>Uma praga muito indesejada na civilização, essas larvas roliças do tamanho de um sanduíche têm um apetite insaciável e comem qualquer coisa. Entomologistas especulam que nublins foram criados e cultivados por goblins antigos com o único propósito de perturbar cidades pantaneiras inimigas, devorando seus estoques de comida. Mas o plano saiu pela culatra e nublins se proliferaram a um grau além do que qualquer goblin poderia imaginar, até desenvolvendo gosto por carne.</p><h3>Habilidades</h3><p><strong class=\"ability\">Apetite Indiscriminado</strong> Em um Acerto 9+, come um item de comida, bolsa de moedas ou Componente de manufatura carregado pelo alvo.</p><h3>Vulnerabilidades</h3><p>Nublins são alérgicos a certas bebidas modernas que contêm carbonatação, como sidra de malandro e Magás™. Um único gole os faz inchar com dores de barriga.</p><h3>Manufatura</h3><p><strong>Pãozinho de Nublim </strong>(Culinária ) Componentes: Carne de Nublim. Efeito: Ração de Qualidade. Cura +2 de Coragem com Vantagem após uma noite de descanso.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Nublim",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/nublim.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 137
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!LrXVrfBwiZSQ4b3X"
+}

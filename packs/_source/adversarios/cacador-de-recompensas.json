@@ -1,0 +1,83 @@
+{
+ "_id": "9wTfOpSR25crETTK",
+ "name": "Caçador de Recompensas",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/cacador-de-recompensas.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 2,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 31</em></p><p>A última coisa que qualquer fugitivo quer é um caçador de recompensas em seu encalço. Mestres em encontrar pessoas que não querem ser encontradas, caçadores de recompensas são frequentemente ex-soldados ou guardas com talento para trabalho de detetive, rastreamento e uso de informantes. Muitos caçadores de recompensas nas Terras Cacas respondem a uma guilda, onde recebem trabalhos e pagam uma porcentagem de seus ganhos. Mas os caçadores mais famosos geralmente trabalham por conta própria.</p><p><strong>Nomes: </strong>Kurdok, Kade, Roda-da-Morte, Dama Manus</p><h3>Habilidades</h3><p><strong class=\"ability\">Bem Preparado</strong> Para Capangas e Brutos, role 1d4. Para Campeões, role 2d4:</p><table class=\"eem-bestiario\"><tbody><tr><td><strong>1</strong></td><td><strong>Besta de Repetição. </strong>Uma vez por rodada, pode fazer dois Ataques à distância como uma Ação.</td></tr><tr><td><strong>2</strong></td><td><strong>Boleadeiras Giratórias.</strong> Duas vezes por Combate, pode lançar uma boleadeira. Em um Acerto 6+, o alvo fica <strong>ENREDADO</strong>.</td></tr><tr><td><strong>3</strong></td><td><strong>Par Leal.</strong> O caçador de recompensas tem um parceiro Capanga Mercenário leal.</td></tr><tr><td><strong>4</strong></td><td><strong>Armadilheiro. </strong>O caçador de recompensas armou uma armadilha de laço. Uma vez por Combate, todos os alvos em uma faixa de distância escolhida sofrem 2d6 de Pavor e ficam <strong>ENREDADOS</strong> (Teste de Agilidade para resistir).</td></tr></tbody></table><p><strong class=\"ability\">Rápido e Morto</strong> Sempre age primeiro em Combate, sobrepondo quaisquer habilidades similares.</p><p><strong class=\"ability\">Algemar</strong> Pode prender um alvo em Curta distância amarrando-o com algemas. O alvo faz um Teste de Potência para resistir. Em um 5–, o alvo fica algemado e detido.</p><h3>Social</h3><p>Caçadores de recompensas são solitários e se dedicam a viajar longas distâncias e vasculhar as entranhas da sociedade em busca de fugitivos. Devido a seus modos rudes e reputações implacáveis, a maioria do povo mantém distância de caçadores de recompensas. Caçadores de recompensas frequentemente intimidam em vez de matar seus inimigos. Afinal, é mais lucrativo trazer uma recompensa viva do que morta. Mas é improvável que desonrem um contrato aceitando subornos ou pedidos de clemência. É raro o caçador que permite que seu coração seja tocado por histórias tristes e chorosas.</p><h3>Combate</h3><p>Caçadores de recompensas são guerreiros experientes e usam uma variedade de armas (corpo a corpo e à distância) e truques para capturar fugitivos. Raramente atacam sem estratégia e preparação, preferindo emboscar quando seus alvos estão indispostos ou displicentes. Caçadores atacam rápido e focam em subjugar ou eliminar seu alvo principal conforme o contrato determina.</p><h3>Derrota</h3><p>Caçadores de recompensas não ficam por perto se as coisas derem errado. Capangas e Brutos aceitam o prejuízo e procuram um alvo mais fácil. Campeões recuam para se recuperar e retornam mais tarde para terminar o trabalho.</p><h3>Vitória</h3><p>Caçadores de recompensas raramente são contratados para trazer um cadáver. Eles querem prisioneiros para poderem receber seu pagamento, principalmente de autoridades locais.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Solo/Grupo"
+  ],
+  "level": 1,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Caçador de Recompensas",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/cacador-de-recompensas.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 31
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!9wTfOpSR25crETTK"
+}

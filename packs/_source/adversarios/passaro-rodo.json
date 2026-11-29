@@ -1,0 +1,81 @@
+{
+ "_id": "xJRpCX9pabUy5TqT",
+ "name": "Pássaro Rodo",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/passaro-rodo.webp",
+ "folder": "ZYvgpaXG7zPLXy3R",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "goon",
+  "courage": {
+   "max": 1,
+   "value": 1
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 1–5 · <strong>Classes</strong> Cp</p><p><em>Bestiário Vol. 1, pág. 144</em></p><p>Famosos por suas penas coloridas e resistentes à água, esses pássaros são extraordinariamente rápidos na água, disparando como flechas. Diz-se que a aparição de um rodo frequentemente prediz o sucesso de uma viagem, mas nos últimos anos, caçadores furtivos os tornaram cada vez mais raros de avistar.</p><p><strong>Nomes:</strong> Corre-Espuma, Arco-íris, Saltador do Sol, Penas Felizes</p><h3>Habilidades</h3><p><strong class=\"ability\">Foguete Aquático</strong> Ganha <em>Rápido</em> e não pode ser Contra-atacado na água.</p><p><strong class=\"ability\">Bico de Lança</strong> Pode fazer uma investida e atacar um alvo em Média ou Longa distância na água, causando o dobro de Pavor.</p><h3>Vulnerabilidades</h3><p>Rodos têm medo de redes de pesca e equipamentos de pesca. Além disso, são bastante lentos e pesados fora d'água e incapazes de voar.</p><h3>Combate</h3><p>Pássaros rodo aprenderam a desconfiar das pessoas e são bastante defensivos quando abordados. Atacam rápido e recuam, aproveitando sua grande velocidade e agilidade na água. Podem saltar para fora d'água e girar no ar para cercar seus inimigos.</p><h3>Manufatura</h3><p><strong>Capa de Rodo </strong>(Manufaturar ) Componentes: Penas de Pássaro Rodo + <strong>PELO DE CHACOE-LHO</strong>. Efeito: Uma vez a cada sessão, role novamente um Teste de Charme.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno",
+   "Horda"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "critter",
+  "skills": {
+   "mettle": -2
+  }
+ },
+ "prototypeToken": {
+  "name": "Pássaro Rodo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/passaro-rodo.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–5",
+   "classes": [
+    "Cp"
+   ],
+   "page": 144
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!xJRpCX9pabUy5TqT"
+}

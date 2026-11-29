@@ -1,0 +1,78 @@
+{
+ "_id": "2Rk9pzeEjIRof1cr",
+ "name": "Aranhita Rabequista",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/aranhita-rabequista.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 0,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 21</em></p><p>Alguns dos maiores músicos naturais das Terras Cacas, conhecidos pela música encantadora de suas teias fibrosas. A música serve para pôr piscalumes — sua principal presa — em transe, mas, infelizmente para os viajantes, as melodias podem ter o mesmo efeito neles. Algumas criaturas astutas usam as aranhas como sistemas de segurança.</p><h3>Habilidades</h3><p><strong class=\"ability\">Transe Musical</strong> A música suave da aranhita rabequista cura 1d4 de Coragem em todos os ouvintes. No entanto, todos devem fazer um Teste de Brio para evitar ficar em transe por um Turno de Viagem.</p><h3>Vulnerabilidades</h3><p>Aranhitas rabequistas odeiam o cheiro de qualquer fruta cítrica e fogem em sua presença.</p>",
+  "dread": "1d4",
+  "dreadDie": "d4",
+  "dreadMod": 0,
+  "keywords": [
+   "Minúsculo"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Aranhita Rabequista",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 0.5,
+  "height": 0.5,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/aranhita-rabequista.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 21
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!2Rk9pzeEjIRof1cr"
+}

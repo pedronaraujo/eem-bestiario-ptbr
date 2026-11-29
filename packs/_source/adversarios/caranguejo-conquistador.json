@@ -1,0 +1,78 @@
+{
+ "_id": "lADD6L7efTvTBe2x",
+ "name": "Caranguejo Conquistador",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/caranguejo-conquistador.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 32</em></p><p>Esses caranguejos negros como piche são pragas enxameadoras que vivem em enormes multidões. São frequentemente vistos marchando para a guerra a fim de expandir seus ninhos. Caranguejos conquistadores secretam uma substância semelhante ao alcatrão que transforma seus ninhos em armadilhas pegajosas protegendo seus ovos. Notoriamente, caranguiris usam esses bichos tanto como sistemas de segurança quanto como animais de caça, espalhando alcatrão no chão para montar armadilhas.</p><h3>Habilidades</h3><p><strong class=\"ability\">Armadilha de Alcatrão</strong> Em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> e sofre Desvantagem para escapar.</p><h3>Vulnerabilidades</h3><p>Caranguejos conquistadores detestam água quente e sabão, e se dispersam em todas as direções se entrarem em contato com isso.</p><h3>Manufatura</h3><p><strong>Alcatrão Engarrafado (Alquimia)</strong> Componentes: Alcatrão de Caranguejo Conquistador + <strong>COLA DE CALHA</strong>. Efeito: Ao arremessar o frasco, em um Acerto 9+, o alvo fica <strong>ENREDADO</strong> e sofre Desvantagem para escapar.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Caranguejo Conquistador",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/caranguejo-conquistador.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 32
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!lADD6L7efTvTBe2x"
+}

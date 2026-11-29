@@ -1,0 +1,83 @@
+{
+ "_id": "mxP9cfLOXGk25Yi0",
+ "name": "Mantícora",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/manticora.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 3,
+  "attack": 2,
+  "block": 1,
+  "class": "bruiser",
+  "courage": {
+   "max": 18,
+   "value": 18
+  },
+  "defense": -1,
+  "description": "<p><strong>Nível</strong> 5–10 · <strong>Classes</strong> B, Cm</p><p><em>Bestiário Vol. 1, pág. 122</em></p><p>Criaturas leoninas com enormes asas de morcego e cauda de escorpião. Embora extremamente ferozes, não são assassinas sem raciocínio; a mantícora comum só ataca pessoas quando está desesperada por comida ou defendendo seu território. Nos últimos anos, muitas mantícoras foram contratadas por corporações de masmorreiros como guardas, controle de pragas e equipes macabras de limpeza.</p><p><strong>Nomes:</strong> Edror, Lindaleth, Mellisor, Timbora</p><h3>Habilidades</h3><p><strong class=\"ability\">Besta Robusta</strong> Sofre metade do Pavor de armas de Lâmina e é imune a veneno.</p><p><strong class=\"ability\">Batida de Asa</strong> Quando uma mantícora levanta voo ou manobra no ar, todos em Curta e Média distância devem fazer um Teste de Potência. Em um 5–, sofrem 1d6 de Pavor e são derrubados, ficando <strong>PROSTRADOS</strong>.</p><p><strong class=\"ability\">Garras Dilacerantes</strong> Pode fazer um Ataque de Garras Dilacerantes. Em um Acerto 9+, o alvo fica <strong>SANGRANDO</strong>.</p><p><strong class=\"ability\">Ferrão de Escorpião</strong> Uma vez a cada 2 rodadas, pode fazer um Ataque de Ferrão de Escorpião com sua cauda. Em um Acerto 9+, o alvo fica <strong>ENVENENADO</strong> e <strong>PARALISADO</strong> (Teste de Vitalidade para resistir).</p><h3>Social</h3><p>Mantícoras estão sempre famintas e passam grande parte do tempo pensando em comida e buscando por ela. Elas sentem grande prazer em perseguir e predar criaturas raras. Algumas mantícoras se orgulham de não ceder aos seus desejos mais impetuosos, escolhendo se engajar nas coisas mais refinadas da vida, como festas de chá, pintura e culinária gourmet. Claro, elas não “cozinham” comida propriamente dita, mas adoram combinar certas carnes e usar especiarias. Apelar não só para esse gosto por culinária exótica, mas também por interesses cultos, pode ser uma forma viável de Negociar com uma mantícora.</p><h3>Combate</h3><p>Mantícoras são combatentes ferozes que amam a emoção da caçada. Elas gostam de brincar com oponentes inferiores, golpeando-os com suas garras e asas. Mas se estiverem enfrentando inimigos perigosos, a mantícora usará seu Ferrão o máximo possível para neutralizar ameaças sérias.</p><h3>Derrota</h3><p>Mantícoras não lidam bem com a derrota, mas aceitam relutantemente os termos se forem superadas por um inimigo digno. Se sentirem que foram de alguma forma enganadas, tentam voar para longe, geralmente para algumas das áreas mais remotas de Eem. Lá elas permanecem por muito tempo, frequentemente deprimidas, com apetite e rancor.</p><h3>Vitória</h3><p>A menos que estejam famintas, mantícoras não comem algo que não considerem delicioso. Em vez disso, escondem seus inimigos como prisioneiros e esperam que recuperem suas forças para lutar contra eles novamente como brinquedos.</p><h3>Manufatura</h3><p><strong>Resistência Maior a Veneno </strong>(Alquimia) Componentes: Sangue de Mantícora + <strong>POÇÃO DE RESISTÊN-CIA A VENENO</strong>. Efeito: Concede imunidade às próximas 2 ocorrências de <strong>VENENO</strong>.</p>",
+  "dread": "1d10",
+  "dreadDie": "d10",
+  "dreadMod": 0,
+  "keywords": [
+   "Grande",
+   "Solo",
+   "Voador"
+  ],
+  "level": 5,
+  "parley": "1",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Mantícora",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/manticora.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "5–10",
+   "classes": [
+    "B",
+    "Cm"
+   ],
+   "page": 122
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!mxP9cfLOXGk25Yi0"
+}

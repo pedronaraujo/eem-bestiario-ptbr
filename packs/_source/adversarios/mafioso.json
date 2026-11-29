@@ -1,0 +1,84 @@
+{
+ "_id": "uwLgZRtiqHp0TUmb",
+ "name": "Mafioso",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/mafioso.webp",
+ "folder": "JHgEwwkDpJy8c3QC",
+ "system": {
+  "actions": 1,
+  "attack": 1,
+  "block": 0,
+  "class": "bruiser",
+  "courage": {
+   "max": 4,
+   "value": 4
+  },
+  "defense": 0,
+  "description": "<p><strong>Nível</strong> 1–10 · <strong>Classes</strong> Cp, B, Cm</p><p><em>Bestiário Vol. 1, pág. 120</em></p><p>Famosos por grupos do submundo como a notória Gangue do Tripé e a Gangue do Macarrão Nork, esses canalhas são considerados pelos plebeus como uma das piores escórias das Terras Cacas. Eles controlam faixas de território urbano, explorando e extorquindo não só os camponeses, mas também os mais poderosos. Impiedosos e traiçoeiros, do mais baixo brutamontes ao maior chefão, mafiosos são um problema.</p><p><strong>Nomes: </strong>Dente-de-Ouro MucGinty, Leeza Dedão, Cara-de--Marca Jake, Emma o Polegar</p><h3>Habilidades</h3><p><strong class=\"ability\">A Gangue</strong> Uma vez por Combate, um mafioso <em>Solo</em> ou em <em>Grupo</em> pode chamar mais 1d4+2 Capangas mafiosos.</p><p><strong class=\"ability\">Porrete (B, Cm)</strong> Uma vez por Combate, em um Acerto Crítico, um alvo fica <strong>INCONSCIENTE </strong>por 1d4 rodadas.</p><h3>Social</h3><p>Mafiosos assombram as ruas e becos em bando. São valentões e rufiões, visando coagir e extorquir todos que puderem para ganhar dinheiro e exercer poder. Embora neste ramo o dinheiro mande, mafiosos também reconhecem o valor da informação, que usam para ganhar vantagem sobre seus inimigos e alvos.</p><h3>Combate</h3><p>Mafiosos são cruéis, embora não particularmente corajosos. Eles andam em grandes grupos e chamam mais ajuda se possível. Empunhando armas como clavas, adagas e martelos, mafiosos carecem de habilidade, o que compensam enxameando e cercando alvos. Chefões mafiosos ficam na retaguarda e deixam seus lacaios e guardas lutarem por eles enquanto dão as ordens ou tentam escapar.</p><h3>Derrota</h3><p>Mafiosos são covardes até o último fio de cabelo. Mentem, enganam e subornam para sair de enrascadas. Mas a única coisa que temem mais que seus inimigos são seus chefes. Quando mafiosos fogem, fazem de tudo para que o chefe não descubra.</p><h3>Vitória</h3><p>Mafiosos não fazem prisioneiros a menos que o chefe queira interrogar ou conversar. Eles certamente roubam seus inimigos e os espancam, às vezes deixando-os para morrer. Na maioria das vezes, usam táticas de intimidação e usam pessoas tolas o suficiente para cruzá-los como exemplo.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Povo",
+   "Qualquer Número",
+   "Lacaios"
+  ],
+  "level": 1,
+  "parley": "2",
+  "type": "creature",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Mafioso",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/mafioso.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "1–10",
+   "classes": [
+    "Cp",
+    "B",
+    "Cm"
+   ],
+   "page": 120
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!uwLgZRtiqHp0TUmb"
+}

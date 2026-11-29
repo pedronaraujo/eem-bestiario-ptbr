@@ -1,0 +1,78 @@
+{
+ "_id": "B5svoXhiB6ZfMVd2",
+ "name": "Serpentrava",
+ "type": "adversary",
+ "img": "modules/eem-bestiario-ptbr/assets/art/serpentrava.webp",
+ "folder": "yQGVNjQcpz4fIdB8",
+ "system": {
+  "actions": 1,
+  "attack": 2,
+  "block": 0,
+  "class": "",
+  "courage": {
+   "max": 0,
+   "value": 0
+  },
+  "defense": 0,
+  "description": "<p><em>Bestiário Vol. 1, pág. 167</em></p><p>Uma mistura de verme e cobra, com uma boca sugadora dentuça e pele escamosa. Hordas deles jazem silenciosamente juntos na grama e lama, esperando para saltar sobre qualquer coisa que passar. Serpentravas recebem esse nome do barulho peculiar que fazem quando se agarram à presa e começam a sugar sangue, como uma flauta de pistão desafinada.</p><h3>Habilidades</h3><p><strong class=\"ability\">Agarrão Mortal</strong> Em um Acerto 6+, 1d6 serpentravas se agarram ao alvo, cada uma causando 1 de <strong>PAVOR CONTÍNUO</strong> até serem eliminadas. Como uma Ação, o alvo pode fazer um Teste de Potência para remover 1d6 serpentravas.</p><h3>Vulnerabilidades</h3><p>Serpentravas são alérgicas a açúcar e bebidas açucaradas. Uma lata de Magás™, por exemplo, as faz encolher como uvas-passas.</p>",
+  "dread": "1d6",
+  "dreadDie": "d6",
+  "dreadMod": 0,
+  "keywords": [
+   "Pequeno"
+  ],
+  "level": 1,
+  "parley": "",
+  "type": "creeper",
+  "skills": {
+   "mettle": 0
+  }
+ },
+ "prototypeToken": {
+  "name": "Serpentrava",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "modules/eem-bestiario-ptbr/assets/tokens/serpentrava.webp",
+   "scaleX": 1,
+   "scaleY": 1,
+   "fit": "contain"
+  },
+  "ring": {
+   "enabled": false
+  },
+  "bar1": {
+   "attribute": "courage"
+  },
+  "displayBars": 20,
+  "lockRotation": true
+ },
+ "items": [],
+ "effects": [],
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {
+  "eem-bestiario-ptbr": {
+   "levelRange": "",
+   "classes": [],
+   "page": 167
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.369",
+  "systemId": "land-of-eem-rpg",
+  "systemVersion": "2.2.4",
+  "createdTime": 1795875000000,
+  "modifiedTime": 1795875000000,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_key": "!actors!B5svoXhiB6ZfMVd2"
+}
