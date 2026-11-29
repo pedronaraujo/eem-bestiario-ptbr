@@ -53,15 +53,13 @@ for pn in range(11, 190):
 
 
 def save(xref, smask, path):
-    pix = fitz.Pixmap(doc, xref)
-    if pix.colorspace and pix.colorspace.n == 4:
-        pix = fitz.Pixmap(fitz.csRGB, pix)
+    # Máscara aplicada pelo PIL: fitz.Pixmap(pix, mask) devolvia alfa zerado em alguns JPEG com SMask (ex.: Afundoca).
+    img = Image.open(io.BytesIO(doc.extract_image(xref)["image"])).convert("RGB")
     if smask:
-        mask = fitz.Pixmap(doc, smask)
-        if pix.alpha:
-            pix = fitz.Pixmap(pix, 0)
-        pix = fitz.Pixmap(pix, mask)
-    img = Image.open(io.BytesIO(pix.tobytes("png")))
+        mask = Image.open(io.BytesIO(fitz.Pixmap(doc, smask).tobytes("png"))).convert("L").resize(img.size)
+        if mask.getextrema()[1] == 0:
+            return  # imagem invisível no PDF (só decoração)
+        img.putalpha(mask)
     img.save(path, "WEBP", quality=85, method=4)
 
 
