@@ -2,7 +2,7 @@
   "id": "eem-bestiario-ptbr",
   "title": "Land of Eem — Bestiário Vol. 1 (PT-BR)",
   "description": "Uso privado da mesa. Os 190 adversários do Bestiário Vol. 1 (edição brasileira) com arte e token, e as tabelas aleatórias do fim do livro (Maldições, Mutações, Feitiços e Terrenos). Requer o sistema Land of Eem (Unofficial).",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "authors": [{ "name": "Kachium" }],
   "compatibility": { "minimum": "14", "verified": "14" },
   "relationships": {
@@ -10,6 +10,9 @@
       { "id": "land-of-eem-rpg", "type": "system", "compatibility": { "minimum": "2.2.0" } }
     ]
   },
+  "url": "https://github.com/pedronaraujo/eem-bestiario-ptbr",
+  "manifest": "https://raw.githubusercontent.com/pedronaraujo/eem-bestiario-ptbr/main/module.json",
+  "download": "https://github.com/pedronaraujo/eem-bestiario-ptbr/archive/refs/heads/main.zip",
   "esmodules": ["scripts/bestiario.js"],
   "styles": ["styles/bestiario.css"],
   "packFolders": [

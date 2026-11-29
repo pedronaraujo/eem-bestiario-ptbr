@@ -33,7 +33,15 @@ await bestiario.rolar('Maldições', { mostrar: false })
 O módulo dispara o hook `eemBestiarioReady` com a API quando o mundo fica pronto.
 
 ## Instalação no servidor
-O repositório é privado, então não dá para instalar por URL de manifesto. Copie a pasta inteira para `Data/modules/eem-bestiario-ptbr/` no servidor (o nome da pasta precisa ser `eem-bestiario-ptbr`), reinicie o mundo e ative o módulo em *Gerenciar Módulos*.
+Em *Configuração → Módulos de Complemento → Instalar Módulo*, cole no campo **URL do Manifesto**:
+
+```
+https://raw.githubusercontent.com/pedronaraujo/eem-bestiario-ptbr/main/module.json
+```
+
+Depois ative o módulo em *Gerenciar Módulos* no mundo. O manifesto lê o branch `main`, então o conteúdo precisa estar mergeado lá. Para atualizar, use *Atualizar* na lista de módulos depois de cada merge (a versão sobe a cada mudança).
+
+Sem manifesto, também dá para copiar a pasta inteira para `Data/modules/eem-bestiario-ptbr/` no servidor.
 
 ## Regerar os compêndios
 Os dados editáveis estão em `packs/_source/` (JSON). Depois de editar:
