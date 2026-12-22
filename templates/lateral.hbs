@@ -1,0 +1,17 @@
+<aside class="eem-bes-lateral eem-rola">
+  <input type="search" name="busca" value="{{f.busca}}" placeholder="Nome ou palavra-chave" aria-label="Procurar adversário">
+  <fieldset><legend class="eem-rot">Tipo</legend>
+    {{#each tipos}}<label class="eem-marca" data-tipo="{{id}}"><input type="checkbox" name="tipo" value="{{id}}" {{#if sel}}checked{{/if}}> {{nome}} <small class="eem-sub">{{total}}</small></label>{{/each}}
+  </fieldset>
+  <div><span class="eem-rot">Nível do grupo</span>
+    <div class="eem-conta"><button type="button" class="eem-bt mini ic" data-action="nivelGrupo" data-delta="-1" aria-label="Menos" {{#unless f.nivel}}disabled{{/unless}}><i class="fas fa-minus"></i></button>
+      {{#if f.nivel}}<b>{{f.nivel}}</b>{{else}}<span class="eem-bes-todos">Qualquer</span>{{/if}}
+      <button type="button" class="eem-bt mini ic" data-action="nivelGrupo" data-delta="1" aria-label="Mais" {{#if (eq f.nivel 10)}}disabled{{/if}}><i class="fas fa-plus"></i></button></div>
+  </div>
+  <label><span class="eem-rot">Terreno</span><select name="terreno"><option value="">Todos os terrenos</option>{{#each terrenos}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}</option>{{/each}}</select></label>
+  <fieldset><legend class="eem-rot">Classe</legend><div class="eem-lin quebra eem-bes-classes">
+    {{#each classes}}<button type="button" class="eem-bt mini {{#if sel}}g{{/if}}" data-action="classe" data-classe="{{id}}" aria-pressed="{{sel}}">{{nome}}</button>{{/each}}</div>
+  </fieldset>
+  <span class="eem-esp"></span>
+  <button type="button" class="eem-bt g largo" data-action="sortear"><i class="fas fa-dice"></i> {{#if f.terreno}}Sortear do terreno{{else}}Sortear um{{/if}}</button>
+</aside>

@@ -1,0 +1,13 @@
+<section class="eem-bes-lista">
+  <header class="eem-lin"><h2 class="eem-esp">Todos os adversários</h2><span class="eem-sub" data-conta></span></header>
+  <div class="eem-bes-grade eem-rola">
+    {{#each lista}}
+    <button type="button" class="eem-bes-carta" data-action="escolher" data-uuid="{{uuid}}" data-tipo="{{tipo}}" draggable="true">
+      <span class="arte"><img src="{{img}}" alt="" loading="lazy" draggable="false"></span>
+      <b class="eem-tit">{{nome}}</b>
+      <span><b>{{tipoNome}}</b>{{#if niveis}}, Nível {{niveis}}{{/if}}</span>
+    </button>
+    {{/each}}
+    <div class="eem-vazio" hidden><p>Nenhum adversário com esses filtros.</p><button type="button" class="eem-bt" data-action="limpar">Limpar filtros</button></div>
+  </div>
+</section>

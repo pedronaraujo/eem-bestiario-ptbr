@@ -13,6 +13,16 @@ Requer Foundry VTT v14 e o sistema **Land of Eem (Unofficial)** `land-of-eem-rpg
 
 Cada ficha traz Nível, Classe, Negociar/Domar, Ataque, Defesa, Bloqueio, Pavor, Ações e palavras-chave nos campos do sistema, e a descrição completa (texto, Nomes, Habilidades com as tabelas internas, Vulnerabilidades, Social, Combate, Derrota, Vitória, Manufatura) com a página do livro.
 
+## A janela do Bestiário
+Abra pelo botão **Abrir o Bestiário** no topo da aba Atores, pelas Ferramentas do Mestre (módulo do Patreon) ou por macro com `api.abrir()`. Só o Mestre vê.
+
+- **Filtros:** nome ou palavra-chave, tipo, Nível do grupo, terreno e Classe.
+- **Sortear do terreno:** rola a tabela 1d100 do livro e repete se cair fora dos outros filtros. Sem terreno, sorteia entre os que estão à mostra.
+- **Colocar na cena:** escolha Nível e Classe (a Coragem e o Brio acompanham) e clique no mapa. Botão direito desiste. Também dá para arrastar a carta para o mapa, com os valores do compêndio.
+- **Mostrar arte:** abre a imagem para todos os jogadores, sem o nome.
+
+O desenho é o mesmo dos outros módulos de Eem; a base fica em `styles/eem-livro.css`, igual em todos.
+
 ### Valores padrão (ajuste ao importar)
 O livro dá uma **faixa de Nível** e várias **Classes** possíveis. A ficha do compêndio usa:
 - **Nível** = o menor da faixa (a faixa completa aparece no topo da descrição);
@@ -27,6 +37,7 @@ const bestiario = game.modules.get('eem-bestiario-ptbr').api
 await bestiario.listar({ tipo: 'critter' })        // índice leve
 await bestiario.buscar('dragão')                    // documento do compêndio
 await bestiario.importar('abobrino', { nivel: 3, classe: 'goon' }) // cria no mundo com Coragem/Brio recalculados
+bestiario.abrir()                                   // abre a janela
 await bestiario.rolar('florestas')                  // rola a tabela de terreno e mostra no chat
 await bestiario.rolar('Maldições', { mostrar: false })
 ```

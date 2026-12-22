@@ -1,0 +1,24 @@
+<aside class="eem-bes-detalhe" {{#if a}}data-tipo="{{a.tipo}}"{{/if}}>
+  {{#if a}}
+  <div class="eem-bes-leitura eem-rola">
+    <img class="eem-bes-arte" src="{{a.img}}" alt="">
+    <h2>{{a.nome}}</h2>
+    <p>{{a.tipoNome}}{{#if a.min}}{{#if (eq a.min a.max)}} de Nível {{a.min}}{{else}} do Nível {{a.min}} ao {{a.max}}{{/if}}{{/if}}, página {{a.pagina}}</p>
+    {{#if sorteio}}<p class="eem-bes-sorteio"><i class="fas fa-dice"></i> {{sorteio}}</p>{{/if}}
+    <p>{{texto}}</p>
+    <div class="eem-lin quebra">{{#each palavras}}<span class="eem-chip folha">{{this}}</span>{{/each}}</div>
+  </div>
+  {{#if a.min}}
+  <div class="eem-bes-ajuste">
+    <div><span class="eem-rot">Entra no Nível</span>
+      <div class="eem-conta"><button type="button" class="eem-bt mini ic" data-action="nivel" data-delta="-1" aria-label="Menos" {{#if (eq nivel a.min)}}disabled{{/if}}><i class="fas fa-minus"></i></button><b>{{nivel}}</b><button type="button" class="eem-bt mini ic" data-action="nivel" data-delta="1" aria-label="Mais" {{#if (eq nivel a.max)}}disabled{{/if}}><i class="fas fa-plus"></i></button></div></div>
+    <label class="eem-esp"><span class="eem-rot">Classe</span><select name="classe">{{#each classesDele}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{nome}}</option>{{/each}}</select></label>
+  </div>
+  {{/if}}
+  {{#if temCena}}<button type="button" class="eem-bt v gr largo" data-action="colocar" data-tooltip="Depois, clique no mapa onde ele aparece"><i class="fas fa-location-dot"></i> Colocar na cena</button>
+  {{else}}<button type="button" class="eem-bt v gr largo" data-action="importar" data-tooltip="Nenhuma cena aberta"><i class="fas fa-file-import"></i> Levar para Atores</button>{{/if}}
+  <div class="eem-lin"><button type="button" class="eem-bt eem-esp" data-action="ficha"><i class="fas fa-book-open"></i> Ver ficha</button><button type="button" class="eem-bt eem-esp" data-action="arte" data-tooltip="Abre a imagem para todos os jogadores, sem o nome"><i class="fas fa-eye"></i> Mostrar arte</button></div>
+  {{else}}
+  <div class="eem-vazio"><p>Escolha um adversário para ver o que ele é e colocá-lo na cena.</p></div>
+  {{/if}}
+</aside>

@@ -1,5 +1,63 @@
 /* Tabelas de habilidades dentro da descrição dos adversários */
 .land-of-eem table.eem-bestiario { width: 100%; border-collapse: collapse; margin: 0.25rem 0 0.5rem; }
-.land-of-eem table.eem-bestiario td { padding: 2px 6px; vertical-align: top; border-bottom: 1px solid rgba(0, 0, 0, 0.1); }
-.land-of-eem table.eem-bestiario td:first-child { width: 3.5em; text-align: center; white-space: nowrap; color: #ef2700; }
-.land-of-eem .adversary strong.ability { color: #c68e32; }
+.land-of-eem table.eem-bestiario td { padding: 2px 6px; vertical-align: top; border-bottom: 1px solid rgba(46, 27, 14, .18); }
+.land-of-eem table.eem-bestiario td:first-child { width: 3.5em; text-align: center; white-space: nowrap; color: #A9371D; font-weight: 700; }
+.land-of-eem .adversary strong.ability { color: #A9371D; }
+
+/* Janela do Bestiário. A capa, os botões e os campos vêm de eem-livro.css. */
+.eem-bes [data-tipo="creature"] { --cor: #3B6B2E; --claro: #DCEBC4; }
+.eem-bes [data-tipo="critter"] { --cor: #A9371D; --claro: #FBD9C4; }
+.eem-bes [data-tipo="creeper"] { --cor: #5C3A8C; --claro: #E6DAF4; }
+.eem-bes > .window-content { display: grid; grid-template-columns: clamp(186px, 18%, 230px) minmax(0, 1fr) clamp(250px, 28%, 370px); container: bes / size; }
+
+.eem-bes-lateral { background: var(--areia); padding: 18px; display: flex; flex-direction: column; gap: 15px; }
+.eem-bes-lateral > :not(.eem-esp) { flex: none; }
+.eem-bes-lateral :is(fieldset, legend) { border: 0; margin: 0; padding: 0; }
+.eem-bes-lateral legend { margin-bottom: 4px; }
+.eem-bes-lateral :is(input[type=search], select) { width: 100%; }
+.eem-bes-lateral .eem-marca { display: flex; padding: 4px 0; }
+.eem-bes.eem-livro .eem-bes-lateral .eem-marca input:checked { background-color: var(--cor); }
+.eem-bes-classes { gap: 6px; }
+.eem-bes-todos { font-weight: 700; }
+
+.eem-bes-lista { display: flex; flex-direction: column; min-width: 0; min-height: 0; padding: 18px 0 0 18px; gap: 13px; }
+.eem-bes-lista > header { padding-right: 18px; }
+.eem-bes-grade { flex: 1; display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); grid-auto-rows: max-content; gap: 12px; padding: 0 14px 18px 0; }
+.eem-bes .eem-bes-carta {
+  display: block; width: auto; height: auto; min-height: 0; margin: 0; padding: 0 0 9px; border: 3px solid transparent; border-radius: 14px; background: var(--folha) padding-box; box-shadow: none;
+  color: var(--tinta); font: 500 14.5px/1.2 var(--txt); text-align: center; text-shadow: none; overflow: hidden; cursor: pointer; white-space: normal;
+}
+.eem-bes .eem-bes-carta[hidden] { display: none; }
+.eem-bes .eem-bes-carta:hover { border-color: var(--tinta); color: var(--tinta); }
+.eem-bes .eem-bes-carta.sel { border-color: var(--tinta); background: var(--gema); }
+.eem-bes-carta .arte { display: grid; place-items: center; height: 124px; background: var(--claro); }
+.eem-bes-carta .arte img { max-width: 90%; height: 112px; object-fit: contain; }
+.eem-bes-carta > b { display: block; font-size: 17.5px; margin: 7px 4px 1px; }
+.eem-bes-carta > span > b { color: var(--cor); }
+.eem-bes-grade > .eem-vazio { grid-column: 1 / -1; }
+.eem-bes-grade > .eem-vazio .eem-bt { margin-top: 12px; }
+
+.eem-bes-detalhe { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 16px 20px 18px; background: var(--claro, var(--areia)); border-left: 2.5px solid var(--tinta); }
+.eem-bes-detalhe > .eem-vazio { margin: auto; }
+.eem-bes-leitura { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.eem-bes-leitura > * { flex: none; }
+.eem-bes .eem-bes-leitura p { margin: 0; }
+.eem-bes-arte { width: 100%; height: clamp(120px, 34cqh, 230px); object-fit: contain; }
+.eem-bes .eem-bes-leitura h2 { font-size: 32px; }
+.eem-bes-leitura .eem-lin { gap: 6px; }
+.eem-bes-sorteio { font-weight: 700; }
+.eem-bes .eem-bes-detalhe > .eem-lin > .eem-bt { flex: 1; padding-inline: 6px; }
+.eem-bes-ajuste { display: flex; align-items: flex-end; gap: 18px; }
+.eem-bes-ajuste .eem-conta { height: 38px; }
+.eem-bes-ajuste select { width: 100%; }
+
+@container bes (max-width: 960px) {
+  .eem-bes-lateral { padding: 14px; }
+  .eem-bes-lista { padding: 14px 0 0 14px; }
+  .eem-bes-detalhe { padding: 12px 14px 14px; }
+  .eem-bes-grade { grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 9px; }
+  .eem-bes-carta .arte { height: 96px; }
+  .eem-bes-carta .arte img { height: 88px; }
+  .eem-bes .eem-bes-detalhe > .eem-lin > .eem-bt i { display: none; }
+  .eem-bes .eem-bes-lista h2 { font-size: 20px; }
+}

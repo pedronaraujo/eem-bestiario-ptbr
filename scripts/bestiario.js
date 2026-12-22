@@ -3,6 +3,8 @@
  * Expõe uma API pequena para macros e para o mestre Claude (eem-mestre-claude):
  *   game.modules.get('eem-bestiario-ptbr').api
  */
+import { JanelaBestiario } from './navegador.mjs'
+
 const MOD = 'eem-bestiario-ptbr'
 
 const norm = (s) =>
@@ -41,6 +43,16 @@ async function buscar(nome) {
   return hit ? pack('adversarios').getDocument(hit._id) : null
 }
 
+/** Coragem média e Brio por Classe, da configuração do próprio sistema (que não a publica em CONFIG). */
+async function estatisticas() {
+  try {
+    return (await import('../../../systems/land-of-eem-rpg/system/config.js')).LANDOFEEM.adversaryStats
+  } catch (err) {
+    console.warn(`${MOD} | não consegui ler a Coragem por Classe do sistema; fica a do compêndio.`, err)
+    return null
+  }
+}
+
 /** Importa um adversário para o mundo, ajustando Nível e Classe (goon|bruiser|champion). */
 async function importar(nome, { nivel, classe } = {}) {
   const doc = await buscar(nome)
@@ -48,7 +60,7 @@ async function importar(nome, { nivel, classe } = {}) {
   const data = game.actors.fromCompendium(doc)
   if (classe) data.system.class = classe
   if (nivel) data.system.level = nivel
-  const stats = CONFIG.LANDOFEEM?.adversaryStats?.[data.system.class]
+  const stats = (await estatisticas())?.[data.system.class]
   if (stats) {
     const lv = data.system.level
     data.system.courage = { max: stats.averageCourage[lv], value: stats.averageCourage[lv] }
@@ -88,10 +100,34 @@ async function rolar(nome, { mostrar = true } = {}) {
   }
 }
 
+/** Abre a janela do Bestiário (só para o Mestre). */
+let janela = null
+function abrir() {
+  if (!game.user.isGM) { ui.notifications.warn('O Bestiário é só para o Mestre.'); return null }
+  janela ??= new JanelaBestiario(api)
+  janela.render({ force: true })
+  return janela
+}
+
+const api = { listar, buscar, importar, tabela, rolar, TERRENOS, abrir }
+
 Hooks.once('init', () => {
-  game.modules.get(MOD).api = { listar, buscar, importar, tabela, rolar, TERRENOS }
+  game.modules.get(MOD).api = api
 })
 
 Hooks.once('ready', () => {
-  Hooks.callAll('eemBestiarioReady', game.modules.get(MOD).api)
+  Hooks.callAll('eemBestiarioReady', api)
+})
+
+/** Botão no topo da aba Atores. */
+Hooks.on('renderActorDirectory', (_app, html) => {
+  if (!game.user.isGM || html.querySelector('.eem-bes-abrir')) return
+  const b = document.createElement('button')
+  b.type = 'button'
+  b.className = 'eem-bes-abrir'
+  b.innerHTML = '<i class="fas fa-paw" inert></i> Abrir o Bestiário'
+  b.addEventListener('click', abrir)
+  const linha = html.querySelector('.directory-header .header-actions')
+  if (linha) linha.append(b)
+  else html.querySelector('.directory-header')?.append(b)
 })
